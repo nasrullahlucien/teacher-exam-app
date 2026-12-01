@@ -54,8 +54,8 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   const currentSelected = selectedAnswers[currentIndex]
   const isAnswered = currentSelected !== undefined
 
-  // Choice letters for Thai exam (ก - ฉ)
-  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ']
+  // Choice letters for Thai exam (ก - ซ)
+  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ']
 
   const handleSelectChoice = async (index: number) => {
     if (isAnswered) return // already answered

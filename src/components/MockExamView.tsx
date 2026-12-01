@@ -15,7 +15,7 @@ import { MockExamSession } from './MockExamSession'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db'
 
-const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-law'])
+const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-teaching', 'kb-law'])
 
 const MOCK_EXAM_SETS_2569 = [
   {
@@ -165,7 +165,7 @@ export const MockExamView: React.FC = () => {
       if (selectedSubjectId !== 'all' && !READY_SUBJECTS.has(selectedSubjectId)) {
         const subj = subjects.find((s) => s.id === selectedSubjectId)
         alert(
-          `🔒 หมวดวิชา "${subj?.name || ''}" ยังไม่พร้อมสำหรับการจำลองสอบจริงครับ (ปัจจุบันมีเพียงตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือก "ข้าราชการที่ดี (130 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ครับ!`
+          `🔒 หมวดวิชา "${subj?.name || ''}" ยังไม่พร้อมสำหรับการจำลองสอบจริงครับ (ปัจจุบันมีเพียงตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือก "ข้าราชการที่ดี (666 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ครับ!`
         )
         setIsLoading(false)
         return

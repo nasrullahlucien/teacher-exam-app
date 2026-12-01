@@ -6,10 +6,10 @@ import type { Question } from '../types'
  * If any choice contains these, we keep the original order to preserve logic.
  */
 const RELATIVE_PATTERNS = [
-  /ข้อ\s*[กขคงจฉ]/,
-  /ทั้ง\s*[กขคงจฉ]/,
+  /ข้อ\s*[กขคงจฉชซ]/,
+  /ทั้ง\s*[กขคงจฉชซ]/,
   /ถูกทั้งข้อ/,
-  /เหมือนข้อ\s*[กขคงจฉ]/,
+  /เหมือนข้อ\s*[กขคงจฉชซ]/,
   /ถูกทุกข้อ/,
   /ผิดทุกข้อ/,
   /ไม่มีข้อถูก/,
@@ -31,7 +31,7 @@ export function canShuffleChoices(choices?: string[], explanation?: string): boo
   return true
 }
 
-const THAI_CHOICE_LABELS = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ']
+const THAI_CHOICE_LABELS = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ']
 
 /**
  * Shuffles choices of a single question and recalculates the answer index,

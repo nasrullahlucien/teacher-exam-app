@@ -298,7 +298,7 @@ interface SubjectCardProps {
   onPracticeTopic?: (topic: string) => void
 }
 
-const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-law'])
+const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-teaching', 'kb-law'])
 
 const SUBJECT_QUICK_TOPICS: Record<string, { id: string; label: string }[]> = {
   'kb-major': [
@@ -311,6 +311,12 @@ const SUBJECT_QUICK_TOPICS: Record<string, { id: string; label: string }[]> = {
     { id: 'ข้อสอบเสมือนจริง ก3 ชุด 1 (50 ข้อ)', label: '📝 ชุด 1 (50 ข้อ)' },
     { id: 'ข้อสอบเสมือนจริง ก3 ชุด 2 (ยำรวมมิตร)', label: '🔥 ชุด 2 ยำรวม (50 ข้อ)' },
     { id: 'ข้อสอบเสมือนจริง ก3 ชุด 3 (เรียงความ)', label: '✍️ ชุด 3 เรียงความ (20 ข้อ)' }
+  ],
+  'kb-teaching': [
+    { id: '2. จิตวิทยาและวิทยาการเรียนรู้', label: '🧠 จิตวิทยาฯ (85 ข้อ)' },
+    { id: '3.6 หลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน 2551', label: '📘 หลักสูตร 51 (76 ข้อ)' },
+    { id: '4.1 การวัดและประเมินผลทางการศึกษา', label: '📊 วัดประเมินผล (85 ข้อ)' },
+    { id: '4.2 การวิจัยเพื่อแก้ปัญหาและพัฒนาผู้เรียน', label: '🔎 การวิจัยฯ (79 ข้อ)' }
   ],
   'kb-law': [
     { id: 'ข้อสอบเสมือนจริง ข3 ชุด 1 (ออเดิร์ฟ)', label: '📝 ชุด 1 ออเดิร์ฟ (25 ข้อ)' },
@@ -366,7 +372,7 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
           <button
             onClick={() => {
               alert(
-                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "ข้าราชการที่ดี (130 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ที่พร้อมใช้งานแล้วครับ!`
+                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "ข้าราชการที่ดี (666 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ที่พร้อมใช้งานแล้วครับ!`
               )
             }}
             className="shrink-0 flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 text-slate-400 text-xs font-semibold active:scale-95 transition-all"
@@ -381,7 +387,11 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
       {isReady && quickTopics.length > 0 && (
         <div className="pt-2 border-t border-slate-100 flex flex-col gap-1.5">
           <span className="text-[10px] font-semibold text-slate-500">
-            {subject.id === 'kb-major' ? 'เลือกฝึกเฉพาะ 4 หมวดวิชาเอก:' : 'เลือกฝึกข้อสอบเสมือนจริง 2569:'}
+            {subject.id === 'kb-major'
+              ? 'เลือกฝึกเฉพาะ 4 หมวดวิชาเอก:'
+              : subject.id === 'kb-teaching'
+              ? 'หัวข้อยอดนิยม (กด "ฝึกวิชานี้" เพื่อดูครบ 12 บท):'
+              : 'เลือกฝึกข้อสอบเสมือนจริง 2569:'}
           </span>
           <div className={`grid ${quickTopics.length === 4 ? 'grid-cols-2' : 'grid-cols-1'} gap-1.5`}>
             {quickTopics.map((cat) => (

@@ -41,7 +41,7 @@ export const MockExamSession: React.FC<MockExamSessionProps> = ({
   const [timeSpentSeconds, setTimeSpentSeconds] = useState(0)
   const timerRef = useRef<number | null>(null)
 
-  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ']
+  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ']
 
   useEffect(() => {
     fetchSubjects().then(setSubjects)

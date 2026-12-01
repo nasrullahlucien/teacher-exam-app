@@ -30,7 +30,7 @@ type Step =
   | 'select_subject_topic'
   | 'configure'
 
-const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-law'])
+const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-teaching', 'kb-law'])
 
 // Topics directly from สารบัญวิชาเอก.md
 export const MAJOR_SYLLABUS_TOPICS: Record<string, string[]> = {
@@ -89,9 +89,9 @@ export function isMatchingTopic(qTopic?: string, targetTopic?: string): boolean 
   const targetClean = targetTopic.split(/[-–(]/)[0].trim()
   if (qClean && targetClean && qClean === targetClean) return true
 
-  // Match by number prefix e.g. "2."
-  const qNum = qTopic.match(/^(\d+)\./)?.[1]
-  const targetNum = targetTopic.match(/^(\d+)\./)?.[1]
+  // Match by number prefix e.g. "2." or "3.1" (must distinguish 3.1 vs 3.2)
+  const qNum = qTopic.match(/^(\d+\.\d+|\d+\.)/)?.[1]
+  const targetNum = targetTopic.match(/^(\d+\.\d+|\d+\.)/)?.[1]
   if (qNum && targetNum && qNum === targetNum) return true
 
   return false
@@ -489,10 +489,11 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         <div className="p-3.5 rounded-2xl bg-amber-50/90 border border-amber-200/80 text-amber-900 flex items-start gap-2.5 text-xs shadow-xs">
           <span className="text-base shrink-0">💡</span>
           <div className="leading-relaxed">
-            <span className="font-bold">สถานะความพร้อม:</span> เปิดให้ฝึกทำจริงแล้ว 3 หมวด ได้แก่{' '}
-            <span className="font-bold text-purple-800">วิชาเอก วิทยาศาสตร์</span>,{' '}
-            <span className="font-bold text-blue-800">ภาค ก3 ข้าราชการที่ดี (3 ชุด)</span> และ{' '}
-            <span className="font-bold text-emerald-800">ภาค ข3 กฎหมายการศึกษาฯ (3 ชุด)</span>{' '}
+            <span className="font-bold">สถานะความพร้อม:</span> เปิดให้ฝึกทำจริงแล้ว 4 หมวด ได้แก่{' '}
+            <span className="font-bold text-blue-800">ภาค ก3 ข้าราชการที่ดี</span>,{' '}
+            <span className="font-bold text-teal-800">ภาค ข1 การจัดการเรียนการสอน (12 บท)</span>,{' '}
+            <span className="font-bold text-emerald-800">ภาค ข3 กฎหมายการศึกษาฯ</span> และ{' '}
+            <span className="font-bold text-purple-800">วิชาเอก วิทยาศาสตร์</span>{' '}
             ส่วนหมวดอื่นอยู่ระหว่างจัดทำ (<span className="font-semibold text-amber-700">เร็วๆ นี้</span>)
           </div>
         </div>
@@ -970,11 +971,41 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       topicCountsMap.set(q.topic, (topicCountsMap.get(q.topic) || 0) + 1)
     })
 
-    // Show ข้อสอบเสมือนจริง sets first, then other topics
+    // Show ข้อสอบเสมือนจริง sets first, then แนวข้อสอบ / numbered tutoring chapters in order, then other topics
+    const TUTOR_TOPIC_ORDER = [
+      'แนวข้อสอบ พ.ร.บ.ระเบียบบริหารราชการแผ่นดิน',
+      'แนวข้อสอบ พ.ร.ฎ.บ้านเมืองที่ดี',
+      'แนวข้อสอบ พ.ร.บ.วิธีปฏิบัติราชการทางปกครอง',
+      'แนวข้อสอบ พ.ร.บ.มาตรฐานทางจริยธรรม',
+      'แนวข้อสอบ ประมวลจริยธรรมข้าราชการครู',
+      'แนวข้อสอบ พ.ร.บ.ความรับผิดทางละเมิดฯ',
+      'แนวข้อสอบ ประมวลกฎหมายอาญาฯ'
+    ]
+    const isNumberedChapter = (name: string) => /^\d+(\.\d+)?\.?\s/.test(name)
+    const parseChapterOrder = (name: string): [number, number] => {
+      const m = name.match(/^(\d+)(?:\.(\d+))?/)
+      return m ? [Number(m[1]), m[2] ? Number(m[2]) : 0] : [999, 0]
+    }
     const allTopics = Array.from(topicCountsMap.entries()).sort(([a], [b]) => {
-      const aMock = a.startsWith('ข้อสอบเสมือนจริง') ? 0 : 1
-      const bMock = b.startsWith('ข้อสอบเสมือนจริง') ? 0 : 1
-      if (aMock !== bMock) return aMock - bMock
+      const rank = (name: string) =>
+        name.startsWith('ข้อสอบเสมือนจริง')
+          ? 0
+          : name.startsWith('แนวข้อสอบ') || isNumberedChapter(name)
+          ? 1
+          : 2
+      const ra = rank(a)
+      const rb = rank(b)
+      if (ra !== rb) return ra - rb
+      if (ra === 1) {
+        const ia = TUTOR_TOPIC_ORDER.indexOf(a)
+        const ib = TUTOR_TOPIC_ORDER.indexOf(b)
+        if (ia !== -1 && ib !== -1) return ia - ib
+        if (isNumberedChapter(a) && isNumberedChapter(b)) {
+          const [a1, a2] = parseChapterOrder(a)
+          const [b1, b2] = parseChapterOrder(b)
+          return a1 !== b1 ? a1 - b1 : a2 - b2
+        }
+      }
       return a.localeCompare(b, 'th')
     })
 
@@ -1030,19 +1061,22 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         <div className="flex flex-col gap-2">
           {allTopics.map(([topicName, count], idx) => {
             const isMockSet = topicName.startsWith('ข้อสอบเสมือนจริง')
+            const isTutorSet = topicName.startsWith('แนวข้อสอบ') || isNumberedChapter(topicName)
             return (
               <button
                 key={topicName}
                 type="button"
                 onClick={() => {
                   setSelectedTopic(topicName)
-                  setQuestionCount(0)
-                  setIsShuffle(!isMockSet)
+                  setQuestionCount(isMockSet ? 0 : count > 50 ? 20 : 0)
+                  setIsShuffle(!isMockSet && !isTutorSet)
                   setCurrentStep('configure')
                 }}
                 className={`p-3.5 rounded-2xl border text-left transition-all flex items-center justify-between active:scale-[0.98] ${
                   isMockSet
                     ? 'bg-gradient-to-r from-indigo-50/70 to-white hover:from-indigo-50 border-indigo-200 text-slate-800 shadow-xs'
+                    : isTutorSet
+                    ? 'bg-gradient-to-r from-blue-50/60 to-white hover:from-blue-50 border-blue-200/80 text-slate-800 shadow-xs'
                     : 'bg-white hover:bg-blue-50/50 border-slate-200 text-slate-800 shadow-xs'
                 }`}
               >
@@ -1051,10 +1085,12 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     className={`w-7 h-7 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 ${
                       isMockSet
                         ? 'bg-indigo-100 text-indigo-700'
+                        : isTutorSet
+                        ? 'bg-blue-100 text-blue-700'
                         : 'bg-slate-100 text-slate-600'
                     }`}
                   >
-                    {isMockSet ? '📋' : idx + 1}
+                    {isMockSet ? '📋' : isTutorSet ? '📘' : idx + 1}
                   </span>
                   <div className="min-w-0">
                     <span className="text-xs font-bold leading-snug block line-clamp-2">
@@ -1063,6 +1099,13 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     {isMockSet && (
                       <span className="text-[10px] text-indigo-600 font-medium">
                         ข้อสอบเสมือนจริง ปี 2569 • ทำครบชุดตามลำดับ
+                      </span>
+                    )}
+                    {isTutorSet && (
+                      <span className="text-[10px] text-blue-600 font-medium">
+                        {selectedSubjectId === 'kb-teaching'
+                          ? 'แนวข้อสอบชีทติว ข1 มาตรฐานการสอน • พร้อมเฉลยละเอียด'
+                          : 'แนวข้อสอบชีทติว ก3 • แยกตาม พ.ร.บ. พร้อมเฉลยละเอียด'}
                       </span>
                     )}
                   </div>
