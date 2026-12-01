@@ -15,8 +15,74 @@ import { MockExamSession } from './MockExamSession'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db'
 
+const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-law'])
+
+const MOCK_EXAM_SETS_2569 = [
+  {
+    id: 'g3-s1',
+    subjectId: 'ka-civil',
+    topic: 'ข้อสอบเสมือนจริง ก3 ชุด 1 (50 ข้อ)',
+    title: 'ก3 ชุด 1: ข้าราชการที่ดี',
+    badge: 'ภาค ก3',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'blue'
+  },
+  {
+    id: 'g3-s2',
+    subjectId: 'ka-civil',
+    topic: 'ข้อสอบเสมือนจริง ก3 ชุด 2 (ยำรวมมิตร)',
+    title: 'ก3 ชุด 2: ยำรวมมิตร',
+    badge: 'ภาค ก3',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'indigo'
+  },
+  {
+    id: 'g3-s3',
+    subjectId: 'ka-civil',
+    topic: 'ข้อสอบเสมือนจริง ก3 ชุด 3 (เรียงความ)',
+    title: 'ก3 ชุด 3: เรียงความ (6 ตัวเลือก)',
+    badge: 'ภาค ก3',
+    questionsCount: 20,
+    timeMinutes: 60,
+    accent: 'purple'
+  },
+  {
+    id: 'k3-s1',
+    subjectId: 'kb-law',
+    topic: 'ข้อสอบเสมือนจริง ข3 ชุด 1 (ออเดิร์ฟ)',
+    title: 'ข3 ชุด 1: ออเดิร์ฟ กม.การศึกษาฯ',
+    badge: 'ภาค ข3',
+    questionsCount: 25,
+    timeMinutes: 30,
+    accent: 'emerald'
+  },
+  {
+    id: 'k3-s2',
+    subjectId: 'kb-law',
+    topic: 'ข้อสอบเสมือนจริง ข3 ชุด 2 (ผัดผักรวมมิตร)',
+    title: 'ข3 ชุด 2: ผัดผักรวมมิตร กม.การศึกษาฯ',
+    badge: 'ภาค ข3',
+    questionsCount: 25,
+    timeMinutes: 30,
+    accent: 'teal'
+  },
+  {
+    id: 'k3-s3',
+    subjectId: 'kb-law',
+    topic: 'ข้อสอบเสมือนจริง ข3 ชุด 3 (เรียงความสั้น)',
+    title: 'ข3 ชุด 3: เรียงความสั้น (6 ตัวเลือก)',
+    badge: 'ภาค ข3',
+    questionsCount: 10,
+    timeMinutes: 30,
+    accent: 'amber'
+  }
+]
+
 export const MockExamView: React.FC = () => {
   const [subjects, setSubjects] = useState<Subject[]>([])
+  const [subjectCounts, setSubjectCounts] = useState<Record<string, number>>({})
   const [selectedSubjectId, setSelectedSubjectId] = useState<string>('all')
   const [questionCount, setQuestionCount] = useState<number>(20)
   const [timeMinutes, setTimeMinutes] = useState<number>(25)
@@ -39,8 +105,43 @@ export const MockExamView: React.FC = () => {
   }, [])
 
   useEffect(() => {
-    fetchSubjects().then(setSubjects)
+    fetchSubjects().then(async (list) => {
+      setSubjects(list)
+      const counts: Record<string, number> = {}
+      for (const s of list) {
+        try {
+          const qs = await fetchQuestionsBySubject(s.id)
+          counts[s.id] = qs.length
+        } catch {
+          counts[s.id] = 0
+        }
+      }
+      setSubjectCounts(counts)
+    })
   }, [])
+
+  const handleStartMockSet2569 = async (setInfo: (typeof MOCK_EXAM_SETS_2569)[number]) => {
+    setIsLoading(true)
+    try {
+      const allInSubject = await fetchQuestionsBySubject(setInfo.subjectId)
+      const setQuestions = allInSubject.filter((q) => q.topic === setInfo.topic)
+      if (setQuestions.length === 0) {
+        alert('ไม่พบข้อสอบในชุดนี้')
+        setIsLoading(false)
+        return
+      }
+      setActiveSession({
+        title: `ข้อสอบเสมือนจริง 2569 • ${setInfo.title}`,
+        questions: setQuestions,
+        timeMinutes: setInfo.timeMinutes
+      })
+    } catch (err) {
+      console.error(err)
+      alert('เกิดข้อผิดพลาดในการโหลดชุดข้อสอบ')
+    } finally {
+      setIsLoading(false)
+    }
+  }
 
   const handleSelectPreset = (preset: 'quick' | 'standard' | 'custom') => {
     setActivePreset(preset)
@@ -61,10 +162,10 @@ export const MockExamView: React.FC = () => {
       let pool: Question[] = []
       let title = 'จำลองสอบรวมทุกวิชา'
 
-      if (selectedSubjectId !== 'all' && selectedSubjectId !== 'kb-major') {
+      if (selectedSubjectId !== 'all' && !READY_SUBJECTS.has(selectedSubjectId)) {
         const subj = subjects.find((s) => s.id === selectedSubjectId)
         alert(
-          `🔒 หมวดวิชา "${subj?.name || ''}" ยังไม่พร้อมสำหรับการจำลองสอบจริงครับ (ปัจจุบันมีเพียงตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือก "วิชาเอก (วิทยาศาสตร์)" ซึ่งมีข้อสอบครบถ้วนกว่า 1,350 ข้อพร้อมสอบจับเวลาจริงครับ!`
+          `🔒 หมวดวิชา "${subj?.name || ''}" ยังไม่พร้อมสำหรับการจำลองสอบจริงครับ (ปัจจุบันมีเพียงตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือก "ข้าราชการที่ดี (130 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ครับ!`
         )
         setIsLoading(false)
         return
@@ -128,6 +229,61 @@ export const MockExamView: React.FC = () => {
         <p className="text-xs text-slate-500">
           จับเวลานับถอยหลัง ปักหมุดทบทวน และสรุปคะแนนแยกวิชาหลังส่ง
         </p>
+      </div>
+
+      {/* Dedicated 2569 Mock Exam Sets (6 Sets) */}
+      <div className="bg-white rounded-3xl p-4 border border-indigo-200/80 shadow-sm flex flex-col gap-3">
+        <div className="flex items-center justify-between">
+          <div>
+            <h3 className="text-sm font-bold text-slate-800 flex items-center gap-1.5">
+              <span>📋</span>
+              <span>ข้อสอบเสมือนจริง ปี 2569 (6 ชุด)</span>
+            </h3>
+            <p className="text-[11px] text-slate-500 mt-0.5">
+              ทำครบชุดตามลำดับจริง พร้อมจับเวลาตามเกณฑ์สอบ สพฐ.
+            </p>
+          </div>
+          <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 border border-indigo-200 shrink-0">
+            180 ข้อ
+          </span>
+        </div>
+
+        <div className="flex flex-col gap-2">
+          {MOCK_EXAM_SETS_2569.map((setItem) => (
+            <button
+              key={setItem.id}
+              type="button"
+              disabled={isLoading}
+              onClick={() => handleStartMockSet2569(setItem)}
+              className="w-full p-3 rounded-2xl border border-slate-200/90 bg-slate-50/70 hover:bg-indigo-50/60 hover:border-indigo-300 text-left flex items-center justify-between gap-2 transition-all active:scale-[0.99]"
+            >
+              <div className="min-w-0">
+                <div className="flex items-center gap-1.5 mb-0.5">
+                  <span
+                    className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                      setItem.subjectId === 'ka-civil'
+                        ? 'bg-blue-100 text-blue-700'
+                        : 'bg-emerald-100 text-emerald-700'
+                    }`}
+                  >
+                    {setItem.badge}
+                  </span>
+                  <span className="text-[10px] text-slate-500 font-medium">
+                    {setItem.questionsCount} ข้อ • {setItem.timeMinutes} นาที
+                  </span>
+                </div>
+                <span className="text-xs font-bold text-slate-800 block truncate">
+                  {setItem.title}
+                </span>
+              </div>
+
+              <div className="shrink-0 flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-indigo-600 text-white text-[11px] font-bold shadow-xs">
+                <Play className="w-3 h-3 fill-current" />
+                <span>เริ่มสอบ</span>
+              </div>
+            </button>
+          ))}
+        </div>
       </div>
 
       {/* Preset Cards */}
@@ -208,23 +364,35 @@ export const MockExamView: React.FC = () => {
               className="w-full text-xs font-medium bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-slate-800 focus:outline-none focus:ring-2 focus:ring-purple-500"
             >
               <option value="all">รวมทุกหมวดวิชา (ภาค ก + ภาค ข)</option>
-              <optgroup label="ภาค ก (ตัวอย่าง 10 ข้อ - เร็วๆ นี้)">
+              <optgroup label="ภาค ก">
                 {subjects
                   .filter((s) => s.part === 'ก')
-                  .map((s) => (
-                    <option key={s.id} value={s.id}>
-                      🔒 ภาค ก: {s.name} (เร็วๆ นี้)
-                    </option>
-                  ))}
+                  .map((s) => {
+                    const ready = READY_SUBJECTS.has(s.id)
+                    const cnt = subjectCounts[s.id] || 0
+                    return (
+                      <option key={s.id} value={s.id}>
+                        {ready
+                          ? `✨ ภาค ก: ${s.name} (พร้อมสอบ ${cnt.toLocaleString()} ข้อ)`
+                          : `🔒 ภาค ก: ${s.name} (เร็วๆ นี้)`}
+                      </option>
+                    )
+                  })}
               </optgroup>
               <optgroup label="ภาค ข">
                 {subjects
                   .filter((s) => s.part === 'ข')
-                  .map((s) => (
-                    <option key={s.id} value={s.id}>
-                      {s.id === 'kb-major' ? '✨ ภาค ข: ' + s.name + ' (พร้อมสอบ 1,742 ข้อ)' : '🔒 ภาค ข: ' + s.name + ' (เร็วๆ นี้)'}
-                    </option>
-                  ))}
+                  .map((s) => {
+                    const ready = READY_SUBJECTS.has(s.id)
+                    const cnt = subjectCounts[s.id] || 0
+                    return (
+                      <option key={s.id} value={s.id}>
+                        {ready
+                          ? `✨ ภาค ข: ${s.name} (พร้อมสอบ ${cnt.toLocaleString()} ข้อ)`
+                          : `🔒 ภาค ข: ${s.name} (เร็วๆ นี้)`}
+                      </option>
+                    )
+                  })}
               </optgroup>
             </select>
           </div>

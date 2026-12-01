@@ -23,7 +23,14 @@ interface PracticeViewProps {
   onClearInitialSubject?: () => void
 }
 
-type Step = 'select_subject' | 'select_major_discipline' | 'select_major_subtopic' | 'configure'
+type Step =
+  | 'select_subject'
+  | 'select_major_discipline'
+  | 'select_major_subtopic'
+  | 'select_subject_topic'
+  | 'configure'
+
+const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-law'])
 
 // Topics directly from สารบัญวิชาเอก.md
 export const MAJOR_SYLLABUS_TOPICS: Record<string, string[]> = {
@@ -103,6 +110,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   const [selectedDiscipline, setSelectedDiscipline] = useState<string>('all')
   const [selectedTopic, setSelectedTopic] = useState<string>('all')
   const [majorQuestions, setMajorQuestions] = useState<Question[]>([])
+  const [subjectQuestionsMap, setSubjectQuestionsMap] = useState<Record<string, Question[]>>({})
   const [questionCount, setQuestionCount] = useState<number>(10)
   const [isShuffle, setIsShuffle] = useState<boolean>(true)
   const [isShuffleChoices, setIsShuffleChoices] = useState<boolean>(true)
@@ -127,19 +135,23 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
     fetchSubjects().then(async (subjList) => {
       setSubjects(subjList)
       const counts: Record<string, number> = {}
+      const qMap: Record<string, Question[]> = {}
 
       for (const s of subjList) {
         try {
           const qList = await fetchQuestionsBySubject(s.id)
           counts[s.id] = qList.length
+          qMap[s.id] = qList
           if (s.id === 'kb-major') {
             setMajorQuestions(qList)
           }
         } catch {
           counts[s.id] = s.id === 'kb-major' ? 1742 : 10
+          qMap[s.id] = []
         }
       }
       setSubjectQuestionCounts(counts)
+      setSubjectQuestionsMap(qMap)
 
       if (initialSubjectId) {
         if (initialSubjectId === 'kb-major') {
@@ -156,10 +168,24 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           } else {
             setCurrentStep('select_major_discipline')
           }
+        } else if (READY_SUBJECTS.has(initialSubjectId)) {
+          setSelectedSubjectId(initialSubjectId)
+          setSelectedDiscipline('all')
+          if (initialTopic) {
+            setSelectedTopic(initialTopic)
+            setQuestionCount(0)
+            setIsShuffle(false)
+            setCurrentStep('configure')
+          } else {
+            setSelectedTopic('all')
+            setCurrentStep('select_subject_topic')
+          }
         } else {
           // Locked subjects (only sample questions)
           const targetName = subjList.find((s) => s.id === initialSubjectId)?.name || 'นี้'
-          alert(`🔒 หมวดวิชา "${targetName}" ยังไม่พร้อมใช้งานสำหรับการฝึกจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ ระบบได้เปิด "วิชาเอก (วิทยาศาสตร์)" ที่มีข้อสอบพร้อมใช้งาน 1,742 ข้อให้แทนครับ`)
+          alert(
+            `🔒 หมวดวิชา "${targetName}" ยังไม่พร้อมใช้งานสำหรับการฝึกจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ ระบบได้เปิด "วิชาเอก (วิทยาศาสตร์)" ให้แทน หรือเลือกฝึก "ข้าราชการที่ดี" และ "กฎหมายการศึกษาฯ" ได้เลยครับ`
+          )
           setSelectedSubjectId('kb-major')
           setCurrentStep('select_major_discipline')
         }
@@ -463,11 +489,11 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         <div className="p-3.5 rounded-2xl bg-amber-50/90 border border-amber-200/80 text-amber-900 flex items-start gap-2.5 text-xs shadow-xs">
           <span className="text-base shrink-0">💡</span>
           <div className="leading-relaxed">
-            <span className="font-bold">สถานะความพร้อม:</span> ปัจจุบันเปิดให้ฝึกทำจริงเฉพาะ{' '}
-            <span className="font-bold text-purple-800 underline decoration-purple-400">
-              หมวดวิชาเอก วิทยาศาสตร์ (1,742 ข้อ)
-            </span>{' '}
-            ส่วนหมวดวิชาอื่นเป็นข้อสอบตัวอย่าง 10 ข้อและถูกล็อกไว้ก่อน (<span className="font-semibold text-amber-700">เร็วๆ นี้</span>)
+            <span className="font-bold">สถานะความพร้อม:</span> เปิดให้ฝึกทำจริงแล้ว 3 หมวด ได้แก่{' '}
+            <span className="font-bold text-purple-800">วิชาเอก วิทยาศาสตร์</span>,{' '}
+            <span className="font-bold text-blue-800">ภาค ก3 ข้าราชการที่ดี (3 ชุด)</span> และ{' '}
+            <span className="font-bold text-emerald-800">ภาค ข3 กฎหมายการศึกษาฯ (3 ชุด)</span>{' '}
+            ส่วนหมวดอื่นอยู่ระหว่างจัดทำ (<span className="font-semibold text-amber-700">เร็วๆ นี้</span>)
           </div>
         </div>
 
@@ -576,6 +602,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           {filteredSubjects.map((s) => {
             const meta = subjectMeta[s.id] || { icon: '📖', desc: '' }
             const isMajor = s.id === 'kb-major'
+            const isReady = READY_SUBJECTS.has(s.id)
             const prog = getSubjectProgress(s.id)
 
             return (
@@ -587,30 +614,35 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     setSelectedSubjectId(s.id)
                     setSelectedTopic('all')
                     setCurrentStep('select_major_discipline')
+                  } else if (isReady) {
+                    setSelectedSubjectId(s.id)
+                    setSelectedDiscipline('all')
+                    setSelectedTopic('all')
+                    setCurrentStep('select_subject_topic')
                   } else {
                     alert(
-                      `🔒 หมวดวิชา "${s.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "วิชาเอก (วิทยาศาสตร์)" ซึ่งมีข้อสอบพร้อมใช้งานแล้วกว่า 1,350 ข้อก่อนนะครับ!`
+                      `🔒 หมวดวิชา "${s.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "ข้าราชการที่ดี", "กฎหมายการศึกษาฯ" หรือ "วิชาเอก (วิทยาศาสตร์)" ที่พร้อมฝึกจริงแล้วครับ!`
                     )
                   }
                 }}
                 className={`p-3.5 rounded-3xl border text-left flex flex-col justify-between min-h-[155px] active:scale-[0.97] transition-all relative overflow-hidden shadow-sm ${
-                  isMajor
+                  isReady
                     ? 'ring-2 ring-purple-500/50 bg-gradient-to-br from-purple-50/50 via-white to-indigo-50/40 border-purple-200 shadow-md hover:shadow-lg hover:border-purple-300'
                     : 'bg-slate-50/80 border-slate-200/70 text-slate-400 opacity-80 hover:opacity-100 hover:border-slate-300'
                 }`}
               >
                 <div className="flex items-start justify-between w-full">
-                  <span className={`text-2xl ${!isMajor ? 'grayscale opacity-75' : ''}`}>
+                  <span className={`text-2xl ${!isReady ? 'grayscale opacity-75' : ''}`}>
                     {meta.icon}
                   </span>
                   <span
                     className={`text-[10px] font-bold px-2 py-0.5 rounded-full flex items-center gap-1 ${
-                      isMajor
+                      isReady
                         ? 'bg-purple-100 text-purple-800 border border-purple-200 font-extrabold shadow-2xs'
                         : 'bg-slate-100 text-slate-500 border border-slate-200'
                     }`}
                   >
-                    {isMajor ? (
+                    {isReady ? (
                       <>
                         <Sparkles className="w-2.5 h-2.5 text-purple-600" />
                         <span>พร้อมฝึกจริง</span>
@@ -627,7 +659,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 <div className="mt-2 w-full">
                   <span
                     className={`text-xs font-bold block leading-tight ${
-                      isMajor ? 'text-slate-800' : 'text-slate-600'
+                      isReady ? 'text-slate-800' : 'text-slate-600'
                     }`}
                   >
                     {s.name}
@@ -641,12 +673,12 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     <div className="flex items-center justify-between text-[10px]">
                       <span
                         className={
-                          isMajor ? 'text-purple-700 font-bold' : 'text-slate-400 font-medium'
+                          isReady ? 'text-purple-700 font-bold' : 'text-slate-400 font-medium'
                         }
                       >
-                        {isMajor ? `${prog.totalQuestions} ข้อ` : 'ตัวอย่าง 10 ข้อ'}
+                        {isReady ? `${prog.totalQuestions} ข้อ` : 'ตัวอย่าง 10 ข้อ'}
                       </span>
-                      {isMajor ? (
+                      {isReady ? (
                         <span
                           className={
                             prog.coveragePercent > 0
@@ -662,7 +694,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                         </span>
                       )}
                     </div>
-                    {isMajor && (
+                    {isReady && (
                       <div className="w-full h-1 bg-slate-100 rounded-full overflow-hidden">
                         <div
                           className={`h-full rounded-full transition-all duration-300 ${
@@ -681,13 +713,19 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
                 <div
                   className={`w-full pt-1.5 mt-1 border-t flex items-center justify-between text-[10px] font-bold ${
-                    isMajor
+                    isReady
                       ? 'border-purple-100 text-purple-700'
                       : 'border-slate-100 text-slate-400 font-medium'
                   }`}
                 >
-                  <span>{isMajor ? 'เลือกหมวดวิชาเอก →' : 'ล็อกชั่วคราว'}</span>
-                  {isMajor ? (
+                  <span>
+                    {isMajor
+                      ? 'เลือกหมวดวิชาเอก →'
+                      : isReady
+                      ? 'เลือกชุดข้อสอบ →'
+                      : 'ล็อกชั่วคราว'}
+                  </span>
+                  {isReady ? (
                     <ChevronRight className="w-3.5 h-3.5" />
                   ) : (
                     <Lock className="w-3 h-3 text-slate-400" />
@@ -923,6 +961,128 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   }
 
   // -------------------------------------------------------------
+  // STEP 3B: SELECT SUBJECT TOPIC / MOCK SET (สำหรับ ก3, ข3)
+  // -------------------------------------------------------------
+  if (currentStep === 'select_subject_topic') {
+    const subjQuestions = subjectQuestionsMap[selectedSubjectId] || []
+    const topicCountsMap = new Map<string, number>()
+    subjQuestions.forEach((q) => {
+      topicCountsMap.set(q.topic, (topicCountsMap.get(q.topic) || 0) + 1)
+    })
+
+    // Show ข้อสอบเสมือนจริง sets first, then other topics
+    const allTopics = Array.from(topicCountsMap.entries()).sort(([a], [b]) => {
+      const aMock = a.startsWith('ข้อสอบเสมือนจริง') ? 0 : 1
+      const bMock = b.startsWith('ข้อสอบเสมือนจริง') ? 0 : 1
+      if (aMock !== bMock) return aMock - bMock
+      return a.localeCompare(b, 'th')
+    })
+
+    return (
+      <div className="max-w-md mx-auto px-4 py-5 pb-28 flex flex-col gap-4 animate-fade-in">
+        {/* Back Button & Header */}
+        <div className="flex items-center justify-between">
+          <button
+            type="button"
+            onClick={() => setCurrentStep('select_subject')}
+            className="flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-slate-800 p-2 rounded-xl bg-white border border-slate-200 shadow-sm active:scale-95 transition-all"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            <span>เปลี่ยนวิชา</span>
+          </button>
+
+          <span className="text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-800 border border-blue-200">
+            {subjectMeta[selectedSubjectId]?.icon} {selectedSubjectObj?.name}
+          </span>
+        </div>
+
+        <div>
+          <h2 className="text-xl font-bold text-slate-800">เลือกชุดข้อสอบ / หัวข้อ</h2>
+          <p className="text-xs text-slate-500">เลือกฝึกข้อสอบเสมือนจริงทีละชุด หรือสุ่มรวมทั้งหมด</p>
+        </div>
+
+        {/* All questions in subject */}
+        <button
+          type="button"
+          onClick={() => {
+            setSelectedTopic('all')
+            setQuestionCount(20)
+            setIsShuffle(true)
+            setCurrentStep('configure')
+          }}
+          className="w-full p-4 rounded-3xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-md shadow-blue-500/20 flex items-center justify-between active:scale-[0.98] transition-all"
+        >
+          <div className="flex items-center gap-3">
+            <span className="text-2xl">{subjectMeta[selectedSubjectId]?.icon || '📖'}</span>
+            <div className="text-left">
+              <span className="text-sm font-bold block leading-tight">
+                รวมทุกชุดในวิชา{selectedSubjectObj?.name} ({subjQuestions.length} ข้อ)
+              </span>
+              <span className="text-[11px] text-blue-100 block mt-0.5">
+                สุ่มฝึกจากคลังข้อสอบทั้งหมดในหมวดนี้
+              </span>
+            </div>
+          </div>
+          <ChevronRight className="w-5 h-5 text-blue-200" />
+        </button>
+
+        {/* Individual exam sets & topics */}
+        <div className="flex flex-col gap-2">
+          {allTopics.map(([topicName, count], idx) => {
+            const isMockSet = topicName.startsWith('ข้อสอบเสมือนจริง')
+            return (
+              <button
+                key={topicName}
+                type="button"
+                onClick={() => {
+                  setSelectedTopic(topicName)
+                  setQuestionCount(0)
+                  setIsShuffle(!isMockSet)
+                  setCurrentStep('configure')
+                }}
+                className={`p-3.5 rounded-2xl border text-left transition-all flex items-center justify-between active:scale-[0.98] ${
+                  isMockSet
+                    ? 'bg-gradient-to-r from-indigo-50/70 to-white hover:from-indigo-50 border-indigo-200 text-slate-800 shadow-xs'
+                    : 'bg-white hover:bg-blue-50/50 border-slate-200 text-slate-800 shadow-xs'
+                }`}
+              >
+                <div className="flex items-center gap-2.5 min-w-0 pr-2">
+                  <span
+                    className={`w-7 h-7 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 ${
+                      isMockSet
+                        ? 'bg-indigo-100 text-indigo-700'
+                        : 'bg-slate-100 text-slate-600'
+                    }`}
+                  >
+                    {isMockSet ? '📋' : idx + 1}
+                  </span>
+                  <div className="min-w-0">
+                    <span className="text-xs font-bold leading-snug block line-clamp-2">
+                      {topicName}
+                    </span>
+                    {isMockSet && (
+                      <span className="text-[10px] text-indigo-600 font-medium">
+                        ข้อสอบเสมือนจริง ปี 2569 • ทำครบชุดตามลำดับ
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                <div className="shrink-0 flex items-center gap-1.5">
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">
+                    {count} ข้อ
+                  </span>
+                  <ChevronRight className="w-4 h-4 text-slate-400" />
+                </div>
+              </button>
+            )
+          })}
+        </div>
+      </div>
+    )
+  }
+
+  // -------------------------------------------------------------
   // STEP 4: CONFIGURE (จำนวนข้อ, สุ่ม, เริ่มทำข้อสอบ)
   // -------------------------------------------------------------
   return (
@@ -938,6 +1098,8 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               } else {
                 setCurrentStep('select_major_discipline')
               }
+            } else if (READY_SUBJECTS.has(selectedSubjectId)) {
+              setCurrentStep('select_subject_topic')
             } else {
               setCurrentStep('select_subject')
             }
@@ -946,7 +1108,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         >
           <ArrowLeft className="w-4 h-4" />
           <span>
-            {selectedSubjectId === 'kb-major' ? 'เปลี่ยนหัวข้อ' : 'เปลี่ยนวิชา'}
+            {READY_SUBJECTS.has(selectedSubjectId) ? 'เปลี่ยนชุด/หัวข้อ' : 'เปลี่ยนวิชา'}
           </span>
         </button>
 
@@ -966,7 +1128,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
               ? `วิชาเอก: ${selectedDiscipline === 'all' ? 'รวมทั้ง 4 หมวด' : selectedDiscipline}`
               : selectedSubjectObj?.name}
           </h2>
-          {selectedSubjectId === 'kb-major' && selectedTopic !== 'all' && (
+          {selectedTopic !== 'all' && (
             <span className="text-xs font-semibold text-purple-700 mt-1 block">
               เรื่อง: {selectedTopic}
             </span>

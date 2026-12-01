@@ -54,8 +54,8 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   const currentSelected = selectedAnswers[currentIndex]
   const isAnswered = currentSelected !== undefined
 
-  // Choice letters for Thai exam (ก, ข, ค, ง)
-  const choiceLabels = ['ก', 'ข', 'ค', 'ง']
+  // Choice letters for Thai exam (ก - ฉ)
+  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ']
 
   const handleSelectChoice = async (index: number) => {
     if (isAnswered) return // already answered
@@ -388,7 +388,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
               <span>คำอธิบายเฉลย:</span>
               <span className="text-emerald-600">ข้อ {choiceLabels[currentQ.answer]} ถูกต้อง</span>
             </div>
-            <p className="leading-relaxed text-slate-600">
+            <p className="leading-relaxed text-slate-600 whitespace-pre-line">
               <MathText text={currentQ.explanation} />
             </p>
           </div>

@@ -6,29 +6,39 @@ import type { Question } from '../types'
  * If any choice contains these, we keep the original order to preserve logic.
  */
 const RELATIVE_PATTERNS = [
-  /ข้อ\s*[กขคง]/,
-  /ทั้ง\s*[กขคง]/,
+  /ข้อ\s*[กขคงจฉ]/,
+  /ทั้ง\s*[กขคงจฉ]/,
   /ถูกทั้งข้อ/,
-  /เหมือนข้อ\s*[กขคง]/,
+  /เหมือนข้อ\s*[กขคงจฉ]/,
   /ถูกทุกข้อ/,
   /ผิดทุกข้อ/,
   /ไม่มีข้อถูก/,
-  /ไม่มีข้อใดถูก/
+  /ไม่มีข้อใดถูก/,
+  /ไม่มีข้อใดกล่าวถูก/,
+  /ไม่มีข้อใดกล่าวไม่ถูก/
 ]
 
-export function canShuffleChoices(choices?: string[]): boolean {
+export function canShuffleChoices(choices?: string[], explanation?: string): boolean {
   if (!choices || choices.length <= 1) return false
-  return !choices.some((c) => RELATIVE_PATTERNS.some((pattern) => pattern.test(c)))
+  if (choices.some((c) => RELATIVE_PATTERNS.some((pattern) => pattern.test(c)))) {
+    return false
+  }
+  // If explanation contains a letter-by-letter breakdown of choices (e.g. "ก. ผิด ... ข. ถูก"),
+  // preserve original choice order so the explanation letters remain accurate.
+  if (explanation && /(?:วิเคราะห์ตัวเลือก|(?:^|\n)\s*[-•]?\s*(?:ข้อ\s*)?ก\.\s*(?:ถูก|ผิด|ไม่ถูก))/.test(explanation)) {
+    return false
+  }
+  return true
 }
 
-const THAI_CHOICE_LABELS = ['ก', 'ข', 'ค', 'ง']
+const THAI_CHOICE_LABELS = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ']
 
 /**
  * Shuffles choices of a single question and recalculates the answer index,
  * dynamically updating the explanation's referenced choice letters if present.
  */
 export function shuffleQuestionChoices(question: Question): Question {
-  if (!canShuffleChoices(question.choices)) {
+  if (!canShuffleChoices(question.choices, question.explanation)) {
     return { ...question }
   }
 

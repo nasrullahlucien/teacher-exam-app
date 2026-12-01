@@ -298,19 +298,35 @@ interface SubjectCardProps {
   onPracticeTopic?: (topic: string) => void
 }
 
-const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, onPracticeTopic }) => {
-  const isMajor = subject.id === 'kb-major'
-  const majorCategories = [
+const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-law'])
+
+const SUBJECT_QUICK_TOPICS: Record<string, { id: string; label: string }[]> = {
+  'kb-major': [
     { id: '⚡ ฟิสิกส์', label: '⚡ ฟิสิกส์' },
     { id: '🧪 เคมี', label: '🧪 เคมี' },
     { id: '🧬 ชีววิทยา', label: '🧬 ชีววิทยา' },
     { id: '🪐 โลก ดาราศาสตร์ และอวกาศ', label: '🪐 โลก/ดาราศาสตร์' }
+  ],
+  'ka-civil': [
+    { id: 'ข้อสอบเสมือนจริง ก3 ชุด 1 (50 ข้อ)', label: '📝 ชุด 1 (50 ข้อ)' },
+    { id: 'ข้อสอบเสมือนจริง ก3 ชุด 2 (ยำรวมมิตร)', label: '🔥 ชุด 2 ยำรวม (50 ข้อ)' },
+    { id: 'ข้อสอบเสมือนจริง ก3 ชุด 3 (เรียงความ)', label: '✍️ ชุด 3 เรียงความ (20 ข้อ)' }
+  ],
+  'kb-law': [
+    { id: 'ข้อสอบเสมือนจริง ข3 ชุด 1 (ออเดิร์ฟ)', label: '📝 ชุด 1 ออเดิร์ฟ (25 ข้อ)' },
+    { id: 'ข้อสอบเสมือนจริง ข3 ชุด 2 (ผัดผักรวมมิตร)', label: '🔥 ชุด 2 รวมมิตร (25 ข้อ)' },
+    { id: 'ข้อสอบเสมือนจริง ข3 ชุด 3 (เรียงความสั้น)', label: '✍️ ชุด 3 เรียงความ (10 ข้อ)' }
   ]
+}
+
+const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, onPracticeTopic }) => {
+  const isReady = READY_SUBJECTS.has(subject.id)
+  const quickTopics = SUBJECT_QUICK_TOPICS[subject.id] || []
 
   return (
     <div
       className={`rounded-2xl p-4 border shadow-sm flex flex-col gap-3 transition-all ${
-        isMajor
+        isReady
           ? 'bg-gradient-to-br from-purple-50/40 via-white to-indigo-50/30 border-purple-200/90 shadow-md ring-1 ring-purple-300/40'
           : 'bg-white/80 border-slate-200/70 text-slate-500'
       }`}
@@ -318,10 +334,10 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
       <div className="flex items-start justify-between gap-2">
         <div>
           <div className="flex items-center gap-1.5">
-            <h3 className={`text-xs font-bold ${isMajor ? 'text-slate-800' : 'text-slate-700'}`}>
+            <h3 className={`text-xs font-bold ${isReady ? 'text-slate-800' : 'text-slate-700'}`}>
               {subject.name}
             </h3>
-            {isMajor ? (
+            {isReady ? (
               <span className="text-[9px] font-extrabold px-1.5 py-0.5 rounded-full bg-purple-100 text-purple-800 border border-purple-200 flex items-center gap-0.5">
                 <Sparkles className="w-2.5 h-2.5 text-purple-600" /> พร้อมใช้งาน
               </span>
@@ -332,13 +348,13 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
             )}
           </div>
           <span className="text-[10px] text-slate-400 block mt-0.5">
-            {isMajor
+            {isReady
               ? `คลังข้อสอบ: ${stats.totalQuestions} ข้อ | ทำแล้ว ${stats.totalAttempted} ครั้ง`
               : `ตัวอย่างข้อสอบ ${stats.totalQuestions} ข้อ • อยู่ระหว่างจัดทำ`}
           </span>
         </div>
 
-        {isMajor ? (
+        {isReady ? (
           <button
             onClick={onPractice}
             className="shrink-0 flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-semibold shadow-xs active:scale-95 transition-all"
@@ -350,7 +366,7 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
           <button
             onClick={() => {
               alert(
-                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "วิชาเอก (วิทยาศาสตร์)" ซึ่งมีข้อสอบพร้อมใช้งานแล้วกว่า 1,350 ข้อก่อนนะครับ!`
+                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "ข้าราชการที่ดี (130 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ที่พร้อมใช้งานแล้วครับ!`
               )
             }}
             className="shrink-0 flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 text-slate-400 text-xs font-semibold active:scale-95 transition-all"
@@ -361,20 +377,22 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
         )}
       </div>
 
-      {/* 4 Science Major Subcategories */}
-      {isMajor && (
+      {/* Quick Subcategories / Mock Exam Sets */}
+      {isReady && quickTopics.length > 0 && (
         <div className="pt-2 border-t border-slate-100 flex flex-col gap-1.5">
-          <span className="text-[10px] font-semibold text-slate-500">เลือกฝึกเฉพาะ 4 หมวดวิชาเอก:</span>
-          <div className="grid grid-cols-2 gap-1.5">
-            {majorCategories.map((cat) => (
+          <span className="text-[10px] font-semibold text-slate-500">
+            {subject.id === 'kb-major' ? 'เลือกฝึกเฉพาะ 4 หมวดวิชาเอก:' : 'เลือกฝึกข้อสอบเสมือนจริง 2569:'}
+          </span>
+          <div className={`grid ${quickTopics.length === 4 ? 'grid-cols-2' : 'grid-cols-1'} gap-1.5`}>
+            {quickTopics.map((cat) => (
               <button
                 key={cat.id}
                 type="button"
                 onClick={() => onPracticeTopic && onPracticeTopic(cat.id)}
                 className="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-slate-50 hover:bg-blue-50 border border-slate-200/80 text-[11px] font-semibold text-slate-700 hover:text-blue-700 active:scale-95 transition-all"
               >
-                <span>{cat.label}</span>
-                <span className="text-[10px] text-blue-500 font-normal">ฝึก →</span>
+                <span className="truncate">{cat.label}</span>
+                <span className="text-[10px] text-blue-500 font-normal shrink-0 ml-2">ฝึก →</span>
               </button>
             ))}
           </div>

@@ -41,7 +41,7 @@ export const MockExamSession: React.FC<MockExamSessionProps> = ({
   const [timeSpentSeconds, setTimeSpentSeconds] = useState(0)
   const timerRef = useRef<number | null>(null)
 
-  const choiceLabels = ['ก', 'ข', 'ค', 'ง']
+  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ']
 
   useEffect(() => {
     fetchSubjects().then(setSubjects)
@@ -316,7 +316,7 @@ export const MockExamSession: React.FC<MockExamSessionProps> = ({
                     )}
                   </div>
 
-                  <div className="bg-white/80 p-2.5 rounded-xl border border-slate-200/60 text-[11px] text-slate-600 leading-relaxed">
+                  <div className="bg-white/80 p-2.5 rounded-xl border border-slate-200/60 text-[11px] text-slate-600 leading-relaxed whitespace-pre-line">
                     <span className="font-bold text-slate-700 block mb-0.5">คำอธิบาย:</span>
                     <MathText text={q.explanation} />
                   </div>
