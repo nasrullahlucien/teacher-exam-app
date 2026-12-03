@@ -16,6 +16,7 @@ import type { Question, Subject, ExamQuestionDetail } from '../types'
 import { recordAnswer, saveExamHistory } from '../db'
 import { fetchSubjects } from '../services/dataLoader'
 import { MathText } from './MathText'
+import { getChoiceLabels } from '../utils/shuffleChoices'
 
 interface MockExamSessionProps {
   title: string
@@ -41,7 +42,8 @@ export const MockExamSession: React.FC<MockExamSessionProps> = ({
   const [timeSpentSeconds, setTimeSpentSeconds] = useState(0)
   const timerRef = useRef<number | null>(null)
 
-  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ']
+  const currentQ = questions[currentIndex]
+  const choiceLabels = getChoiceLabels(currentQ?.subject)
 
   useEffect(() => {
     fetchSubjects().then(setSubjects)
@@ -166,7 +168,6 @@ export const MockExamSession: React.FC<MockExamSessionProps> = ({
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
-  const currentQ = questions[currentIndex]
   const currentAnswer = userAnswers[currentIndex]
   const isFlagged = !!flaggedQuestions[currentIndex]
   const answeredCount = Object.keys(userAnswers).length
@@ -270,6 +271,7 @@ export const MockExamSession: React.FC<MockExamSessionProps> = ({
             {questions.map((q, idx) => {
               const userAns = userAnswers[idx]
               const isCorrect = userAns === q.answer
+              const qLabels = getChoiceLabels(q.subject)
 
               return (
                 <div
@@ -307,11 +309,11 @@ export const MockExamSession: React.FC<MockExamSessionProps> = ({
 
                   <div className="flex items-center gap-3 text-[11px] pt-1">
                     <span className="text-slate-600">
-                      คุณตอบ: <b>{userAns !== undefined ? choiceLabels[userAns] : 'ไม่ได้ตอบ'}</b>
+                      คุณตอบ: <b>{userAns !== undefined ? qLabels[userAns] : 'ไม่ได้ตอบ'}</b>
                     </span>
                     {!isCorrect && (
                       <span className="text-emerald-700 font-bold">
-                        เฉลยที่ถูก: {choiceLabels[q.answer]}
+                        เฉลยที่ถูก: {qLabels[q.answer]}
                       </span>
                     )}
                   </div>

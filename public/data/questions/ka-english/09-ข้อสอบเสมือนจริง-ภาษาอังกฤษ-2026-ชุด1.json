@@ -1,0 +1,752 @@
+[
+  {
+    "id": "ka-english-mock2026-s1-001",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "These are my cats. Their names ______ Lucky and Lovely.",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "of"
+    ],
+    "answer": 2,
+    "explanation": "ประธานคือ \"Their names\" (ชื่อของพวกมัน) ซึ่งเป็นพหูพจน์ จึงต้องใช้กริยาช่วยพหูพจน์คือ \"are\" (is/am ใช้กับเอกพจน์ ส่วน of เป็นคำบุพบท ไม่ใช่กริยา)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-002",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "There are 2 ________ and 2 ________ in the zoo.",
+    "choices": [
+      "tiger, deer",
+      "tiger, deers",
+      "tigers, deer",
+      "tigers, deers"
+    ],
+    "answer": 2,
+    "explanation": "หลังจำนวน \"2\" ต้องใช้คำนามพหูพจน์ โดย \"tiger\" (เสือ) เติม -s เป็น \"tigers\" ส่วน \"deer\" (กวาง) เป็นคำนามพหูพจน์เปลี่ยนรูปไม่เติม -s ใช้รูปเดิมคือ \"deer\" ทั้งเอกพจน์และพหูพจน์",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-003",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Ouch! My left ________ hurts.",
+    "choices": [
+      "foot",
+      "foots",
+      "feet",
+      "feets"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า \"My left ______\" หมายถึงเท้าซ้ายข้างเดียว (เอกพจน์) และกริยา \"hurts\" (เจ็บ) เติม -s ซึ่งสอดคล้องกับประธานเอกพจน์ จึงต้องใช้ \"foot\" (เท้า 1 ข้าง ส่วน \"feet\" คือรูปพหูพจน์)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-004",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "I am an introvert. That’s why I have ________ friends.",
+    "choices": [
+      "a little",
+      "a few",
+      "much",
+      "many"
+    ],
+    "answer": 1,
+    "explanation": "\"friends\" (เพื่อน) เป็นคำนามนับได้พหูพจน์ จึงใช้ได้กับ \"a few\" หรือ \"many\" (ส่วน a little และ much ใช้กับคำนามนับไม่ได้) และบริบทบอกว่าเป็น \"introvert\" (คนเก็บตัว/ชอบอยู่คนเดียว) จึงมีเพื่อนจำนวนไม่มาก ใช้ \"a few\" (มีอยู่บ้างเล็กน้อย)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-005",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Lisa is a famous worldwide. ______ family is originally from Buriram.",
+    "choices": [
+      "She",
+      "Her",
+      "His",
+      "Our"
+    ],
+    "answer": 1,
+    "explanation": "หน้าคำนาม \"family\" (ครอบครัว) ต้องใช้คำคุณศัพท์แสดงความเป็นเจ้าของ (Possessive Adjective) และประโยคแรกกล่าวถึง \"Lisa\" ซึ่งเป็นผู้หญิง จึงใช้ \"Her\" (ครอบครัวของเธอ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-006",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "My brother and I cooked dinner by _______ last night.",
+    "choices": [
+      "myself",
+      "yourself",
+      "himself",
+      "ourselves"
+    ],
+    "answer": 3,
+    "explanation": "ประธานคือ \"My brother and I\" (พี่/น้องชายของฉันและฉัน) เทียบเท่ากับสรรพนาม \"we\" (พวกเรา) เมื่อใช้กับโครงสร้าง \"by + reflexive pronoun\" (ทำด้วยตัวเอง) จึงต้องใช้ \"ourselves\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-007",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "A: Can I borrow your money?\nB: I don’t have __________.",
+    "choices": [
+      "some",
+      "any",
+      "nothing",
+      "something"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคคำตอบเป็นประโยคปฏิเสธ (\"I don’t have...\") จึงต้องใช้ \"any\" (บ้าง/เลย) ส่วน \"some\" และ \"something\" ใช้ในประโยคบอกเล่า และ \"nothing\" ไม่ใช้ซ้อนกับรูปปฏิเสธ don't",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-008",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "All students ________ very hard right now.",
+    "choices": [
+      "study",
+      "studies",
+      "is studying",
+      "are studying"
+    ],
+    "answer": 3,
+    "explanation": "คำบอกเวลา \"right now\" (ตอนนี้/ขณะนี้) บ่งบอกว่าเป็น Present Continuous Tense (is/am/are + V.ing) และประธาน \"All students\" เป็นพหูพจน์ จึงใช้ \"are studying\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-009",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Jim usually ________ a bus to school.",
+    "choices": [
+      "take",
+      "takes",
+      "is taking",
+      "are taking"
+    ],
+    "answer": 1,
+    "explanation": "คำบอกความถี่ \"usually\" (เป็นประจำ/โดยปกติ) ใช้กับ Present Simple Tense เมื่อประธานคือ \"Jim\" (เอกพจน์บุรุษที่ 3) กริยาจึงต้องเติม -s เป็น \"takes\" (\"take a bus\" หมายถึง ขึ้นรถโดยสาร)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-010",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "My name is Patharaporn, but you can _______ me Tipp.",
+    "choices": [
+      "call",
+      "calls",
+      "calling",
+      "to call"
+    ],
+    "answer": 0,
+    "explanation": "หลังกริยาช่วย (Modal Verb) เช่น \"can\" (สามารถ) ต้องตามด้วยกริยาช่องที่ 1 รูปเดิมไม่ผัน (Bare Infinitive) จึงใช้ \"call\" (\"call me...\" หมายถึง เรียกฉันว่า...)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-011",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "I don’t prefer this dress. It won’t _______ my red shirt.",
+    "choices": [
+      "fit",
+      "wear",
+      "suit",
+      "Choose"
+    ],
+    "answer": 2,
+    "explanation": "\"suit\" แปลว่า เหมาะสม/เข้ากันได้ดี (ในแง่สีสัน รูปแบบ หรือลุค) เมื่อเทียบกับเสื้อเชิ้ตสีแดง ส่วน \"fit\" ใช้เรื่องขนาดพอดีตัว, \"wear\" แปลว่า สวมใส่ และ \"choose\" แปลว่า เลือก",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-012",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Maldive is a tropical country with __________ islands which is surrounded by white sand beaches.",
+    "choices": [
+      "attractive",
+      "ordinary",
+      "crowded",
+      "polluted"
+    ],
+    "answer": 0,
+    "explanation": "บริบทกล่าวถึงหมู่เกาะที่รายล้อมด้วยหาดทรายขาว (\"white sand beaches\") ซึ่งเป็นลักษณะเชิงบวก จึงเลือก \"attractive\" (สวยงาม/น่าดึงดูดใจ) ส่วน ordinary = ธรรมดา, crowded = แออัด และ polluted = มีมลพิษ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-013",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Please __________ your shoes before entering.",
+    "choices": [
+      "take in",
+      "take off",
+      "take care",
+      "take away"
+    ],
+    "answer": 1,
+    "explanation": "กริยาวลี \"take off\" แปลว่า ถอดออก (เช่น ถอดรองเท้า/เสื้อผ้า) ส่วน take in = รับเข้า/เข้าใจ, take care = ดูแล และ take away = นำออกไป/ซื้อกลับบ้าน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-014",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "My monthly ________ is enough to pay for my rent and food.",
+    "choices": [
+      "employment",
+      "attendance",
+      "salary",
+      "retirement"
+    ],
+    "answer": 2,
+    "explanation": "\"salary\" แปลว่า เงินเดือน (\"monthly salary\" = เงินเดือนรายเดือน) ซึ่งเพียงพอสำหรับจ่ายค่าเช่า (\"rent\") และค่าอาหาร ส่วน employment = การจ้างงาน, attendance = การเข้าร่วม และ retirement = การเกษียณอายุ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-015",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "My grandfather receives a monthly ________ after retiring from his job.",
+    "choices": [
+      "attendance",
+      "salary",
+      "pension",
+      "absence"
+    ],
+    "answer": 2,
+    "explanation": "\"pension\" แปลว่า เงินบำนาญ ซึ่งเป็นเงินที่ได้รับเป็นรายเดือนหลังเกษียณอายุ (\"after retiring\") ส่วน salary = เงินเดือนขณะทำงาน, attendance = การเข้าร่วม และ absence = การขาดงาน/ไม่อยู่",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-016",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Sarah is _________ from work because she has a high fever.",
+    "choices": [
+      "absent",
+      "abnormal",
+      "employed",
+      "available"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน \"be absent from work\" แปลว่า ขาดงาน/ลางาน เพราะมีไข้สูง (\"high fever\") ส่วน abnormal = ผิดปกติ, employed = มีงานทำ และ available = ว่าง/พร้อมใช้งาน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-017",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "The principal did not ________ our request for a school trip.",
+    "choices": [
+      "attend",
+      "approve",
+      "contribute",
+      "confirm"
+    ],
+    "answer": 1,
+    "explanation": "\"approve\" แปลว่า อนุมัติ/เห็นชอบ ซึ่งเข้ากับคำว่า \"our request\" (คำร้องขอของเรา) ในบริบทที่ผู้อำนวยการ (\"principal\") ไม่อนุมัติคำขอไปทัศนศึกษา ส่วน attend = เข้าร่วม, contribute = มีส่วนร่วม/บริจาค และ confirm = ยืนยัน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-018",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "We will ________ the meeting at 9:00 a.m. tomorrow.",
+    "choices": [
+      "achieve",
+      "apply",
+      "attend",
+      "believe"
+    ],
+    "answer": 2,
+    "explanation": "\"attend the meeting\" เป็นคำที่ใช้คู่กัน แปลว่า เข้าร่วมการประชุม ส่วน achieve = บรรลุผล, apply = สมัคร/นำไปใช้ และ believe = เชื่อ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-019",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "If you study hard, you can ________ your goals.",
+    "choices": [
+      "achieve",
+      "attend",
+      "avoid",
+      "approve"
+    ],
+    "answer": 0,
+    "explanation": "\"achieve your goals\" แปลว่า บรรลุเป้าหมายของคุณ ส่วน attend = เข้าร่วม, avoid = หลีกเลี่ยง และ approve = อนุมัติ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-020",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Please wear a helmet to ________ serious injuries while riding a bike.",
+    "choices": [
+      "avoid",
+      "contribute",
+      "confirm",
+      "complete"
+    ],
+    "answer": 0,
+    "explanation": "\"avoid\" แปลว่า หลีกเลี่ยง/ป้องกัน (\"avoid serious injuries\" = หลีกเลี่ยงการบาดเจ็บรุนแรง) จากการสวมหมวกกันน็อกขณะขี่จักรยาน ส่วน contribute = มีส่วนร่วม, confirm = ยืนยัน และ complete = ทำให้สมบูรณ์",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-021",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Jane: Excuse me, sir. I think you’ve dropped your wallet.\nPeter: Oh, yes, it’s mine. Thank you so much!\nJane: _____________.",
+    "choices": [
+      "Never mind",
+      "Don’t mention it",
+      "I really appreciate it",
+      "You should be more careful"
+    ],
+    "answer": 1,
+    "explanation": "\"Don’t mention it\" แปลว่า ไม่เป็นไร/ด้วยความยินดี ใช้ตอบรับคำขอบคุณ (\"Thank you so much!\") อย่างสุภาพ ส่วน \"Never mind\" ใช้ตอบรับคำขอโทษ (\"I'm sorry\") และ \"I really appreciate it\" แปลว่า ฉันซาบซึ้งใจมาก (ใช้พูดขอบคุณ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-022",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Paul: Would you like to go to the beach with me next weekend?\nMark: Thank you for asking, but __________.",
+    "choices": [
+      "I’d love to",
+      "I’m on holiday",
+      "I’m afraid I can’t",
+      "it sounds interesting"
+    ],
+    "answer": 2,
+    "explanation": "คำเชื่อม \"but\" (แต่) แสดงการปฏิเสธคำชวนอย่างสุภาพ จึงใช้ \"I’m afraid I can’t\" (เกรงว่าฉันคงไปไม่ได้) ส่วนตัวเลือกอื่นเป็นการตอบรับหรือให้ข้อมูลที่ไม่สอดคล้องกับการปฏิเสธคำชวนในสุดสัปดาห์หน้า",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-023",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "George: Do you mind if I smoke here?\nLisa: No, ____________.",
+    "choices": [
+      "please go ahead",
+      "I am allergic to smoke",
+      "smoking is bad for your health",
+      "please go smoke somewhere else"
+    ],
+    "answer": 0,
+    "explanation": "คำถาม \"Do you mind if I...?\" (คุณจะรังเกียจไหมถ้าฉันจะ...?) เมื่อตอบว่า \"No\" หมายถึง \"ไม่รังเกียจ/เชิญได้เลย\" จึงต้องตามด้วย \"please go ahead\" (เชิญสูบได้เลย) เพื่อให้อนุญาตอย่างสอดคล้องกัน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-024",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Dean: ____________________?\nWill: Yes, please. I lost my passport. Can you help me find it?",
+    "choices": [
+      "Can you give me a hand",
+      "Have you lost something",
+      "Would you like some help",
+      "Do you have any problem"
+    ],
+    "answer": 2,
+    "explanation": "Will ตอบรับว่า \"Yes, please.\" (ครับ/ค่ะ รบกวนด้วย) พร้อมเล่าว่าทำหนังสือเดินทางหาย แสดงว่า Dean กำลังเสนอความช่วยเหลือ จึงต้องถามว่า \"Would you like some help?\" (ให้ฉันช่วยไหม) ส่วน \"Can you give me a hand?\" คือการขอให้ช่วย ไม่ใช่เสนอความช่วยเหลือ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-025",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Tess: You look sad. _______(25)_______?\nTim: I just broke up with my girlfriend.\nTess: _______(26)_______.\n\nChoose the best word/expression for blank (25).",
+    "choices": [
+      "What’s wrong?",
+      "May I help you?",
+      "What’s your secret?",
+      "How did it happen?"
+    ],
+    "answer": 0,
+    "explanation": "Tess เห็น Tim ดูเศร้า (\"You look sad.\") จึงถามว่าเกิดอะไรขึ้น โดยใช้สำนวน \"What’s wrong?\" (เป็นอะไรไป/เกิดอะไรขึ้นเหรอ?) เพื่อให้ Tim เล่าสาเหตุที่เพิ่งเลิกกับแฟน (\"broke up with my girlfriend\")",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-026",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Tess: You look sad. _______(25)_______?\nTim: I just broke up with my girlfriend.\nTess: _______(26)_______.\n\nChoose the best word/expression for blank (26).",
+    "choices": [
+      "Get well soon.",
+      "I’m so happy for you.",
+      "I’m so sorry to hear that.",
+      "I’m so sorry for your loss."
+    ],
+    "answer": 2,
+    "explanation": "เมื่อฟังข่าวร้ายเรื่องเลิกกับแฟน (\"broke up\") ควรแสดงความเห็นใจด้วยคำว่า \"I’m so sorry to hear that.\" (เสียใจที่ได้ยินแบบนั้นนะ) ส่วน \"Get well soon.\" ใช้กับคนป่วย และ \"I’m so sorry for your loss.\" ใช้แสดงความเสียใจเมื่อมีคนเสียชีวิต",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-027",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Adam: Do you have any plans for New Year?\nAlex: I’m having a countdown party at my house. ____(27)____.\nAdam: Me? I’ll probably just stay home.\nAlex: _____(28)_____.\n\nChoose the best word/expression for blank (27).",
+    "choices": [
+      "What about you?",
+      "What will you do?",
+      "What about your home?",
+      "What will next year bring?"
+    ],
+    "answer": 0,
+    "explanation": "คำตอบของ Adam เริ่มต้นว่า \"Me?\" (ฉันน่ะเหรอ?) แสดงว่า Alex เพิ่งถามย้อนกลับไปหา Adam หลังจากเล่าแผนของตัวเองจบ ดังนั้น \"What about you?\" (แล้วคุณล่ะ?) จึงเหมาะสมที่สุด",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-028",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Adam: Do you have any plans for New Year?\nAlex: I’m having a countdown party at my house. ____(27)____.\nAdam: Me? I’ll probably just stay home.\nAlex: _____(28)_____.\n\nChoose the best word/expression for blank (28).",
+    "choices": [
+      "Why don’t you celebrate?",
+      "Why don’t you have some fun?",
+      "Why don’t you invite some friends?",
+      "Why don’t you join the party with us?"
+    ],
+    "answer": 3,
+    "explanation": "เมื่อรู้ว่า Adam อาจจะอยู่บ้านเฉย ๆ Alex ซึ่งจัดปาร์ตี้เคาต์ดาวน์ที่บ้านจึงชวนอย่างเป็นมิตรว่า \"Why don’t you join the party with us?\" (ทำไมไม่มาร่วมปาร์ตี้กับพวกเราล่ะ?) ซึ่งเชื่อมโยงกับบริบทปาร์ตี้ก่อนหน้าโดยตรง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-029",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Nui: I heard you have a farang boyfriend. __________________.\nTipp: He has blonde hair and blue eyes. Very tall and handsome!",
+    "choices": [
+      "What does he do?",
+      "What does he like?",
+      "What does he look like?",
+      "What is he looking for?"
+    ],
+    "answer": 2,
+    "explanation": "Tipp ตอบบรรยายรูปร่างหน้าตา (\"blonde hair and blue eyes. Very tall and handsome!\") ดังนั้นคำถามที่ถูกต้องคือ \"What does he look like?\" (เขามีหน้าตา/รูปร่างเป็นอย่างไร) ส่วน \"What does he do?\" ถามอาชีพ และ \"What does he like?\" ถามความชอบ/นิสัย",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-030",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Viay: Welcome to my house. __________________.\nTipp: Thank you. Wow! What a beautiful living room!",
+    "choices": [
+      "Please make yourself at home.",
+      "What would you like for dinner?",
+      "What do you think about my living room?",
+      "My kids and husband are not home right now."
+    ],
+    "answer": 0,
+    "explanation": "เมื่อต้อนรับแขกเข้าบ้าน (\"Welcome to my house.\") เจ้าบ้านนิยมใช้สำนวน \"Please make yourself at home.\" (เชิญทำตัวตามสบายเหมือนอยู่บ้านตัวเองเลยนะ) ซึ่งแขกก็ตอบขอบคุณและชมห้องรับแขกต่อได้อย่างเป็นธรรมชาติ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-031",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "\"Triam Udom Suksa School\" is holding the Grade 10 entrance exam at IMPACT Muang Thong Thani. Route users are advised to avoid traffic jams, plan their travel, and allow extra time.\nOn 7 March 2026, Triam Udom Suksa School is conducting the entrance exam for Grade 10 students for the academic year 2026 (the 89th cohort) with the exam venue at Challenger Halls 2-3, IMPACT Muang Thong Thani.\nIt is recommended to travel by the Pink Line MRT to avoid traffic congestion, alighting at IMPACT Muang Thong Thani station (MT01) Exit 3, and use the skywalk to enter Challenger Hall.\n\nExam schedule\n6:00 a.m. – Examinees may enter the building (rest in the lobby area of Challenger Halls 2-3).\n7:30–8:30 a.m. – Examinees allowed to enter exam rooms.\n8:30 a.m.–1:00 p.m. – Exam period.\n10:45–11:15 a.m. – Snack break inside exam rooms.\n1:30–2:00 p.m. – Exit exam rooms.\n\nWhere will the Grade 10 entrance exam be held?",
+    "choices": [
+      "Challenger Halls 2–3, IMPACT Muang Thong Thani",
+      "Triam Udom Suksa School campus",
+      "Queen Sirikit National Convention Center",
+      "Don Mueang Airport"
+    ],
+    "answer": 0,
+    "explanation": "บทความระบุชัดเจนว่า \"with the exam venue at Challenger Halls 2-3, IMPACT Muang Thong Thani\" (\"venue\" แปลว่า สถานที่จัดงาน/สนามสอบ) ดังนั้นการสอบเข้า ม.4 จึงจัดขึ้นที่ Challenger Halls 2–3 เมืองทองธานี",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-032",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "\"Triam Udom Suksa School\" is holding the Grade 10 entrance exam at IMPACT Muang Thong Thani. Route users are advised to avoid traffic jams, plan their travel, and allow extra time.\nOn 7 March 2026, Triam Udom Suksa School is conducting the entrance exam for Grade 10 students for the academic year 2026 (the 89th cohort) with the exam venue at Challenger Halls 2-3, IMPACT Muang Thong Thani.\nIt is recommended to travel by the Pink Line MRT to avoid traffic congestion, alighting at IMPACT Muang Thong Thani station (MT01) Exit 3, and use the skywalk to enter Challenger Hall.\n\nExam schedule\n6:00 a.m. – Examinees may enter the building (rest in the lobby area of Challenger Halls 2-3).\n7:30–8:30 a.m. – Examinees allowed to enter exam rooms.\n8:30 a.m.–1:00 p.m. – Exam period.\n10:45–11:15 a.m. – Snack break inside exam rooms.\n1:30–2:00 p.m. – Exit exam rooms.\n\nWhat is the recommended way to travel to the exam venue?",
+    "choices": [
+      "By bus to Exit 1",
+      "By the Blue Line MRT",
+      "By the Pink Line MRT",
+      "By taxi only"
+    ],
+    "answer": 2,
+    "explanation": "เนื้อหาระบุว่า \"It is recommended to travel by the Pink Line MRT to avoid traffic congestion\" (แนะนำให้เดินทางด้วยรถไฟฟ้าสายสีชมพูเพื่อหลีกเลี่ยงการจราจรติดขัด) จึงตอบ \"By the Pink Line MRT\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-033",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "\"Triam Udom Suksa School\" is holding the Grade 10 entrance exam at IMPACT Muang Thong Thani. Route users are advised to avoid traffic jams, plan their travel, and allow extra time.\nOn 7 March 2026, Triam Udom Suksa School is conducting the entrance exam for Grade 10 students for the academic year 2026 (the 89th cohort) with the exam venue at Challenger Halls 2-3, IMPACT Muang Thong Thani.\nIt is recommended to travel by the Pink Line MRT to avoid traffic congestion, alighting at IMPACT Muang Thong Thani station (MT01) Exit 3, and use the skywalk to enter Challenger Hall.\n\nExam schedule\n6:00 a.m. – Examinees may enter the building (rest in the lobby area of Challenger Halls 2-3).\n7:30–8:30 a.m. – Examinees allowed to enter exam rooms.\n8:30 a.m.–1:00 p.m. – Exam period.\n10:45–11:15 a.m. – Snack break inside exam rooms.\n1:30–2:00 p.m. – Exit exam rooms.\n\nDuring what time are examinees allowed to enter the exam rooms?",
+    "choices": [
+      "6:00–7:00 a.m.",
+      "7:30–8:30 a.m.",
+      "8:30–9:30 a.m.",
+      "1:30–2:00 p.m."
+    ],
+    "answer": 1,
+    "explanation": "ในตารางกำหนดการสอบ (Exam schedule) ระบุว่า \"7:30–8:30 a.m. – Examinees allowed to enter exam rooms.\" (อนุญาตให้ผู้เข้าสอบเข้าห้องสอบได้เวลา 7:30–8:30 น.) ส่วน 6:00 a.m. เป็นเวลาเข้าตัวอาคารเท่านั้น",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-034",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "\"Triam Udom Suksa School\" is holding the Grade 10 entrance exam at IMPACT Muang Thong Thani. Route users are advised to avoid traffic jams, plan their travel, and allow extra time.\nOn 7 March 2026, Triam Udom Suksa School is conducting the entrance exam for Grade 10 students for the academic year 2026 (the 89th cohort) with the exam venue at Challenger Halls 2-3, IMPACT Muang Thong Thani.\nIt is recommended to travel by the Pink Line MRT to avoid traffic congestion, alighting at IMPACT Muang Thong Thani station (MT01) Exit 3, and use the skywalk to enter Challenger Hall.\n\nExam schedule\n6:00 a.m. – Examinees may enter the building (rest in the lobby area of Challenger Halls 2-3).\n7:30–8:30 a.m. – Examinees allowed to enter exam rooms.\n8:30 a.m.–1:00 p.m. – Exam period.\n10:45–11:15 a.m. – Snack break inside exam rooms.\n1:30–2:00 p.m. – Exit exam rooms.\n\nWhen is the snack break scheduled?",
+    "choices": [
+      "8:30–9:00 a.m.",
+      "10:45–11:15 a.m.",
+      "11:30 a.m.–12:00 p.m.",
+      "1:00–1:30 p.m."
+    ],
+    "answer": 1,
+    "explanation": "ในตารางกำหนดการสอบระบุว่า \"10:45–11:15 a.m. – Snack break inside exam rooms.\" (เวลาพักรับประทานอาหารว่างภายในห้องสอบคือ 10:45–11:15 น.)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-035",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "\"Triam Udom Suksa School\" is holding the Grade 10 entrance exam at IMPACT Muang Thong Thani. Route users are advised to avoid traffic jams, plan their travel, and allow extra time.\nOn 7 March 2026, Triam Udom Suksa School is conducting the entrance exam for Grade 10 students for the academic year 2026 (the 89th cohort) with the exam venue at Challenger Halls 2-3, IMPACT Muang Thong Thani.\nIt is recommended to travel by the Pink Line MRT to avoid traffic congestion, alighting at IMPACT Muang Thong Thani station (MT01) Exit 3, and use the skywalk to enter Challenger Hall.\n\nExam schedule\n6:00 a.m. – Examinees may enter the building (rest in the lobby area of Challenger Halls 2-3).\n7:30–8:30 a.m. – Examinees allowed to enter exam rooms.\n8:30 a.m.–1:00 p.m. – Exam period.\n10:45–11:15 a.m. – Snack break inside exam rooms.\n1:30–2:00 p.m. – Exit exam rooms.\n\nWhich word has the closest meaning to \"alighting\"?",
+    "choices": [
+      "getting off",
+      "getting on",
+      "looking for",
+      "driving toward"
+    ],
+    "answer": 0,
+    "explanation": "กริยา \"alight\" (ในที่นี้คือ \"alighting at IMPACT Muang Thong Thani station\") แปลว่า ลงจากรถ/รถไฟ จึงมีความหมายใกล้เคียงกับ \"getting off\" (ลงจากพาหนะ) ส่วน getting on = ขึ้นรถ, looking for = มองหา และ driving toward = ขับรถมุ่งหน้าไป",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-036",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Back to books - Sweden's schools cutting back on digital learning\n\nThe Swedish government is encouraging schools to use more printed books, paper, and pens instead of digital devices. The goal is to improve students' reading, writing, and concentration after literacy levels and international test scores fell in recent years.\n\nSweden was one of the first countries to use laptops and tablets in schools. By 2015, most high school students had their own digital device, and tablets were introduced in preschools in 2019. However, the current government believes that young children learn better without screens.\n\nSince 2025, preschools no longer have to use digital tools, and children under two are not given tablets. Later this year, mobile phones will also be banned in schools. The government has spent more than 2.1 billion krona on new textbooks, and a new curriculum that focuses on printed books will begin in 2028.\n\nMany experts say that reading printed books helps students focus and understand information better. However, some teachers and technology experts believe digital skills are still important for future jobs. They think schools should teach students how to use technology wisely instead of removing it completely.\n\nWhat is the main purpose of Sweden's new education policy?",
+    "choices": [
+      "To give every student a tablet",
+      "To reduce the number of schools",
+      "To prepare students for online learning only",
+      "To improve students' reading, writing, and concentration"
+    ],
+    "answer": 3,
+    "explanation": "ในย่อหน้าแรกของบทความระบุไว้ชัดเจนว่าเป้าหมาย (goal) ของนโยบายคือการพัฒนาทักษะการอ่าน การเขียน และสมาธิของนักเรียน (\"improve students' reading, writing, and concentration\") หลังระดับการรู้หนังสือและคะแนนสอบตกลง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-037",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Back to books - Sweden's schools cutting back on digital learning\n\nThe Swedish government is encouraging schools to use more printed books, paper, and pens instead of digital devices. The goal is to improve students' reading, writing, and concentration after literacy levels and international test scores fell in recent years.\n\nSweden was one of the first countries to use laptops and tablets in schools. By 2015, most high school students had their own digital device, and tablets were introduced in preschools in 2019. However, the current government believes that young children learn better without screens.\n\nSince 2025, preschools no longer have to use digital tools, and children under two are not given tablets. Later this year, mobile phones will also be banned in schools. The government has spent more than 2.1 billion krona on new textbooks, and a new curriculum that focuses on printed books will begin in 2028.\n\nMany experts say that reading printed books helps students focus and understand information better. However, some teachers and technology experts believe digital skills are still important for future jobs. They think schools should teach students how to use technology wisely instead of removing it completely.\n\nWhy has the Swedish government changed its approach to education?",
+    "choices": [
+      "Because students asked for more homework",
+      "Because literacy levels and test scores have fallen",
+      "Because schools do not have enough computers",
+      "Because printed books are cheaper than tablets"
+    ],
+    "answer": 1,
+    "explanation": "บทความระบุว่ารัฐบาลสวีเดนปรับแนวทางเนื่องจากระดับการรู้หนังสือ (literacy levels) และคะแนนสอบระดับนานาชาติลดลงในช่วงไม่กี่ปีที่ผ่านมา (\"after literacy levels and international test scores fell in recent years\")",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-038",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Back to books - Sweden's schools cutting back on digital learning\n\nThe Swedish government is encouraging schools to use more printed books, paper, and pens instead of digital devices. The goal is to improve students' reading, writing, and concentration after literacy levels and international test scores fell in recent years.\n\nSweden was one of the first countries to use laptops and tablets in schools. By 2015, most high school students had their own digital device, and tablets were introduced in preschools in 2019. However, the current government believes that young children learn better without screens.\n\nSince 2025, preschools no longer have to use digital tools, and children under two are not given tablets. Later this year, mobile phones will also be banned in schools. The government has spent more than 2.1 billion krona on new textbooks, and a new curriculum that focuses on printed books will begin in 2028.\n\nMany experts say that reading printed books helps students focus and understand information better. However, some teachers and technology experts believe digital skills are still important for future jobs. They think schools should teach students how to use technology wisely instead of removing it completely.\n\nWhat will happen in Swedish schools later this year?",
+    "choices": [
+      "All students will receive free laptops.",
+      "Mobile phones will be banned in schools.",
+      "Tablets will be given to preschool children.",
+      "Students will take all exams online."
+    ],
+    "answer": 1,
+    "explanation": "ในย่อหน้าที่สามระบุว่าปลายปีนี้โทรศัพท์มือถือจะถูกห้ามใช้ในโรงเรียน (\"Later this year, mobile phones will also be banned in schools.\") โดยคำว่า ban แปลว่า ห้ามหรือสั่งห้าม",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-039",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Back to books - Sweden's schools cutting back on digital learning\n\nThe Swedish government is encouraging schools to use more printed books, paper, and pens instead of digital devices. The goal is to improve students' reading, writing, and concentration after literacy levels and international test scores fell in recent years.\n\nSweden was one of the first countries to use laptops and tablets in schools. By 2015, most high school students had their own digital device, and tablets were introduced in preschools in 2019. However, the current government believes that young children learn better without screens.\n\nSince 2025, preschools no longer have to use digital tools, and children under two are not given tablets. Later this year, mobile phones will also be banned in schools. The government has spent more than 2.1 billion krona on new textbooks, and a new curriculum that focuses on printed books will begin in 2028.\n\nMany experts say that reading printed books helps students focus and understand information better. However, some teachers and technology experts believe digital skills are still important for future jobs. They think schools should teach students how to use technology wisely instead of removing it completely.\n\nWhat do some experts believe about printed books?",
+    "choices": [
+      "They are too expensive for schools.",
+      "They are only useful for young children.",
+      "They should replace all technology.",
+      "They help students focus and understand better."
+    ],
+    "answer": 3,
+    "explanation": "ประโยคแรกของย่อหน้าสุดท้ายกล่าวว่าผู้เชี่ยวชาญหลายคนเห็นว่าการอ่านหนังสือสิ่งพิมพ์ช่วยให้นักเรียนมีสมาธิ (focus) และเข้าใจข้อมูลได้ดีขึ้น (\"helps students focus and understand information better\")",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-040",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Back to books - Sweden's schools cutting back on digital learning\n\nThe Swedish government is encouraging schools to use more printed books, paper, and pens instead of digital devices. The goal is to improve students' reading, writing, and concentration after literacy levels and international test scores fell in recent years.\n\nSweden was one of the first countries to use laptops and tablets in schools. By 2015, most high school students had their own digital device, and tablets were introduced in preschools in 2019. However, the current government believes that young children learn better without screens.\n\nSince 2025, preschools no longer have to use digital tools, and children under two are not given tablets. Later this year, mobile phones will also be banned in schools. The government has spent more than 2.1 billion krona on new textbooks, and a new curriculum that focuses on printed books will begin in 2028.\n\nMany experts say that reading printed books helps students focus and understand information better. However, some teachers and technology experts believe digital skills are still important for future jobs. They think schools should teach students how to use technology wisely instead of removing it completely.\n\nIn the last sentence, what does the word \"They\" refer to?\n\"They think schools should teach students how to use technology wisely instead of removing it completely.\"",
+    "choices": [
+      "The teachers and technology experts",
+      "The students",
+      "The Swedish government",
+      "The printed books"
+    ],
+    "answer": 0,
+    "explanation": "สรรพนาม \"They\" ในประโยคสุดท้ายอ้างถึงประธานพหูพจน์ในประโยคก่อนหน้า คือ ครูและผู้เชี่ยวชาญด้านเทคโนโลยีบางส่วน (\"some teachers and technology experts\") ที่เชื่อว่าทักษะดิจิทัลยังคงสำคัญต่อการทำงานในอนาคต",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-041",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Back to books - Sweden's schools cutting back on digital learning\n\nThe Swedish government is encouraging schools to use more printed books, paper, and pens instead of digital devices. The goal is to improve students' reading, writing, and concentration after literacy levels and international test scores fell in recent years.\n\nSweden was one of the first countries to use laptops and tablets in schools. By 2015, most high school students had their own digital device, and tablets were introduced in preschools in 2019. However, the current government believes that young children learn better without screens.\n\nSince 2025, preschools no longer have to use digital tools, and children under two are not given tablets. Later this year, mobile phones will also be banned in schools. The government has spent more than 2.1 billion krona on new textbooks, and a new curriculum that focuses on printed books will begin in 2028.\n\nMany experts say that reading printed books helps students focus and understand information better. However, some teachers and technology experts believe digital skills are still important for future jobs. They think schools should teach students how to use technology wisely instead of removing it completely.\n\nWhich word is closest in meaning to \"wisely\" in the passage?",
+    "choices": [
+      "carefully",
+      "quickly",
+      "secretly",
+      "loudly"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า \"wisely\" แปลว่า อย่างชาญฉลาดหรืออย่างรอบคอบ ซึ่งมีความหมายใกล้เคียงกับ \"carefully\" (อย่างระมัดระวัง/รอบคอบ) มากที่สุด ส่วนตัวเลือกอื่นแปลว่า อย่างรวดเร็ว (quickly), อย่างลับๆ (secretly) และอย่างเสียงดัง (loudly)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-042",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Back to books - Sweden's schools cutting back on digital learning\n\nThe Swedish government is encouraging schools to use more printed books, paper, and pens instead of digital devices. The goal is to improve students' reading, writing, and concentration after literacy levels and international test scores fell in recent years.\n\nSweden was one of the first countries to use laptops and tablets in schools. By 2015, most high school students had their own digital device, and tablets were introduced in preschools in 2019. However, the current government believes that young children learn better without screens.\n\nSince 2025, preschools no longer have to use digital tools, and children under two are not given tablets. Later this year, mobile phones will also be banned in schools. The government has spent more than 2.1 billion krona on new textbooks, and a new curriculum that focuses on printed books will begin in 2028.\n\nMany experts say that reading printed books helps students focus and understand information better. However, some teachers and technology experts believe digital skills are still important for future jobs. They think schools should teach students how to use technology wisely instead of removing it completely.\n\nWhich statement is true according to the passage?",
+    "choices": [
+      "Sweden has stopped using books in schools.",
+      "Children under two are given tablets in preschools.",
+      "A new curriculum focusing on printed books will begin in 2028.",
+      "All experts agree that digital devices should be removed from schools."
+    ],
+    "answer": 2,
+    "explanation": "ข้อความในย่อหน้าที่สามระบุตรงกับตัวเลือก C ว่าหลักสูตรใหม่ (new curriculum) ที่เน้นหนังสือสิ่งพิมพ์จะเริ่มใช้ในปี 2028 ส่วนตัวเลือก A, B และ D ขัดแย้งกับเนื้อหาในบทความ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-043",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Could you ________ how this machine works?",
+    "choices": [
+      "improve",
+      "explain",
+      "participate",
+      "decide"
+    ],
+    "answer": 1,
+    "explanation": "ใช้คำว่า \"explain\" (อธิบาย) เพื่อให้ประโยคมีความหมายว่า \"คุณช่วยอธิบายได้ไหมว่าเครื่องนี้ทำงานอย่างไร\" (improve = ปรับปรุง, participate = เข้าร่วม, decide = ตัดสินใจ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-044",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "You can ________ your writing by practicing every day.",
+    "choices": [
+      "improve",
+      "manage",
+      "evaluate",
+      "encourage"
+    ],
+    "answer": 0,
+    "explanation": "ใช้คำว่า \"improve\" (พัฒนา/ปรับปรุงให้ดีขึ้น) เพื่อสื่อว่าสามารถพัฒนาทักษะการเขียนได้ด้วยการฝึกฝนทุกวัน (manage = จัดการ, evaluate = ประเมิน, encourage = ให้กำลังใจ/สนับสนุน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-045",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "She can ________ her time well, so she always finishes her work early.",
+    "choices": [
+      "develop",
+      "explain",
+      "manage",
+      "define"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"manage one's time\" หมายถึง \"บริหารจัดการเวลา\" จึงสอดคล้องกับบริบทที่ว่าเธอทำงานเสร็จเร็วเสมอ (develop = พัฒนา, explain = อธิบาย, define = นิยาม)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-046",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "Many students will ________ in the school's sports day.",
+    "choices": [
+      "decide",
+      "discuss",
+      "participate",
+      "evaluate"
+    ],
+    "answer": 2,
+    "explanation": "กริยา \"participate in\" หมายถึง \"เข้าร่วม (กิจกรรม)\" ซึ่งใช้คู่กับคำบุพบท \"in\" และเข้ากับบริบทงานวันกีฬาสีของโรงเรียน (decide = ตัดสินใจ, discuss = อภิปราย, evaluate = ประเมิน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-047",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "My uncle is a ________ who works at the Ministry of Education.",
+    "choices": [
+      "employer",
+      "employee",
+      "civil servant",
+      "committee"
+    ],
+    "answer": 2,
+    "explanation": "\"civil servant\" หมายถึง \"ข้าราชการ\" ซึ่งสอดคล้องกับการทำงานในกระทรวงศึกษาธิการ (Ministry of Education) (employer = นายจ้าง, employee = ลูกจ้าง, committee = คณะกรรมการ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-048",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "The school ________ will meet next week to discuss the new rules.",
+    "choices": [
+      "department",
+      "committee",
+      "document",
+      "election"
+    ],
+    "answer": 1,
+    "explanation": "\"committee\" หมายถึง \"คณะกรรมการ\" ซึ่งสามารถประชุม (meet) เพื่อหารือกฎระเบียบใหม่ของโรงเรียนได้ (department = แผนก, document = เอกสาร, election = การเลือกตั้ง)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-049",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "You must sign this ________ before joining the program.",
+    "choices": [
+      "document",
+      "election",
+      "employer",
+      "budget"
+    ],
+    "answer": 0,
+    "explanation": "กริยา \"sign\" (ลงชื่อ/เซ็นชื่อ) ใช้คู่กับ \"document\" (เอกสาร) จึงหมายถึงต้องเซ็นเอกสารนี้ก่อนเข้าร่วมโครงการ (election = การเลือกตั้ง, employer = นายจ้าง, budget = งบประมาณ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-mock2026-s1-050",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)",
+    "question": "It is your ________ to follow the school's rules.",
+    "choices": [
+      "fee",
+      "employee",
+      "duty",
+      "committee"
+    ],
+    "answer": 2,
+    "explanation": "\"duty\" หมายถึง \"หน้าที่\" โดยโครงสร้าง \"It is your duty to...\" แปลว่า \"เป็นหน้าที่ของคุณที่จะต้องปฏิบัติตามกฎของโรงเรียน\" (fee = ค่าธรรมเนียม, employee = ลูกจ้าง, committee = คณะกรรมการ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1"
+  }
+]

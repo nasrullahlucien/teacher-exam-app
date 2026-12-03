@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "ka-english-tutor69-conv-001",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mike: Hello, Tom. ___(1)___?\nTom: I'm doing well, thanks. ___(2)___?\nMike: Not good. ___(3)___.\nTom: I hope you get well soon.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "What are you doing?",
+      "How are you doing?",
+      "What do you do?",
+      "How about you?"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B เพราะ Tom ตอบกลับว่า \"I'm doing well, thanks.\" (ฉันสบายดี ขอบคุณ) ซึ่งเป็นการตอบคำถามถามสารทุกข์สุกดิบว่า \"How are you doing?\" (คุณเป็นอย่างไรบ้าง) ส่วน \"What do you do?\" ใช้ถามอาชีพ และ \"What are you doing?\" ถามว่ากำลังทำอะไรอยู่",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-002",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mike: Hello, Tom. ___(1)___?\nTom: I'm doing well, thanks. ___(2)___?\nMike: Not good. ___(3)___.\nTom: I hope you get well soon.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "What are you doing?",
+      "What's happening?",
+      "How do you do?",
+      "How about you?"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะเมื่อ Tom บอกว่าตนเองสบายดีแล้ว จึงถาม Mike กลับว่า \"How about you?\" (แล้วคุณล่ะ) ทำให้ Mike ตอบกลับมาว่า \"Not good.\" (ไม่ค่อยดีเลย) ส่วน \"How do you do?\" ใช้ทักทายเมื่อพบกันครั้งแรกเท่านั้น",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-003",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mike: Hello, Tom. ___(1)___?\nTom: I'm doing well, thanks. ___(2)___?\nMike: Not good. ___(3)___.\nTom: I hope you get well soon.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "I just finished work.",
+      "Have a nice day.",
+      "I have been busy",
+      "I have a cold."
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะ Tom ตอบรับว่า \"I hope you get well soon.\" (ฉันหวังว่าคุณจะหายป่วยเร็วๆ นะ) ซึ่งสอดคล้องกับที่ Mike บอกว่าไม่ค่อยดีและกำลังป่วย คือ \"I have a cold.\" (ฉันเป็นหวัด)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-004",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mike: Hey, Tom! ___(4)___.\nTom: Hey, Mike! How have you been?\nMike: Not so bad. ___(5)___.\nTom: Yeah, since we graduated. I must be going now. ___(6)___.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "What's the matter?",
+      "What about you?",
+      "Long time no see.",
+      "How is your family?"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C เพราะเป็นการทักทายคนที่ไม่ได้พบกันมานาน โดย Tom ถามต่อว่า \"How have you been?\" (ที่ผ่านมาเป็นอย่างไรบ้าง) และพูดถึงว่าไม่ได้เจอกันตั้งแต่เรียนจบ ดังนั้นคำทักทายที่เหมาะสมคือ \"Long time no see.\" (ไม่ได้เจอกันนานเลยนะ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-005",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mike: Hey, Tom! ___(4)___.\nTom: Hey, Mike! How have you been?\nMike: Not so bad. ___(5)___.\nTom: Yeah, since we graduated. I must be going now. ___(6)___.\n\nChoose the best word/expression for blank (5).",
+    "choices": [
+      "I haven't seen you for ages.",
+      "I have to go now.",
+      "Hope to see you soon.",
+      "Take care of yourself."
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A เพราะ Tom ตอบรับว่า \"Yeah, since we graduated.\" (ใช่ ตั้งแต่เราเรียนจบเลย) ซึ่งสอดคล้องกับประโยค \"I haven't seen you for ages.\" ที่แปลว่า \"ฉันไม่ได้เจอคุณมานานมากเลย\" (for ages = เป็นเวลานานมาก)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-006",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mike: Hey, Tom! ___(4)___.\nTom: Hey, Mike! How have you been?\nMike: Not so bad. ___(5)___.\nTom: Yeah, since we graduated. I must be going now. ___(6)___.\n\nChoose the best word/expression for blank (6).",
+    "choices": [
+      "Get well soon.",
+      "Have fun.",
+      "Have a nice day.",
+      "Good luck."
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C เพราะ Tom กำลังจะขอตัวลา (\"I must be going now.\") จึงอวยพรก่อนจากด้วยสำนวนมาตรฐานว่า \"Have a nice day.\" (ขอให้มีวันที่ดีนะ) ส่วน \"Get well soon.\" ใช้กับคนป่วย และ \"Good luck.\" ใช้ขอให้โชคดีก่อนทำสิ่งสำคัญหรือสอบ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-007",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Jane: Hello, let me introduce myself. My name is Jane.\nMary: Hi, I'm Mary.\nJane: ___(1)___.\nMary: I'm from Australia.\nJane: ___(2)___, Mary.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Where were you born?",
+      "Where do you live?",
+      "What is your country?",
+      "Where are you from?"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะ Mary ตอบกลับว่า \"I'm from Australia.\" (ฉันมาจากประเทศออสเตรเลีย) คำถามที่ตรงตามโครงสร้างและบริบทการถามถิ่นกำเนิดหรือประเทศที่มาจากคือ \"Where are you from?\" (คุณมาจากที่ไหน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-008",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Jane: Hello, let me introduce myself. My name is Jane.\nMary: Hi, I'm Mary.\nJane: ___(1)___.\nMary: I'm from Australia.\nJane: ___(2)___, Mary.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "I really like kangaroos",
+      "Glad to meet you",
+      "Nice to see you again",
+      "I think I'm older than you"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B เพราะเป็นการแนะนำตัวให้รู้จักกันครั้งแรก (\"let me introduce myself\") จึงควรกล่าวทักทายอย่างสุภาพว่า \"Glad to meet you\" (ยินดีที่ได้รู้จัก) ส่วน \"Nice to see you again\" ใช้กับคนที่เคยเจอกันมาก่อนแล้ว",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-009",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Jane: Hi, Mary. I'd like to introduce Helen Smith.\nMary: How do you do, Mrs. Smith?\nHelen: ___(3)___.\nMary: ___(4)___, Mrs. Smith.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "I'm fine, thanks.",
+      "How are you, Mary?",
+      "I work at the bank.",
+      "How do you do?"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะ \"How do you do?\" เป็นสำนวนทักทายอย่างเป็นทางการเมื่อได้รับการแนะนำให้รู้จักกันครั้งแรก ซึ่งผู้ฟังจะต้องตอบกลับด้วยประโยคเดียวกันว่า \"How do you do?\" (ยินดีที่ได้รู้จัก) ไม่ใช่การถามสารทุกข์สุกดิบจึงไม่ตอบ \"I'm fine, thanks.\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-010",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Jane: Hi, Mary. I'd like to introduce Helen Smith.\nMary: How do you do, Mrs. Smith?\nHelen: ___(3)___.\nMary: ___(4)___, Mrs. Smith.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "Pleased to meet you",
+      "Glad to talk to you",
+      "Nice to know you",
+      "We are friends now"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A เพราะในบริบทการแนะนำตัวให้รู้จักกันอย่างสุภาพหลังจากทักทายกันครั้งแรก สำนวนมาตรฐานที่ใช้แสดงความยินดีที่ได้รู้จักคือ \"Pleased to meet you\" (ยินดีที่ได้รู้จักคุณ) เช่นเดียวกับ \"Nice to meet you\" หรือ \"Glad to meet you\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-011",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Paul: Would you like some beer?\nJack: ___(1)___, but I have to drive home tonight.\nPaul: What a shame!\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "I'm very thirsty",
+      "I'm quite hungry",
+      "I'm so full now",
+      "I'd love to"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะ Jack กำลังปฏิเสธคำชวนดื่มเบียร์อย่างสุภาพ โดยมีคำว่า \"but I have to drive home tonight.\" (แต่คืนนี้ฉันต้องขับรถกลับบ้าน) ตามหลัง สำนวนที่ใช้ตอบรับหรือปฏิเสธคำชวนอย่างสุภาพคือ \"I'd love to, but...\" (ฉันก็อยากดื่มนะ แต่...)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-012",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Jack: Thank you for a lovely party tonight.\nJane: ___(2)___. Drive home safely!\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "Not at all",
+      "I am so sad",
+      "Thank you for your kindness",
+      "I don't mind"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A เพราะ Jack กล่าวขอบคุณสำหรับงานปาร์ตี้ (\"Thank you for a lovely party tonight.\") Jane จึงต้องกล่าวตอบรับคำขอบคุณอย่างสุภาพด้วยสำนวน \"Not at all\" (ไม่เป็นไรเลย / ด้วยความยินดี) ซึ่งมีความหมายเดียวกับ \"You're welcome\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-013",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Anna: Can you give me a ride home today?\nSally: Of course.\nAnna: ___(3)___.\nSally: ___(4)___.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Thanks many",
+      "Thanks for your advice",
+      "Thanks for your help",
+      "Thanks for your car"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C เพราะ Anna ขอให้ Sally ขับรถไปส่งบ้าน (\"give me a ride home\") และ Sally ตอบตกลง Anna จึงควรกล่าวขอบคุณสำหรับความช่วยเหลือว่า \"Thanks for your help\" ส่วน \"Thanks many\" ผิดหลักไวยากรณ์ (ต้องใช้ Thanks a lot หรือ Thank you very much) และ \"advice\" แปลว่าคำแนะนำ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-014",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Anna: Can you give me a ride home today?\nSally: Of course.\nAnna: ___(3)___.\nSally: ___(4)___.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "Your pleasure",
+      "I'm welcome",
+      "I am nothing",
+      "Don't mention it"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะเป็นสำนวนมาตรฐานในการตอบรับคำขอบคุณ แปลว่า \"ไม่เป็นไร / ไม่ต้องเกรงใจ\" ส่วนตัวเลือกอื่นใช้รูปประโยคผิดทั้งหมด (ที่ถูกต้องควรเป็น \"My pleasure\", \"You're welcome\", \"It's nothing\")",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-015",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Peter: Oh no. I've spilt coffee all over your shirt!\nGeorge: ___(1)___. Accidents happen.\nPeter: ___(2)___. Can I buy you a new shirt?\nGeorge: Forget about it!\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "You are so careless",
+      "Don't worry about it",
+      "It was your fault",
+      "I'd like a cup of coffee"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B เพราะประโยคถัดมา George พูดปลอบว่า \"Accidents happen.\" (อุบัติเหตุเกิดขึ้นได้เสมอ) แสดงว่าไม่ได้ถือโทษโกรธเคือง จึงต้องพูดว่า \"Don't worry about it\" (อย่ากังวลไปเลย / ไม่เป็นไรหรอก)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-016",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Peter: Oh no. I've spilt coffee all over your shirt!\nGeorge: ___(1)___. Accidents happen.\nPeter: ___(2)___. Can I buy you a new shirt?\nGeorge: Forget about it!\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "You are sorry",
+      "That's all right",
+      "It was my fault",
+      "You should apologize"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C เพราะ Peter เป็นคนทำกาแฟหกใส่เสื้อ George และกำลังเสนอตัวซื้อเสื้อตัวใหม่ให้ (\"Can I buy you a new shirt?\") จึงต้องยอมรับผิดก่อนว่า \"It was my fault\" (มันเป็นความผิดของฉันเอง)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-017",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nate: ___(3)___. I shouldn't have said that. I didn't mean to hurt your feelings.\nWill: ___(4)___. I understand.\nNate: That's so kind of you.\nWill: We all makes mistake once in a while.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "I must say it",
+      "I should tell you",
+      "Please talk to me",
+      "Please forgive me"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะ Nate กำลังสำนึกผิดและขอโทษที่พูดจาทำร้ายจิตใจ Will (\"I shouldn't have said that. I didn't mean to hurt your feelings.\") จึงใช้ประโยคขอขมาว่า \"Please forgive me\" (โปรดยกโทษให้ฉันด้วย)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-018",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nate: ___(3)___. I shouldn't have said that. I didn't mean to hurt your feelings.\nWill: ___(4)___. I understand.\nNate: That's so kind of you.\nWill: We all makes mistake once in a while.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "It's not a big deal",
+      "I really appreciate it",
+      "It was your fault",
+      "It was terrible"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A เพราะ Will ให้อภัยและบอกต่อว่า \"I understand.\" (ฉันเข้าใจ) จึงควรพูดลดทอนความกังวลของอีกฝ่ายว่า \"It's not a big deal\" (ไม่ใช่เรื่องใหญ่อะไรเลย / ไม่เป็นไรหรอก) ส่วน \"I really appreciate it\" ใช้เมื่อขอบคุณความช่วยเหลือ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-019",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Rosie: ___(1)___ go to a party at Jenny's house tomorrow night?\nMom: Not at all. Go ahead.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Do you mind if I",
+      "Can I ask to",
+      "Do you know that I",
+      "Do you want me to"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A เพราะคุณแม่ตอบรับว่า \"Not at all. Go ahead.\" (ไม่รังเกียจเลย ไปเถอะ) คำว่า \"Not at all\" (ไม่เลย) เป็นคำตอบรับการอนุญาตสำหรับคำถามที่ขึ้นต้นด้วย \"Do you mind if I...?\" (คุณจะรังเกียจไหมถ้าฉันจะ...?) โดยตามด้วยกริยาช่องที่ 1 (\"go\") ได้ทันที",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-020",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Peter: May I stay there until midnight?\nGeorge: No, ___(2)___.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "I mind",
+      "that's not possible",
+      "you can",
+      "please feel free"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B เพราะ George ขึ้นต้นคำตอบว่า \"No,\" ซึ่งเป็นการปฏิเสธคำขออนุญาตของ Peter ดังนั้นประโยคที่ตามมาต้องสอดคล้องกับการไม่อนุญาต คือ \"that's not possible\" (ไม่ได้หรอก / เป็นไปไม่ได้) ส่วน \"you can\" และ \"please feel free\" ใช้เมื่ออนุญาต",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-021",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nadech: ___(3)___ invite Tipp to our wedding?\nYaya: Tipp? Your ex-girlfriend?\nNadech: Yes. We are still good friends.\nYaya: ___(4)___. I understand. I'm not jealous.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Will you mind if I",
+      "May you mind if I",
+      "Can you be all right",
+      "Would it be all right if I"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะโครงสร้างการขออนุญาตอย่างสุภาพที่ถูกต้องตามหลักไวยากรณ์คือ \"Would it be all right if I + V.1/V.2...?\" (จะโอเคไหมถ้าฉันขอ...?) ส่วน \"Will you mind\" และ \"May you mind\" ไม่ใช้ในรูปขออนุญาต (ต้องใช้ Do/Would you mind) และ \"Can you be all right\" ผิดความหมายและไวยากรณ์",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-022",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nadech: ___(3)___ invite Tipp to our wedding?\nYaya: Tipp? Your ex-girlfriend?\nNadech: Yes. We are still good friends.\nYaya: ___(4)___. I understand. I'm not jealous.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "No, I'm sorry.",
+      "No, I don't think so",
+      "I'm afraid you can't",
+      "Certainly"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะ Yaya กล่าวต่อว่า \"I understand. I'm not jealous.\" (ฉันเข้าใจ ฉันไม่หึงหรอก) แสดงว่ายอมอนุญาตให้ชวนแฟนเก่ามางานแต่งได้ จึงต้องตอบว่า \"Certainly\" (ได้เลย / แน่นอน) ส่วนตัวเลือก A, B, C ล้วนเป็นการปฏิเสธทั้งหมด",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-023",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "JJ: ___(1)___ that this study group can help us with the exam?\nAnna: Yes, I do. The course is amazing!\nJJ: We should invite our friends to join the group.\nAnna: Exactly. ___(2)___.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Do you want",
+      "Do you hope",
+      "Do you mind",
+      "Do you think"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะเป็นการถามความคิดเห็น (\"คุณคิดว่ากลุ่มติวนี้จะช่วยเราในการสอบได้ไหม?\") และ Anna ตอบว่า \"Yes, I do. The course is amazing!\" (ใช่ ฉันคิดอย่างนั้น คอร์สนี้ยอดเยี่ยมมาก) จึงต้องขึ้นต้นคำถามว่า \"Do you think\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-024",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "JJ: ___(1)___ that this study group can help us with the exam?\nAnna: Yes, I do. The course is amazing!\nJJ: We should invite our friends to join the group.\nAnna: Exactly. ___(2)___.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "I don't think so",
+      "I couldn't agree",
+      "I couldn't agree more",
+      "You must be joking"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C เพราะ Anna พูดว่า \"Exactly.\" (ถูกต้องเลย / ใช่เลย) แสดงว่าเห็นด้วยอย่างยิ่ง จึงใช้สำนวน \"I couldn't agree more\" (ฉันเห็นด้วยมากที่สุด / ไม่มีอะไรจะเห็นด้วยไปกว่านี้แล้ว) ระวังตัวเลือก B \"I couldn't agree\" ที่ขาดคำว่า \"more\" ทำให้ความหมายเปลี่ยนเป็นไม่เห็นด้วย",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-025",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nueng: What do you think about this movie?\nNui: I think it's fantastic!\nNueng: ___(3)___. It's so boring. I almost fell asleep.\nNui: ___(4)___. It's one of the best movies I have watched in my entire life.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "That's true",
+      "You're right",
+      "I'm interested in it",
+      "I don't think so"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D เพราะ Nui ชมว่าหนังยอดเยี่ยมมาก (\"I think it's fantastic!\") แต่ Nueng พูดแย้งว่าน่าเบื่อจนเกือบหลับ (\"It's so boring. I almost fell asleep.\") จึงต้องแสดงความไม่เห็นด้วยว่า \"I don't think so\" (ฉันไม่คิดอย่างนั้นนะ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-026",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nueng: What do you think about this movie?\nNui: I think it's fantastic!\nNueng: ___(3)___. It's so boring. I almost fell asleep.\nNui: ___(4)___. It's one of the best movies I have watched in my entire life.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "I completely disagree with you",
+      "I strongly agree",
+      "I couldn't agree more",
+      "You can say that again"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A เพราะ Nueng เพิ่งบอกว่าหนังเรื่องนี้น่าเบื่อมาก แต่ Nui ยืนยันว่า \"It's one of the best movies I have watched in my entire life.\" (เป็นหนึ่งในหนังที่ดีที่สุดเท่าที่เคยดูมาทั้งชีวิต) Nui จึงต้องแสดงความไม่เห็นด้วยอย่างชัดเจนว่า \"I completely disagree with you\" (ฉันไม่เห็นด้วยกับคุณอย่างสิ้นเชิง) ส่วนตัวเลือก B, C, D ล้วนแปลว่าเห็นด้วยทั้งหมด (You can say that again = เห็นด้วยอย่างยิ่ง)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-027",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Ken: _______ (1) _______ the meeting yesterday?\nRita: It was terrible.\nKen: I think so. _______ (2) _______ Andy’s idea?\nRita: It was nonsense and boring.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "How do you think about",
+      "What do you think about",
+      "Do you think about",
+      "What time was"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"What do you think about ...?\" แปลว่า \"คุณคิดอย่างไรเกี่ยวกับ...\" ใช้ถามความคิดเห็น (ส่วน How do you think about ผิดหลักไวยากรณ์ เพราะต้องใช้ What แทน How)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-028",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Ken: _______ (1) _______ the meeting yesterday?\nRita: It was terrible.\nKen: I think so. _______ (2) _______ Andy’s idea?\nRita: It was nonsense and boring.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "How do you find",
+      "Why do you think about",
+      "Do you mind",
+      "Do you comment"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน \"How do you find ...?\" แปลว่า \"คุณคิดว่า...เป็นอย่างไรบ้าง\" ใช้ถามความคิดเห็นเกี่ยวกับสิ่งใดสิ่งหนึ่ง ซึ่งสอดคล้องกับคำตอบของ Rita ที่ว่า \"It was nonsense and boring.\" (มันไร้สาระและน่าเบื่อ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-029",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Sala: What do you think about Tai Orathai’s music?\nJoey: Well, it’s hard to say. _______ (3) _______ Black Pink.\nSala: Why? I think Tai Orathai’s music is really relaxing.\nJoey: _______ (4) _______, Black Pink is the best!\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "I choose",
+      "I listen to",
+      "I have no idea",
+      "I would prefer"
+    ],
+    "answer": 3,
+    "explanation": "สำนวน \"I would prefer ...\" แปลว่า \"ฉันชอบ...มากกว่า\" ใช้แสดงความชอบเมื่อเปรียบเทียบกับสิ่งที่อีกฝ่ายถามถึง (เพลงของต่าย อรทัย)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-030",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Sala: What do you think about Tai Orathai’s music?\nJoey: Well, it’s hard to say. _______ (3) _______ Black Pink.\nSala: Why? I think Tai Orathai’s music is really relaxing.\nJoey: _______ (4) _______, Black Pink is the best!\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "In my opinion",
+      "In my thinking",
+      "In my comment",
+      "In my imagination"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน \"In my opinion,\" แปลว่า \"ในความคิดเห็นของฉัน\" ใช้ขึ้นต้นประโยคเพื่อแสดงความคิดเห็นส่วนตัว (ส่วนวลีอื่นไม่นิยมใช้ในลักษณะนี้)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-031",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mark: I forgot Adam’s birthday yesterday! _______ (1) _______?\nBen: _______ (2) _______, I would call him, tell him you’re sorry and wish him a belated happy birthday.\nMark: It sounds great. Thanks a lot!\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "What will happen",
+      "What will he say",
+      "What date is his birthday",
+      "What should I do"
+    ],
+    "answer": 3,
+    "explanation": "ประโยค \"What should I do?\" แปลว่า \"ฉันควรทำอย่างไรดี\" ใช้ขอคำแนะนำเมื่อเกิดปัญหา (ในที่นี้คือลืมวันเกิดของเพื่อน) ซึ่งสอดคล้องกับการที่ Ben ให้คำแนะนำในประโยคถัดมา",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-032",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Mark: I forgot Adam’s birthday yesterday! _______ (1) _______?\nBen: _______ (2) _______, I would call him, tell him you’re sorry and wish him a belated happy birthday.\nMark: It sounds great. Thanks a lot!\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "It is a good idea",
+      "It is very important",
+      "If I were you",
+      "If I am you"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"If I were you, I would ...\" แปลว่า \"ถ้าฉันเป็นคุณ ฉันจะ...\" ใช้ประโยคเงื่อนไขแบบที่ 2 (Second Conditional) เพื่อแนะนำผู้อื่น โดยต้องใช้ were กับประธาน I (ไม่ใช้ If I am you)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-033",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Tony: I want to lose weight and have a healthy body. Do you have any suggestions?\nAnna: _______ (3) _______ work out? There are a lot of amazing Youtube channels for you to follow.\nTony: That sounds interesting. Which channel do you recommend?\nAnna: _______ (4) _______ Bebe Fit Routine. I’m sure you’ll see fantastic results!\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "You should",
+      "Why don’t you",
+      "You ought to",
+      "It is a good idea to"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคนี้ลงท้ายด้วยเครื่องหมายคำถาม (?) จึงต้องใช้รูปคำถาม \"Why don’t you + V.1?\" แปลว่า \"ทำไมคุณไม่...ล่ะ\" ใช้เพื่อให้คำแนะนำอย่างสุภาพ (ส่วนข้ออื่นเป็นโครงสร้างประโยคบอกเล่า)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-034",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Tony: I want to lose weight and have a healthy body. Do you have any suggestions?\nAnna: _______ (3) _______ work out? There are a lot of amazing Youtube channels for you to follow.\nTony: That sounds interesting. Which channel do you recommend?\nAnna: _______ (4) _______ Bebe Fit Routine. I’m sure you’ll see fantastic results!\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "I recommend",
+      "If I were you,",
+      "You might be tired",
+      "I wish I could help"
+    ],
+    "answer": 0,
+    "explanation": "Tony ถามว่า \"Which channel do you recommend?\" (คุณแนะนำช่องไหน) Anna จึงตอบด้วยคำกริยาเดียวกันว่า \"I recommend Bebe Fit Routine.\" แปลว่า \"ฉันแนะนำช่อง Bebe Fit Routine\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-035",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Peter: _______ (1) _______?\nGeorge: Sure. What is it?\nPeter: Could you get me some beer? I’m very thirsty.\nGeorge: _______ (2) _______ How many bottles? Is 10 enough for you?\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Can I help you",
+      "Can I be of any help",
+      "Can you give me a hand",
+      "Can you be kind to me"
+    ],
+    "answer": 2,
+    "explanation": "Peter กำลังขอความช่วยเหลือจาก George (ต่อมาขอให้ช่วยหยิบเบียร์ให้) จึงใช้สำนวน \"Can you give me a hand?\" แปลว่า \"คุณช่วยฉันหน่อยได้ไหม\" (ส่วน Can I help you / Can I be of any help เป็นการเสนอตัวเข้าไปช่วยผู้อื่น)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-036",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Peter: _______ (1) _______?\nGeorge: Sure. What is it?\nPeter: Could you get me some beer? I’m very thirsty.\nGeorge: _______ (2) _______ How many bottles? Is 10 enough for you?\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "Why not?",
+      "I’m afraid I can’t",
+      "That’s not possible",
+      "The beers are in the fridge"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน \"Why not?\" ในบทสนทนาตอบรับคำขอแปลว่า \"ได้เลย / ไม่มีปัญหา\" ซึ่งสอดคล้องกับประโยคถัดมาที่ George ถามต่อว่าต้องการกี่ขวด (\"How many bottles?\")",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-037",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Tipp: I’m in trouble. _______ (3) _______?\nYaya: Certainly. What is it?\nTipp: _______ (4) _______ some money? I need 1 million baht right now.\nYaya: I’d be glad to! Here’s the money.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Can you do me a favor",
+      "Can I be of any help",
+      "May I help you",
+      "Can I give you a hand"
+    ],
+    "answer": 0,
+    "explanation": "Tipp บอกว่ากำลังเดือดร้อน (\"I’m in trouble.\") และต้องการขอความช่วยเหลือ จึงใช้สำนวน \"Can you do me a favor?\" แปลว่า \"คุณช่วยฉันสักเรื่องได้ไหม\" (ส่วนข้อ B, C, D เป็นการเสนอความช่วยเหลือให้ผู้อื่น)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-038",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Tipp: I’m in trouble. _______ (3) _______?\nYaya: Certainly. What is it?\nTipp: _______ (4) _______ some money? I need 1 million baht right now.\nYaya: I’d be glad to! Here’s the money.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "Can you borrow me",
+      "Can I lend you",
+      "Can I borrow me",
+      "Can you lend me"
+    ],
+    "answer": 3,
+    "explanation": "คำว่า `lend` แปลว่า \"ให้ยืม\" (โครงสร้าง lend + คน + สิ่งของ) ดังนั้น \"Can you lend me some money?\" จึงแปลว่า \"คุณให้ฉันยืมเงินหน่อยได้ไหม\" (ส่วน `borrow` แปลว่า ขอยืม ต้องใช้รูป Can I borrow some money from you?)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-039",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Jenny: _______ (1) _______ go out for dinner with me?\nRosie: _______ (2) _______. What time shall we meet?\nJenny: How about 6 o’clock?\nRosie: It’s a deal. See you tonight.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Should you",
+      "Are you interested",
+      "Should you like to",
+      "Would you like to"
+    ],
+    "answer": 3,
+    "explanation": "สำนวน \"Would you like to + V.1?\" แปลว่า \"คุณอยากจะ...ไหม\" เป็นรูปแบบมาตรฐานที่สุภาพสำหรับใช้เชิญชวนผู้อื่น (ไม่ใช้ Should you like to ในการชวนลักษณะนี้)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-040",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Jenny: _______ (1) _______ go out for dinner with me?\nRosie: _______ (2) _______. What time shall we meet?\nJenny: How about 6 o’clock?\nRosie: It’s a deal. See you tonight.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "I am still full",
+      "That would be nice",
+      "It’s an awful idea",
+      "I’m sorry I can’t"
+    ],
+    "answer": 1,
+    "explanation": "Rosie ตอบรับคำชวนและถามเวลานัดต่อ (\"What time shall we meet?\") จึงต้องเลือก \"That would be nice.\" แปลว่า \"ฟังดูดีเลย / ยินดีเลย\" (ส่วนข้ออื่นเป็นการปฏิเสธ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-041",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nadech: _______ (3) _______ go to the movies next Tuesday!\nTipp: I’d love to, but I can’t. I have to teach.\nNadech: How about next Thursday? Are you available?\nTipp: I can’t make it. _______ (4) _______.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Let",
+      "I invite you to",
+      "Let’s",
+      "You would like to"
+    ],
+    "answer": 2,
+    "explanation": "โครงสร้าง \"Let’s + V.1\" (ย่อมาจาก Let us) แปลว่า \"ไป...กันเถอะ\" ใช้ในการชักชวนให้ทำกิจกรรมร่วมกัน (ส่วน `Let` เฉยๆ ต้องมีกรรมตามหลัง และ `I invite you to` ไม่ใช้พูดชวนในบทสนทนาทั่วไป)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-042",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Nadech: _______ (3) _______ go to the movies next Tuesday!\nTipp: I’d love to, but I can’t. I have to teach.\nNadech: How about next Thursday? Are you available?\nTipp: I can’t make it. _______ (4) _______.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "You should ask someone else",
+      "Maybe another time",
+      "It’s a good idea",
+      "I will tell you later"
+    ],
+    "answer": 1,
+    "explanation": "หลังจากปฏิเสธด้วย \"I can’t make it.\" (ฉันไปไม่ได้) สำนวนที่สุภาพและนิยมใช้ปิดท้ายการปฏิเสธคำชวนคือ \"Maybe another time.\" แปลว่า \"ไว้โอกาสหน้าแล้วกันนะ\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-043",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Patrick: _______ (1) _______ Monday afternoon?\nClara: I’m afraid not. I’m having a meeting.\nPatrick: Well, is Tuesday afternoon _______ (2) _______ for you?\nClara: Yes, Tuesday afternoon suits me.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Are you all right",
+      "Are you available",
+      "Are you allowed",
+      "Are you busy"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"Are you available ...?\" แปลว่า \"คุณว่างไหม\" ใช้ถามเวลาว่างเพื่อนัดหมาย ซึ่งสอดคล้องกับคำตอบปฏิเสธของ Clara ที่บอกว่า \"I’m afraid not. I’m having a meeting.\" (เกรงว่าจะไม่ว่าง ฉันมีประชุม)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-044",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Patrick: _______ (1) _______ Monday afternoon?\nClara: I’m afraid not. I’m having a meeting.\nPatrick: Well, is Tuesday afternoon _______ (2) _______ for you?\nClara: Yes, Tuesday afternoon suits me.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "busy",
+      "free",
+      "comfortable",
+      "convenient"
+    ],
+    "answer": 3,
+    "explanation": "สำนวน \"Is + (วัน/เวลา) + convenient for you?\" แปลว่า \"วัน/เวลานี้สะดวกสำหรับคุณไหม\" โดยคำว่า `convenient` ใช้กับวันเวลาหรือสถานที่ (ส่วน `free` ใช้ถามตัวบุคคล เช่น Are you free?)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-045",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "P’Nueng: I need to postpone an appointment.\nViay: _______ (3) _______?\nP’Nueng: Sorry, I can’t make it. Can we meet next week _______ (4) _______?\nViay: Yes, next week would be fine.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Would Friday suit you",
+      "Do you like Friday",
+      "Would you like to cancel",
+      "Are you all right on Friday"
+    ],
+    "answer": 0,
+    "explanation": "เมื่อ P’Nueng ขอเลื่อนนัด (`postpone an appointment`) Viay จึงเสนอวันนัดใหม่ด้วยประโยค \"Would Friday suit you?\" แปลว่า \"วันศุกร์สะดวกสำหรับคุณไหม\" ซึ่งสอดคล้องกับคำตอบที่ว่า \"Sorry, I can’t make it.\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-046",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "P’Nueng: I need to postpone an appointment.\nViay: _______ (3) _______?\nP’Nueng: Sorry, I can’t make it. Can we meet next week _______ (4) _______?\nViay: Yes, next week would be fine.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "instead",
+      "install",
+      "inside",
+      "incense"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า `instead` แปลว่า \"แทน\" เมื่อวางไว้ท้ายประโยค \"Can we meet next week instead?\" จะแปลว่า \"เราเจอกันสัปดาห์หน้าแทนได้ไหม\" (ส่วน install=ติดตั้ง, inside=ข้างใน, incense=ธูป)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-047",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Obama: Hello. _______ (1) _______ Mr. Trump, please?\nHillary: Yes, may I ask who’s calling, please?\nObama: It’s Obama.\nHillary: _______ (2) _______, please.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Can I meet",
+      "Can I see",
+      "May I speak to",
+      "Could you speak with"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"May I speak to ..., please?\" แปลว่า \"ขอสายคุณ...หน่อยครับ/ค่ะ\" เป็นประโยคมาตรฐานที่สุภาพสำหรับใช้ขอพูดสายทางโทรศัพท์",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-048",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Obama: Hello. _______ (1) _______ Mr. Trump, please?\nHillary: Yes, may I ask who’s calling, please?\nObama: It’s Obama.\nHillary: _______ (2) _______, please.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "Wait in line",
+      "Hold the line",
+      "Cut the line",
+      "Call him back"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"Hold the line, please.\" แปลว่า \"กรุณาถือสายรอสักครู่\" ใช้บอกผู้โทรให้รอระหว่างโอนสายหรือตามตัวผู้รับ (ส่วน Wait in line แปลว่า เข้าแถวรอ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-049",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Tipp: Hello, _______ (3) _______. Could I talk to Nadech, please?\nYaya: Sorry. He’s out to lunch right now. _______ (4) _______?\nTipp: Yes, please tell him to call me back as soon as possible.\nYaya: I’ll tell him as soon as he comes back.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "This is Tipp speaking",
+      "This is Tipp calling",
+      "This is Tipp talking",
+      "This is Tipp waiting"
+    ],
+    "answer": 1,
+    "explanation": "ในบทสนทนา Tipp เป็นฝ่ายโทรเข้าไปขอสายณเดชน์ (\"Could I talk to Nadech, please?\") จึงต้องแนะนำตัวด้วย \"This is Tipp calling.\" แปลว่า \"ทิพย์โทรมาค่ะ\" (ส่วน speaking ใช้สำหรับฝ่ายที่รับสายเพื่อบอกชื่อผู้รับสาย)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-050",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Tipp: Hello, _______ (3) _______. Could I talk to Nadech, please?\nYaya: Sorry. He’s out to lunch right now. _______ (4) _______?\nTipp: Yes, please tell him to call me back as soon as possible.\nYaya: I’ll tell him as soon as he comes back.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "May I ask what you want",
+      "May I take your order",
+      "Would you like to call back",
+      "Would you like to leave a message"
+    ],
+    "answer": 3,
+    "explanation": "เมื่อผู้ที่ต้องการติดต่อไม่อยู่ (He’s out to lunch right now.) ผู้รับสายจะถามว่าต้องการฝากข้อความไว้ไหม ด้วยสำนวน \"Would you like to leave a message?\" ซึ่งสอดคล้องกับที่ Tipp ตอบรับและฝากให้โทรกลับ (`please tell him to call me back`)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-051",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Giving Directions\n\nMike: Excuse me. ____(1)____ the train station?\nLaura: Go straight and turn right. ____(2)____.\nMark: Thank you very much.\nLaura: You’re welcome.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "How far is",
+      "How can I get to",
+      "How long is",
+      "Would you like to go to"
+    ],
+    "answer": 1,
+    "explanation": "Laura ตอบด้วยการบอกเส้นทาง (\"Go straight and turn right.\" = เดินตรงไปแล้วเลี้ยวขวา) ดังนั้นคำถามที่เหมาะสมที่สุดคือ \"How can I get to ...?\" (ฉันจะไป...ได้อย่างไร) ส่วน \"How far is...?\" ถามระยะทาง, \"How long is...?\" ถามความยาว/ระยะเวลา และ \"Would you like to go to...?\" เป็นการชวน ซึ่งไม่สอดคล้องกับคำตอบ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-052",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Giving Directions\n\nMike: Excuse me. ____(1)____ the train station?\nLaura: Go straight and turn right. ____(2)____.\nMark: Thank you very much.\nLaura: You’re welcome.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "It is on your left",
+      "It is closed",
+      "It is easy",
+      "It is convenient"
+    ],
+    "answer": 0,
+    "explanation": "หลังจากบอกทางว่า \"Go straight and turn right.\" (ตรงไปและเลี้ยวขวา) ประโยคถัดไปควรระบุตำแหน่งที่ตั้งของสถานีรถไฟ ซึ่งคือ \"It is on your left\" (มันอยู่ทางซ้ายมือของคุณ) ส่วนตัวเลือกอื่นหมายถึง มันปิดแล้ว (closed), มันง่าย (easy) และมันสะดวก (convenient) ไม่เหมาะกับการบอกตำแหน่งสถานที่",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-053",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Giving Directions\n\nJane: Excuse me. Could you tell me the way to ____(3)____ bank?\nTim: Turn left at the corner.\nJane: ____(4)____?\nTim: No, it’s only about 5 minutes’ walk.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "a near",
+      "a nearest",
+      "the near",
+      "the nearest"
+    ],
+    "answer": 3,
+    "explanation": "คำคุณศัพท์ขั้นสูงสุด (Superlative) คือ \"nearest\" (ใกล้ที่สุด) ต้องใช้คู่กับ article \"the\" เสมอ จึงเป็น \"the nearest bank\" (ธนาคารที่ใกล้ที่สุด) ส่วน \"a near\", \"a nearest\" และ \"the near\" ใช้ไวยากรณ์ไม่ถูกต้องในบริบทนี้",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-054",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Giving Directions\n\nJane: Excuse me. Could you tell me the way to ____(3)____ bank?\nTim: Turn left at the corner.\nJane: ____(4)____?\nTim: No, it’s only about 5 minutes’ walk.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "How far is it",
+      "How long will it take to get there",
+      "Are you a stranger here",
+      "Is it far from here"
+    ],
+    "answer": 3,
+    "explanation": "Tim ตอบขึ้นต้นด้วย \"No, it’s only about 5 minutes’ walk.\" (ไม่ครับ เดินแค่ประมาณ 5 นาทีเท่านั้น) แสดงว่าคำถามต้องเป็น Yes/No question ที่ถามเรื่องระยะทาง จึงต้องใช้ \"Is it far from here?\" (มันไกลจากที่นี่ไหม) ส่วนตัวเลือก A และ B เป็น Wh-question ที่ตอบว่า Yes/No ไม่ได้ และ C ถามว่าคุณเป็นคนแปลกถิ่นหรือเปล่า ซึ่งไม่เข้ากับคำตอบ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-055",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Going Shopping\n\nSalesman: Hello. ____(1)____?\nJosh: I really like this shirt. ____(2)____?\nSalesman: Certainly. The fitting rooms are over there.\nJosh: Thanks.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "What can I do for you",
+      "Are you looking for any shirt",
+      "What size do you wear",
+      "How would you like to pay"
+    ],
+    "answer": 0,
+    "explanation": "เมื่อลูกค้าเดินเข้ามา พนักงานขายมักทักทายและเสนอความช่วยเหลือด้วยสำนวน \"What can I do for you?\" (มีอะไรให้ช่วยไหมครับ/คะ) ซึ่งเหมาะสมกับบทสนทนาเริ่มต้นที่สุด ส่วนตัวเลือกอื่นถามถึงขนาดหรือวิธีจ่ายเงินซึ่งยังเร็วเกินไปในขั้นตอนนี้",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-056",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Going Shopping\n\nSalesman: Hello. ____(1)____?\nJosh: I really like this shirt. ____(2)____?\nSalesman: Certainly. The fitting rooms are over there.\nJosh: Thanks.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "Is it on sale",
+      "Can I wear it",
+      "Do you have this in other colors",
+      "Can I try it on"
+    ],
+    "answer": 3,
+    "explanation": "พนักงานตอบว่า \"Certainly. The fitting rooms are over there.\" (ได้ครับ ห้องลองเสื้ออยู่ทางโน้นครับ) แสดงว่า Josh ขอลองเสื้อ จึงใช้สำนวน \"Can I try it on?\" (ขอลองตัวนี้ได้ไหม) โดย \"try on\" แปลว่า ลองสวมใส่ ต่างจาก \"wear\" ที่แปลว่า สวมใส่ทั่วไป",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-057",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Going Shopping\n\nTipp: Excuse me, I can’t wear these jeans. ____(3)____?\nSalesman: Of course. Here is size XL.\nTipp: They fit me perfectly! How much do they cost?\nSalesman: 5,000 baht.\nTipp: Oh my gosh! They cost an arm and a leg. ____(4)____?\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Am I too fat",
+      "Do you have a larger size",
+      "Can I try them on",
+      "Where is the fitting room"
+    ],
+    "answer": 1,
+    "explanation": "Tipp บอกว่า \"I can’t wear these jeans.\" (ฉันใส่กางเกงยีนส์ตัวนี้ไม่ได้) และพนักงานตอบว่า \"Of course. Here is size XL.\" (ได้เลยครับ นี่ไซส์ XL ครับ) ดังนั้น Tipp ต้องขอดูไซส์ที่ใหญ่กว่านี้ คือ \"Do you have a larger size?\" (คุณมีไซส์ที่ใหญ่กว่านี้ไหม)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-058",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Going Shopping\n\nTipp: Excuse me, I can’t wear these jeans. ____(3)____?\nSalesman: Of course. Here is size XL.\nTipp: They fit me perfectly! How much do they cost?\nSalesman: 5,000 baht.\nTipp: Oh my gosh! They cost an arm and a leg. ____(4)____?\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "Do you have this in other sizes",
+      "Why don’t you give me a discount",
+      "Do you have anything cheaper",
+      "Can I get a refund"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"cost an arm and a leg\" แปลว่า ราคาแพงมาก (แพงหูฉี่) เมื่อ Tipp รู้สึกว่าราคา 5,000 บาทแพงเกินไป คำถามที่สุภาพและสอดคล้องกับบริบทที่สุดคือ \"Do you have anything cheaper?\" (คุณมีตัวที่ราคาถูกกว่านี้ไหม) ส่วน \"Can I get a refund?\" ใช้ขอคืนเงินเมื่อซื้อสินค้าไปแล้ว และ \"Why don't you give me a discount?\" ฟังดูไม่สุภาพในการต่อรองราคา",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-059",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Restaurant\n\nWaiter: May I take your order now, sir?\nJoey: Yes, please. ____(1)____ a hamburger and a coke.\nWaiter: Would you like to ____(2)____?\nJoey: Take away, please.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "I’m ready to order",
+      "I have ordered",
+      "I’ll have",
+      "I’ll eat"
+    ],
+    "answer": 2,
+    "explanation": "ประโยคต่อจากช่องว่างเป็นคำนามชื่ออาหารและเครื่องดื่ม (\"a hamburger and a coke\") จึงต้องใช้สำนวนสั่งอาหารที่ตามด้วยคำนามได้ทันที คือ \"I’ll have\" (ฉันขอรับ / เอา...) ส่วน \"I’m ready to order\" (ฉันพร้อมสั่งแล้ว) ไม่สามารถตามด้วยชื่ออาหารโดยตรงได้",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-060",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Restaurant\n\nWaiter: May I take your order now, sir?\nJoey: Yes, please. ____(1)____ a hamburger and a coke.\nWaiter: Would you like to ____(2)____?\nJoey: Take away, please.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "eat here or take away",
+      "eat it at home",
+      "sit and eat here",
+      "take it away"
+    ],
+    "answer": 0,
+    "explanation": "Joey ตอบว่า \"Take away, please.\" (ขอนำกลับบ้านครับ) แสดงว่าพนักงานถามให้เลือกระหว่างทานที่ร้านหรือนำกลับบ้าน คือ \"eat here or take away\" (ทานที่นี่หรือสั่งกลับบ้านดีครับ) ส่วนตัวเลือกอื่นไม่ได้เสนอทางเลือกให้ลูกค้าตัดสินใจ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-061",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Restaurant\n\nWaiter: How’s everything?\nTippy: Wonderful. This is the most delicious meal I’ve ever had!\nWaiter: Would you like some ____(3)____?\nTippy: No, thank you. I’m on a diet. ____(4)____, please?\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "desert",
+      "dessert",
+      "sweet food",
+      "sweet things"
+    ],
+    "answer": 1,
+    "explanation": "หลังรับประทานอาหารจานหลัก พนักงานจะถามรับของหวานเพิ่มไหม คำว่าของหวานคือ \"dessert\" (มีตัว s สองตัว) ซึ่ง Tippy ปฏิเสธเพราะ \"I’m on a diet.\" (ฉันกำลังควบคุมอาหาร/ลดน้ำหนัก) ส่วน \"desert\" (ตัว s ตัวเดียว) แปลว่า ทะเลทราย หรือการทอดทิ้ง ซึ่งเป็นตัวลวงที่พบบ่อยในข้อสอบ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-062",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Restaurant\n\nWaiter: How’s everything?\nTippy: Wonderful. This is the most delicious meal I’ve ever had!\nWaiter: Would you like some ____(3)____?\nTippy: No, thank you. I’m on a diet. ____(4)____, please?\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "What is today’s special",
+      "What do you recommend",
+      "Do you have a reservation",
+      "Can I have the bill"
+    ],
+    "answer": 3,
+    "explanation": "เมื่อ Tippy ทานอาหารเสร็จและปฏิเสธของหวานแล้ว ประโยคที่เหมาะสมต่อไปคือการขอเช็กบิลเพื่อชำระเงิน คือ \"Can I have the bill, please?\" (ขอใบเสร็จ/เก็บเงินด้วยค่ะ) ส่วนตัวเลือกอื่นถามเมนูแนะนำ (recommend), เมนูพิเศษประจำวัน (today's special) หรือถามเรื่องการจองโต๊ะ (reservation) ซึ่งใช้ตอนก่อนสั่งอาหาร",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-063",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Café\n\nBarista: Good morning! What can I ____(1)____ for you today?\nCustomer: I’d like a cappuccino and a blueberry muffin, please.\nBarista: Sure. Would you like the cappuccino hot or ____(2)____?\nCustomer: Hot, please.\nCustomer: Excuse me, do you have free Wi-Fi here?\nBarista: Yes, we do. The password is on the ____(3)____.\nCustomer: Great, thank you.\nBarista: You’re welcome. Enjoy your ____(4)____!\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "order",
+      "get",
+      "have",
+      "make"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"What can I get for you today?\" (วันนี้รับอะไรดีครับ/คะ) เป็นประโยคมาตรฐานที่พนักงานคาเฟ่ใช้ถามรับออเดอร์จากลูกค้า ซึ่งใช้ได้กับทั้งเครื่องดื่มและอาหาร (cappuccino และ muffin) ส่วน order (สั่ง) เป็นกริยาของลูกค้า ไม่ใช่ของพนักงาน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-064",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Café\n\nBarista: Good morning! What can I ____(1)____ for you today?\nCustomer: I’d like a cappuccino and a blueberry muffin, please.\nBarista: Sure. Would you like the cappuccino hot or ____(2)____?\nCustomer: Hot, please.\nCustomer: Excuse me, do you have free Wi-Fi here?\nBarista: Yes, we do. The password is on the ____(3)____.\nCustomer: Great, thank you.\nBarista: You’re welcome. Enjoy your ____(4)____!\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "cool",
+      "cold",
+      "frozen",
+      "iced"
+    ],
+    "answer": 3,
+    "explanation": "สำหรับเครื่องดื่มในคาเฟ่ เช่น กาแฟ การถามว่าต้องการแบบร้อนหรือเย็นจะใช้คำว่า \"hot or iced\" (ร้อนหรือเย็น) โดย iced แปลว่า ใส่น้ำแข็ง/แบบเย็น ส่วน cool (เย็นสบาย), cold (เย็น/หนาว) และ frozen (แช่แข็ง/ปั่นแข็ง) ไม่ใช่คำเฉพาะที่ใช้สั่งเครื่องดื่มเย็นคู่กับ hot",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-065",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Café\n\nBarista: Good morning! What can I ____(1)____ for you today?\nCustomer: I’d like a cappuccino and a blueberry muffin, please.\nBarista: Sure. Would you like the cappuccino hot or ____(2)____?\nCustomer: Hot, please.\nCustomer: Excuse me, do you have free Wi-Fi here?\nBarista: Yes, we do. The password is on the ____(3)____.\nCustomer: Great, thank you.\nBarista: You’re welcome. Enjoy your ____(4)____!\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "receipt",
+      "refund",
+      "reduce",
+      "rehab"
+    ],
+    "answer": 0,
+    "explanation": "receipt แปลว่า ใบเสร็จรับเงิน จึงเหมาะกับบริบทที่บาริสตาบอกว่า \"The password is on the receipt.\" (รหัสผ่านอยู่บนใบเสร็จครับ/ค่ะ) ส่วน refund (การคืนเงิน), reduce (ลดลง) และ rehab (การบำบัดฟื้นฟู) ไม่สอดคล้องกับบริบท",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-066",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Café\n\nBarista: Good morning! What can I ____(1)____ for you today?\nCustomer: I’d like a cappuccino and a blueberry muffin, please.\nBarista: Sure. Would you like the cappuccino hot or ____(2)____?\nCustomer: Hot, please.\nCustomer: Excuse me, do you have free Wi-Fi here?\nBarista: Yes, we do. The password is on the ____(3)____.\nCustomer: Great, thank you.\nBarista: You’re welcome. Enjoy your ____(4)____!\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "order",
+      "internet",
+      "day",
+      "drink"
+    ],
+    "answer": 3,
+    "explanation": "ในบริบทของร้านคาเฟ่ เมื่อพนักงานส่งเครื่องดื่มให้ลูกค้า นิยมกล่าวปิดท้ายอย่างสุภาพว่า \"Enjoy your drink!\" (ขอให้มีความสุขกับเครื่องดื่มนะคะ/ครับ หรือ ดื่มให้อร่อยนะครับ/คะ) ซึ่งเหมาะกว่า order, internet หรือ day (ปกติจะใช้ \"Have a nice day!\")",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-067",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Hotel\n\nReceptionist: Good evening. Welcome to the hotel. How can I help you?\nGuest: I have a ____(1)____ under the name Smith.\nReceptionist: Certainly. May I see your ____(2)____, please?\nGuest: Sure, here it is.\nBellboy: ____(3)____ I help you with your bags?\nGuest: Yes, please. My room is on the ____(4)____ floor.\nBellboy: No problem. Please follow me.\nGuest: Thank you.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "receipt",
+      "reservation",
+      "receptionist",
+      "renovation"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"I have a reservation under the name...\" แปลว่า ฉันจองห้องพักไว้ในชื่อ... (reservation = การจอง) ซึ่งตรงกับบทสนทนาขณะเช็กอินที่โรงแรม ส่วน receipt (ใบเสร็จ), receptionist (พนักงานต้อนรับ) และ renovation (การปรับปรุงซ่อมแซม) ไม่ถูกต้องตามความหมาย",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-068",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Hotel\n\nReceptionist: Good evening. Welcome to the hotel. How can I help you?\nGuest: I have a ____(1)____ under the name Smith.\nReceptionist: Certainly. May I see your ____(2)____, please?\nGuest: Sure, here it is.\nBellboy: ____(3)____ I help you with your bags?\nGuest: Yes, please. My room is on the ____(4)____ floor.\nBellboy: No problem. Please follow me.\nGuest: Thank you.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "bill",
+      "room number",
+      "account",
+      "passport"
+    ],
+    "answer": 3,
+    "explanation": "เมื่อผู้เข้าพักแจ้งชื่อที่จองไว้ พนักงานต้อนรับ (Receptionist) จะขอดูเอกสารยืนยันตัวตนเพื่อเช็กอิน คือ \"May I see your passport, please?\" (ขอดูหนังสือเดินทางหน่อยได้ไหมคะ/ครับ) และแขกก็ยื่นให้โดยตอบว่า \"Sure, here it is.\" (ได้เลย นี่ครับ/ค่ะ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-069",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Hotel\n\nReceptionist: Good evening. Welcome to the hotel. How can I help you?\nGuest: I have a ____(1)____ under the name Smith.\nReceptionist: Certainly. May I see your ____(2)____, please?\nGuest: Sure, here it is.\nBellboy: ____(3)____ I help you with your bags?\nGuest: Yes, please. My room is on the ____(4)____ floor.\nBellboy: No problem. Please follow me.\nGuest: Thank you.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Should",
+      "Can",
+      "Could",
+      "May"
+    ],
+    "answer": 3,
+    "explanation": "ในการให้บริการลูกค้าในโรงแรม พนักงานยกกระเป๋า (Bellboy) จะเสนอความช่วยเหลืออย่างสุภาพและเป็นทางการด้วย \"May I help you with your bags?\" (ให้ผมช่วยถือกระเป๋าไหมครับ) โดย May I...? ใช้เสนอตัวช่วยเหลืออย่างสุภาพมากกว่า Can ส่วน Could มักใช้ขอร้อง (Could you...) และ Should ใช้ถามความเห็น/ความควรทำ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-070",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Hotel\n\nReceptionist: Good evening. Welcome to the hotel. How can I help you?\nGuest: I have a ____(1)____ under the name Smith.\nReceptionist: Certainly. May I see your ____(2)____, please?\nGuest: Sure, here it is.\nBellboy: ____(3)____ I help you with your bags?\nGuest: Yes, please. My room is on the ____(4)____ floor.\nBellboy: No problem. Please follow me.\nGuest: Thank you.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "seven",
+      "seventh",
+      "seventeen",
+      "seventy"
+    ],
+    "answer": 1,
+    "explanation": "การบอกชั้นของอาคารในภาษาอังกฤษต้องใช้เลขลำดับที่ (ordinal number) ร่วมกับ \"the ... floor\" ดังนั้นต้องใช้ seventh (ลำดับที่ 7) -> \"on the seventh floor\" (อยู่บนชั้น 7) ไม่ใช้จำนวนนับอย่าง seven, seventeen หรือ seventy",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-071",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Library\n\nStudent: Excuse me, can I borrow this book?\nLibrarian: Yes, you can. Do you have your student ID?\nStudent: Yes, ____(1)____.\nLibrarian: Thank you. Please return the book ____(2)____ two weeks.\nLibrarian: Are you ____(3)____ these books today?\nStudent: Yes, I finished reading them yesterday.\nLibrarian: Great. Please ____(4)____ them here.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "I have",
+      "I am",
+      "here it is",
+      "here I am"
+    ],
+    "answer": 2,
+    "explanation": "เมื่อบรรณารักษ์ถามหาบัตรนักศึกษา (\"Do you have your student ID?\") นักเรียนจึงยื่นบัตรให้พร้อมพูดว่า \"Yes, here it is.\" (มีครับ/ค่ะ นี่ครับ/ค่ะ) ซึ่งสอดคล้องกับประโยคถัดไปที่บรรณารักษ์กล่าวว่า \"Thank you.\" ส่วน \"Yes, I have.\" ผิดไวยากรณ์เพราะคำถามขึ้นต้นด้วย Do (ต้องตอบ Yes, I do.)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-072",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Library\n\nStudent: Excuse me, can I borrow this book?\nLibrarian: Yes, you can. Do you have your student ID?\nStudent: Yes, ____(1)____.\nLibrarian: Thank you. Please return the book ____(2)____ two weeks.\nLibrarian: Are you ____(3)____ these books today?\nStudent: Yes, I finished reading them yesterday.\nLibrarian: Great. Please ____(4)____ them here.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "before",
+      "within",
+      "until",
+      "during"
+    ],
+    "answer": 1,
+    "explanation": "within + ระยะเวลา แปลว่า \"ภายใน...\" ดังนั้น \"return the book within two weeks\" จึงหมายถึง \"กรุณานำหนังสือมาคืนภายในสองสัปดาห์\" ส่วน before (ก่อน), until (จนกระทั่ง) และ during (ระหว่าง) ใช้กับระยะเวลาในบริบทนี้ไม่ถูกต้อง",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-073",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Library\n\nStudent: Excuse me, can I borrow this book?\nLibrarian: Yes, you can. Do you have your student ID?\nStudent: Yes, ____(1)____.\nLibrarian: Thank you. Please return the book ____(2)____ two weeks.\nLibrarian: Are you ____(3)____ these books today?\nStudent: Yes, I finished reading them yesterday.\nLibrarian: Great. Please ____(4)____ them here.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "borrowing",
+      "returning",
+      "finishing",
+      "enjoying"
+    ],
+    "answer": 1,
+    "explanation": "นักเรียนตอบว่า \"Yes, I finished reading them yesterday.\" (ใช่ ฉันอ่านจบแล้วเมื่อวาน) แสดงว่าบรรณารักษ์ถามว่า \"Are you returning these books today?\" (วันนี้คุณนำหนังสือเหล่านี้มาคืนใช่ไหม) โดย return แปลว่า นำมาคืน (ต่างจาก borrow ที่แปลว่า ยืม)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-074",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At A Library\n\nStudent: Excuse me, can I borrow this book?\nLibrarian: Yes, you can. Do you have your student ID?\nStudent: Yes, ____(1)____.\nLibrarian: Thank you. Please return the book ____(2)____ two weeks.\nLibrarian: Are you ____(3)____ these books today?\nStudent: Yes, I finished reading them yesterday.\nLibrarian: Great. Please ____(4)____ them here.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "place",
+      "carry",
+      "finish",
+      "throw"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า place เมื่อเป็นกริยาแปลว่า \"วาง\" ดังนั้น \"Please place them here.\" จึงหมายถึง \"กรุณาวางหนังสือไว้ตรงนี้เลยค่ะ/ครับ\" ซึ่งเหมาะกับบริบทการคืนหนังสือในห้องสมุด ส่วน carry (ถือ/แบก), finish (ทำจนเสร็จ) และ throw (โยน/ทิ้ง) ไม่เหมาะสมกับบริบท",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-075",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Bank\nBank Officer: Good morning. How can I help you today?\nCustomer: I’d like to open a ____(1)____.\nBank Officer: ____(2)____. May I see your ID card, please?\nCustomer: Sure, here it is.\nCustomer: I’d like to ____(3)____ some money into my account.\nBank Officer: Of course. Please ____(4)____ this form first.\nCustomer: All right.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "savings account",
+      "book bank",
+      "checking book",
+      "salary account"
+    ],
+    "answer": 0,
+    "explanation": "สำนวนมาตรฐานภาษาอังกฤษสำหรับการเปิดบัญชีออมทรัพย์ที่ธนาคารคือ \"open a savings account\" (savings account = บัญชีออมทรัพย์) ส่วน \"book bank\" เป็นคำแบบไทย (ภาษาอังกฤษใช้ passbook หรือ bankbook) และ \"checking book\" ไม่ใช่ชื่อบัญชี (บัญชีกระแสรายวันใช้ checking account)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-076",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Bank\nBank Officer: Good morning. How can I help you today?\nCustomer: I’d like to open a ____(1)____.\nBank Officer: ____(2)____. May I see your ID card, please?\nCustomer: Sure, here it is.\nCustomer: I’d like to ____(3)____ some money into my account.\nBank Officer: Of course. Please ____(4)____ this form first.\nCustomer: All right.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "Certainly",
+      "Congratulations",
+      "No problem",
+      "No worries"
+    ],
+    "answer": 0,
+    "explanation": "\"Certainly\" (ได้เลยครับ/ค่ะ, แน่นอนครับ/ค่ะ) เป็นคำตอบรับที่สุภาพและเป็นทางการ เหมาะสมกับเจ้าหน้าที่ธนาคาร (Bank Officer) ที่ให้บริการลูกค้า ส่วน \"No problem\" และ \"No worries\" เป็นภาษาพูดที่ไม่เป็นทางการ และ \"Congratulations\" (ขอแสดงความยินดี) ไม่เข้ากับบริบท",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-077",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Bank\nBank Officer: Good morning. How can I help you today?\nCustomer: I’d like to open a ____(1)____.\nBank Officer: ____(2)____. May I see your ID card, please?\nCustomer: Sure, here it is.\nCustomer: I’d like to ____(3)____ some money into my account.\nBank Officer: Of course. Please ____(4)____ this form first.\nCustomer: All right.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "withdraw",
+      "deposit",
+      "take out",
+      "save"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคนี้มีคำบุพบท \"into my account\" (เข้าบัญชีของฉัน) จึงต้องใช้คำว่า \"deposit\" (ฝากเงิน) คือฝากเงินเข้าบัญชี ส่วน \"withdraw\" (ถอนเงิน) และ \"take out\" (นำออก/ถอน) ใช้กับการนำเงินออกจากบัญชี และ \"save\" (ออม/เก็บเงิน) ไม่นิยมใช้ร่วมกับ \"into my account\"",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-078",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Bank\nBank Officer: Good morning. How can I help you today?\nCustomer: I’d like to open a ____(1)____.\nBank Officer: ____(2)____. May I see your ID card, please?\nCustomer: Sure, here it is.\nCustomer: I’d like to ____(3)____ some money into my account.\nBank Officer: Of course. Please ____(4)____ this form first.\nCustomer: All right.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "fill out",
+      "sign out",
+      "hang out",
+      "come out"
+    ],
+    "answer": 0,
+    "explanation": "กริยาวลี \"fill out\" แปลว่า \"กรอก (แบบฟอร์ม)\" จึงเข้ากับ \"this form\" (แบบฟอร์มนี้) ส่วน \"sign out\" แปลว่า ลงชื่อออก/ออกจากระบบ, \"hang out\" แปลว่า ไปเที่ยวเล่น/สังสรรค์ และ \"come out\" แปลว่า ออกมา/วางจำหน่าย",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-079",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Airport\nGround Officer: Good afternoon. May I see your passport and ticket, please?\nTraveler: Sure. ____(1)____.\nGround Officer: Do you have any bags to check in?\nTraveler: Yes, just this ____(2)____.\nTraveler: Excuse me, why is the flight delayed?\nGround Officer: ____(3)____.\nTraveler: I see. How long will the delay be?\nGround Officer: ____(4)____.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "Here I am",
+      "Here it is",
+      "Here we are",
+      "Here they are"
+    ],
+    "answer": 3,
+    "explanation": "เจ้าหน้าที่ขอตรวจดู \"your passport and ticket\" ซึ่งมี 2 อย่าง (เป็นพหูพจน์) เมื่อยื่นให้จึงต้องใช้คำว่า \"Here they are.\" (นี่ครับ/ค่ะ ใช้กับสิ่งของพหูพจน์) ส่วน \"Here it is.\" ใช้กับสิ่งของเอกพจน์ 1 อย่าง และ \"Here I am.\" / \"Here we are.\" หมายถึง ฉันอยู่นี่ / พวกเรามาถึงแล้ว",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-080",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Airport\nGround Officer: Good afternoon. May I see your passport and ticket, please?\nTraveler: Sure. ____(1)____.\nGround Officer: Do you have any bags to check in?\nTraveler: Yes, just this ____(2)____.\nTraveler: Excuse me, why is the flight delayed?\nGround Officer: ____(3)____.\nTraveler: I see. How long will the delay be?\nGround Officer: ____(4)____.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "carry-on",
+      "suitcase",
+      "pocket",
+      "purse"
+    ],
+    "answer": 1,
+    "explanation": "เจ้าหน้าที่ถามว่ามีกระเป๋าที่จะโหลดใต้ท้องเครื่อง (check in) หรือไม่ คำตอบที่ถูกต้องคือ \"suitcase\" (กระเป๋าเดินทางใบใหญ่สำหรับโหลด) ส่วน \"carry-on\" คือกระเป๋าถือขึ้นเครื่องที่ไม่ต้อง check in, \"pocket\" คือกระเป๋าเสื้อ/กางเกง และ \"purse\" คือกระเป๋าเงิน/กระเป๋าถือใบเล็ก",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-081",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Airport\nGround Officer: Good afternoon. May I see your passport and ticket, please?\nTraveler: Sure. ____(1)____.\nGround Officer: Do you have any bags to check in?\nTraveler: Yes, just this ____(2)____.\nTraveler: Excuse me, why is the flight delayed?\nGround Officer: ____(3)____.\nTraveler: I see. How long will the delay be?\nGround Officer: ____(4)____.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "Your passport is in your backpack.",
+      "Your luggage is blue and heavy.",
+      "Please fasten your seatbelt carefully.",
+      "There are some technical issues."
+    ],
+    "answer": 3,
+    "explanation": "ผู้โดยสารถามถึงสาเหตุที่เที่ยวบินล่าช้า (\"why is the flight delayed?\") เจ้าหน้าที่จึงตอบเหตุผลว่า \"There are some technical issues.\" (มีปัญหาทางเทคนิคบางประการ) ซึ่งตรงประเด็นที่สุด ส่วนข้ออื่นพูดถึงหนังสือเดินทาง กระเป๋าสัมภาระ และการรัดเข็มขัดนิรภัย ซึ่งไม่เกี่ยวกับสาเหตุความล่าช้า",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-082",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Airport\nGround Officer: Good afternoon. May I see your passport and ticket, please?\nTraveler: Sure. ____(1)____.\nGround Officer: Do you have any bags to check in?\nTraveler: Yes, just this ____(2)____.\nTraveler: Excuse me, why is the flight delayed?\nGround Officer: ____(3)____.\nTraveler: I see. How long will the delay be?\nGround Officer: ____(4)____.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "About one hour",
+      "500 kilometers",
+      "From Monday to Friday",
+      "2,000 Baht"
+    ],
+    "answer": 0,
+    "explanation": "ผู้โดยสารถามระยะเวลาที่เที่ยวบินล่าช้า (\"How long will the delay be?\") จึงต้องตอบเป็นระยะเวลา คือ \"About one hour\" (ประมาณ 1 ชั่วโมง) ส่วนข้ออื่นตอบเป็นระยะทาง (500 kilometers), วัน (From Monday to Friday) และจำนวนเงิน (2,000 Baht)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-083",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Museum\nVisitor: Excuse me, how much is the entrance fee?\nMuseum Staff: ____(1)____.\nVisitor: Okay, I’d like one ____(2)____, please.\nMuseum Staff: Certainly. Here you are.\nVisitor: Can I take photos inside the museum?\nCurator: Yes, ____(3)____.\nVisitor: All right.\nCurator: Thank you for your ____(4)____.\n\nChoose the best word/expression for blank (1).",
+    "choices": [
+      "The museum closes at 5 p.m.",
+      "It depends.",
+      "It’s 200 baht for adults.",
+      "The guided tour starts in 15 minutes."
+    ],
+    "answer": 2,
+    "explanation": "ผู้เข้าชมถามราคาค่าเข้าชม (\"how much is the entrance fee?\") พนักงานจึงต้องตอบเป็นราคา คือ \"It’s 200 baht for adults.\" (สำหรับผู้ใหญ่ราคา 200 บาท) ส่วนข้ออื่นพูดถึงเวลาปิดของพิพิธภัณฑ์ (\"closes at 5 p.m.\") และเวลานำชม (\"guided tour\") ซึ่งไม่ตรงคำถาม",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-084",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Museum\nVisitor: Excuse me, how much is the entrance fee?\nMuseum Staff: ____(1)____.\nVisitor: Okay, I’d like one ____(2)____, please.\nMuseum Staff: Certainly. Here you are.\nVisitor: Can I take photos inside the museum?\nCurator: Yes, ____(3)____.\nVisitor: All right.\nCurator: Thank you for your ____(4)____.\n\nChoose the best word/expression for blank (2).",
+    "choices": [
+      "pass",
+      "ticket",
+      "card",
+      "entrance fee"
+    ],
+    "answer": 1,
+    "explanation": "เมื่อทราบราคาค่าเข้าชมแล้ว ผู้เข้าชมจึงขอซื้อตั๋วเข้าชม 1 ใบ โดยใช้คำว่า \"one ticket, please\" (ขอตั๋ว 1 ใบครับ/ค่ะ) และพนักงานยื่นให้พร้อมพูดว่า \"Here you are.\" ส่วน \"entrance fee\" แปลว่า ค่าธรรมเนียมเข้าชม ไม่ใช่ตัวบัตรที่หยิบยื่นให้กันได้",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-085",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Museum\nVisitor: Excuse me, how much is the entrance fee?\nMuseum Staff: ____(1)____.\nVisitor: Okay, I’d like one ____(2)____, please.\nMuseum Staff: Certainly. Here you are.\nVisitor: Can I take photos inside the museum?\nCurator: Yes, ____(3)____.\nVisitor: All right.\nCurator: Thank you for your ____(4)____.\n\nChoose the best word/expression for blank (3).",
+    "choices": [
+      "but please do not use flash",
+      "taking photos costs an extra 200 baht.",
+      "the photo exhibition is on the third floor.",
+      "photos are sold at the gift shop downstairs."
+    ],
+    "answer": 0,
+    "explanation": "ผู้เข้าชมถามว่าถ่ายรูปในพิพิธภัณฑ์ได้หรือไม่ ภัณฑารักษ์ (Curator) ตอบรับว่า \"Yes, but please do not use flash.\" (ได้ครับ/ค่ะ แต่กรุณาอย่าใช้แฟลช) ซึ่งเป็นกฎมาตรฐานของพิพิธภัณฑ์และเชื่อมโยงกับคำขอบคุณความร่วมมือในประโยคถัดไปได้อย่างสมบูรณ์",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-086",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Museum\nVisitor: Excuse me, how much is the entrance fee?\nMuseum Staff: ____(1)____.\nVisitor: Okay, I’d like one ____(2)____, please.\nMuseum Staff: Certainly. Here you are.\nVisitor: Can I take photos inside the museum?\nCurator: Yes, ____(3)____.\nVisitor: All right.\nCurator: Thank you for your ____(4)____.\n\nChoose the best word/expression for blank (4).",
+    "choices": [
+      "cooperation",
+      "commission",
+      "compensation",
+      "collection"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน \"Thank you for your cooperation.\" แปลว่า \"ขอบคุณสำหรับความร่วมมือ\" ใช้ขอบคุณผู้เข้าชมที่รับทราบและปฏิบัติตามกฎห้ามใช้แฟลช ส่วน \"commission\" แปลว่า ค่านายหน้า, \"compensation\" แปลว่า ค่าชดเชย และ \"collection\" แปลว่า ของสะสม/ชุดสะสม",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-087",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Gym\n\nPotential Customer: Hi, how much is the monthly (1) _______?\nGym Staff: It’s 1,200 baht per month.\nPotential Customer: Does it include all the equipment?\nGym Staff: (2) _______.\nGym Goer: Excuse me, how do I use this machine?\nTrainer: (3) _______. Please sit here first.\nGym Goer: Okay.\nTrainer: Then (4) _______ the handle slowly toward you.\n\nChoose the best word for blank (1).",
+    "choices": [
+      "trainer",
+      "equipment",
+      "member",
+      "membership"
+    ],
+    "answer": 3,
+    "explanation": "คำว่า monthly membership แปลว่า สมาชิกรายเดือน ซึ่งสอดคล้องกับคำตอบที่ว่า 1,200 บาทต่อเดือน (1,200 baht per month) ส่วน trainer (ผู้ฝึกสอน), equipment (อุปกรณ์) และ member (ตัวบุคคลที่เป็นสมาชิก) ไม่ตรงความหมายในบริบทนี้",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-088",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Gym\n\nPotential Customer: Hi, how much is the monthly (1) _______?\nGym Staff: It’s 1,200 baht per month.\nPotential Customer: Does it include all the equipment?\nGym Staff: (2) _______.\nGym Goer: Excuse me, how do I use this machine?\nTrainer: (3) _______. Please sit here first.\nGym Goer: Okay.\nTrainer: Then (4) _______ the handle slowly toward you.\n\nChoose the best expression for blank (2).",
+    "choices": [
+      "Yes, it is.",
+      "Yes, we are.",
+      "Yes, it does.",
+      "Yes, we do."
+    ],
+    "answer": 2,
+    "explanation": "คำถามขึ้นต้นด้วยกริยาช่วย Does และมีประธานเป็น it (\"Does it include all the equipment?\" = มันรวมอุปกรณ์ทั้งหมดด้วยไหม) ดังนั้นคำตอบแบบสั้นที่สอดคล้องทั้งประธานและกริยาช่วยจึงต้องใช้ Yes, it does.",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-089",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Gym\n\nPotential Customer: Hi, how much is the monthly (1) _______?\nGym Staff: It’s 1,200 baht per month.\nPotential Customer: Does it include all the equipment?\nGym Staff: (2) _______.\nGym Goer: Excuse me, how do I use this machine?\nTrainer: (3) _______. Please sit here first.\nGym Goer: Okay.\nTrainer: Then (4) _______ the handle slowly toward you.\n\nChoose the best expression for blank (3).",
+    "choices": [
+      "Let me show you",
+      "Let me check your membership card first",
+      "Let me use this machine",
+      "Let me reserve a yoga class for you"
+    ],
+    "answer": 0,
+    "explanation": "ผู้เล่นยิมถามวิธีใช้เครื่องออกกำลังกาย (\"how do I use this machine?\") เทรนเนอร์จึงตอบว่า Let me show you (เดี๋ยวผม/ดิฉันสาธิตให้ดู) แล้วบอกให้นั่งลงก่อนเพื่อสอนวิธีใช้งาน ส่วนตัวเลือกอื่นไม่ตรงกับคำถามเกี่ยวกับวิธีใช้เครื่อง",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-090",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "At the Gym\n\nPotential Customer: Hi, how much is the monthly (1) _______?\nGym Staff: It’s 1,200 baht per month.\nPotential Customer: Does it include all the equipment?\nGym Staff: (2) _______.\nGym Goer: Excuse me, how do I use this machine?\nTrainer: (3) _______. Please sit here first.\nGym Goer: Okay.\nTrainer: Then (4) _______ the handle slowly toward you.\n\nChoose the best word for blank (4).",
+    "choices": [
+      "push",
+      "pull",
+      "grab",
+      "hold"
+    ],
+    "answer": 1,
+    "explanation": "คำว่า pull แปลว่า ดึง ซึ่งเข้ากับวลี toward you (เข้าหาตัวคุณ) ทำให้ได้ความหมายว่า ค่อยๆ ดึงที่จับ (handle) เข้าหาตัวคุณ ส่วน push แปลว่า ผลัก, grab แปลว่า คว้า และ hold แปลว่า จับ/ถือค้างไว้",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-091",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I just got accepted into my dream university!\nB: ________",
+    "choices": [
+      "I’m sorry to hear that.",
+      "Congratulations!",
+      "Get well soon.",
+      "Safe flight."
+    ],
+    "answer": 1,
+    "explanation": "A พูดว่า \"ฉันเพิ่งได้รับการตอบรับเข้าเรียนในมหาวิทยาลัยในฝัน\" (got accepted = ได้รับการตอบรับ/สอบติด) ซึ่งเป็นข่าวดี จึงควรกล่าวแสดงความยินดีด้วยคำว่า \"Congratulations!\" (ยินดีด้วยนะ!) ส่วนตัวเลือกอื่นใช้แสดงความเสียใจ อวยพรให้หายป่วย และอวยพรให้เดินทางโดยเครื่องบินอย่างปลอดภัย",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-092",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I finally passed my driving test after three attempts!\nB: ________",
+    "choices": [
+      "Congrats!",
+      "Be strong.",
+      "Bon appetite.",
+      "Drive safely."
+    ],
+    "answer": 0,
+    "explanation": "A เล่าข่าวดีว่า \"ในที่สุดฉันก็สอบใบขับขี่ผ่านแล้วหลังจากลองมาสามครั้ง\" (passed my driving test = สอบใบขับขี่ผ่าน, attempt = ความพยายาม) จึงควรตอบแสดงความยินดีว่า \"Congrats!\" ซึ่งเป็นรูปย่อของ Congratulations! (ยินดีด้วยนะ!)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-093",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I got promoted to manager today.\nB: ________",
+    "choices": [
+      "Have fun.",
+      "Enjoy your meal.",
+      "I’m so happy for you.",
+      "Good luck."
+    ],
+    "answer": 2,
+    "explanation": "A บอกว่า \"วันนี้ฉันได้เลื่อนตำแหน่งเป็นผู้จัดการ\" (got promoted = ได้รับการเลื่อนตำแหน่ง) จึงควรพูดแสดงความยินดีว่า \"I’m so happy for you.\" (ฉันดีใจกับคุณด้วยจริงๆ / ดีใจด้วยนะ) ส่วนตัวเลือกอื่นใช้บอกว่าเที่ยวให้สนุก ทานให้อร่อย และขอให้โชคดี",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-094",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: My visa application was approved this morning.\nB: ________",
+    "choices": [
+      "Don’t give up.",
+      "I’m so glad to hear that.",
+      "Get home safely.",
+      "God bless you."
+    ],
+    "answer": 1,
+    "explanation": "A บอกข่าวดีว่า \"คำร้องขอวีซ่าของฉันได้รับการอนุมัติเมื่อเช้านี้\" (approved = ได้รับการอนุมัติ) B จึงควรตอบว่า \"I’m so glad to hear that.\" (ฉันดีใจที่ได้ยินแบบนั้นนะ / ดีใจด้วยนะ) ส่วน Don't give up แปลว่าอย่ายอมแพ้ และ Get home safely แปลว่ากลับบ้านดีๆ นะ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-095",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I lost my wallet on the train today.\nB: ________",
+    "choices": [
+      "Have a good trip.",
+      "Safe travel.",
+      "I’m sorry to hear that.",
+      "Break a leg."
+    ],
+    "answer": 2,
+    "explanation": "A บอกข่าวร้ายว่า \"วันนี้ฉันทำกระเป๋าสตางค์หายบนรถไฟ\" (lost my wallet = ทำกระเป๋าสตางค์หาย) จึงควรแสดงความเห็นใจด้วยคำว่า \"I’m sorry to hear that.\" (ฉันเสียใจที่ได้ยินแบบนั้นนะ) ส่วน Break a leg เป็นสำนวนแปลว่า ขอให้โชคดี (มักใช้ก่อนขึ้นแสดงหรือสอบ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-096",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: My grandfather passed away last week.\nB: ________",
+    "choices": [
+      "Have a speedy recovery.",
+      "I’m sorry for your loss.",
+      "Enjoy your food.",
+      "Congratulations!"
+    ],
+    "answer": 1,
+    "explanation": "A บอกว่า \"คุณปู่/คุณตาของฉันเสียชีวิตเมื่อสัปดาห์ที่แล้ว\" (passed away = เสียชีวิต/จากไป) จึงต้องใช้ประโยคแสดงความเสียใจต่อการสูญเสียว่า \"I’m sorry for your loss.\" (ขอแสดงความเสียใจกับการสูญเสียของคุณด้วยนะ) ส่วน Have a speedy recovery แปลว่า ขอให้หายป่วยไวๆ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-097",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I’ve been studying hard for the exam, but it’s really difficult.\nB: ________",
+    "choices": [
+      "Keep going.",
+      "Safe flight.",
+      "Bon appetite.",
+      "Have fun."
+    ],
+    "answer": 0,
+    "explanation": "A บ่นว่า \"ฉันอ่านหนังสือเตรียมสอบอย่างหนัก แต่มันยากมากเลย\" จึงควรให้กำลังใจว่า \"Keep going.\" (สู้ๆ นะ / พยายามต่อไปนะ) ส่วน Bon appetite เป็นวลีภาษาฝรั่งเศสที่ใช้ในภาษาอังกฤษ แปลว่า ทานให้อร่อยนะ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-098",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: The doctors say my treatment may take several months.\nB: ________",
+    "choices": [
+      "Good luck.",
+      "Keep fighting.",
+      "Enjoy your trip.",
+      "Have a good one."
+    ],
+    "answer": 1,
+    "explanation": "A บอกว่า \"หมอบอกว่าการรักษาของฉันอาจใช้เวลาหลายเดือน\" (treatment = การรักษา) เป็นสถานการณ์ที่ต้องใช้ความอดทนในการต่อสู้กับโรคภัย จึงควรให้กำลังใจว่า \"Keep fighting.\" (สู้ต่อไปนะ) ส่วน Have a good one แปลว่า ขอให้มีวันที่ดีนะ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-099",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I failed the interview again.\nB: ________",
+    "choices": [
+      "Don’t give up.",
+      "Safe travel.",
+      "Enjoy your meal.",
+      "Congrats!"
+    ],
+    "answer": 0,
+    "explanation": "A บอกว่า \"ฉันสัมภาษณ์ไม่ผ่านอีกแล้ว\" (failed the interview = สอบ/สัมภาษณ์ไม่ผ่าน) จึงควรพูดให้กำลังใจว่า \"Don’t give up.\" (อย่ายอมแพ้นะ) เพื่อให้กำลังใจให้พยายามต่อไป",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-100",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I’m feeling stressed after losing my job.\nB: ________",
+    "choices": [
+      "Have a good trip.",
+      "Be strong.",
+      "Bon appetite.",
+      "Safe flight."
+    ],
+    "answer": 1,
+    "explanation": "A บอกว่า \"ฉันรู้สึกเครียดหลังจากตกงาน\" (losing my job = ตกงาน/สูญเสียงาน) จึงควรให้กำลังใจให้เข้มแข็งว่า \"Be strong.\" (เข้มแข็งไว้นะ / สู้ๆ นะ) ส่วนตัวเลือกอื่นเป็นคำอวยพรเรื่องการเดินทางและการรับประทานอาหาร",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-101",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: My mother is in the hospital, and I’m very worried.\nB: ________",
+    "choices": [
+      "Have fun.",
+      "Break a leg.",
+      "I’m always here beside you.",
+      "Enjoy your food."
+    ],
+    "answer": 2,
+    "explanation": "A บอกว่า \"แม่ของฉันอยู่โรงพยาบาล และฉันกังวลมาก\" (worried = กังวล) B จึงควรปลอบโยนและให้ความมั่นใจว่า \"I’m always here beside you.\" (ฉันอยู่ข้างๆ คุณเสมอนะ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-102",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: Everything seems to be going wrong these days.\nB: ________",
+    "choices": [
+      "After the storm comes the rainbow.",
+      "Congratulations!",
+      "Drive safely.",
+      "Have a good meal."
+    ],
+    "answer": 0,
+    "explanation": "A บ่นท้อแท้ว่า \"ช่วงนี้ทุกอย่างดูเหมือนจะผิดพลาดไปหมดเลย\" (going wrong = ผิดพลาด/ไม่เป็นใจ) B จึงควรให้กำลังใจด้วยสำนวน \"After the storm comes the rainbow.\" (ฟ้าหลังฝนย่อมสดใสเสมอ หมายถึงหลังผ่านเรื่องร้ายๆ ไปแล้วจะมีเรื่องดีๆ เกิดขึ้น)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-103",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: We’re going to the beach this weekend!\nB: ________",
+    "choices": [
+      "Get well soon.",
+      "Have fun.",
+      "I’m sorry for your loss.",
+      "Be strong."
+    ],
+    "answer": 1,
+    "explanation": "A บอกว่า \"สุดสัปดาห์นี้พวกเราจะไปเที่ยวทะเลกัน!\" เป็นการบอกเล่าแผนไปเที่ยวพักผ่อน จึงควรอวยพรว่า \"Have fun.\" (เที่ยวให้สนุกนะ / ขอให้สนุกนะ) ส่วน Get well soon แปลว่า หายป่วยไวๆ นะ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-104",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I’m leaving for Japan tomorrow morning.\nB: ________",
+    "choices": [
+      "Enjoy your trip.",
+      "Bon appetite.",
+      "Keep fighting.",
+      "Get well soon."
+    ],
+    "answer": 0,
+    "explanation": "A บอกว่า \"พรุ่งนี้เช้าฉันจะเดินทางไปญี่ปุ่นแล้ว\" (leaving for = ออกเดินทางไปยัง) จึงควรอวยพรเรื่องการเดินทางว่า \"Enjoy your trip.\" (เที่ยวให้สนุกนะ / ขอให้การเดินทางราบรื่นสนุกสนาน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-105",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I’m about to board my plane now.\nB: ________",
+    "choices": [
+      "Enjoy your meal.",
+      "Safe flight.",
+      "Don’t give up.",
+      "I’m sorry to hear that."
+    ],
+    "answer": 1,
+    "explanation": "A บอกว่า \"ตอนนี้ฉันกำลังจะขึ้นเครื่องบินแล้ว\" (about to board my plane = กำลังจะขึ้นเครื่องบิน) จึงควรอวยพรสำหรับการเดินทางทางเครื่องบินว่า \"Safe flight.\" (เดินทางโดยเครื่องบินปลอดภัยนะ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-106",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I'm visiting Thailand for the first time. Should I remove my shoes before entering someone's house?\nB: Yes. ________.",
+    "choices": [
+      "It's a piece of cake.",
+      "When in Rome, do as the Romans do.",
+      "On cloud nine.",
+      "Under the weather."
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"When in Rome, do as the Romans do.\" หมายถึง \"เข้าเมืองตาหลิ่ว ต้องหลิ่วตาตาม\" (ปฏิบัติตามธรรมเนียมท้องถิ่นเมื่อไปเยือนที่ใดที่หนึ่ง) ซึ่งตรงกับบริบทที่ผู้ถามมาเที่ยวไทยครั้งแรกและควรถอดรองเท้าก่อนเข้าบ้าน ส่วนข้ออื่นหมายถึง ง่ายมาก (a piece of cake), มีความสุขมาก (on cloud nine), และรู้สึกไม่สบาย (under the weather)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-107",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I got a scholarship and a free laptop from the university!\nB: Wow! You really ________.",
+    "choices": [
+      "burned the midnight oil",
+      "broke the ice",
+      "killed two birds with one stone",
+      "struck while the iron was hot"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"kill two birds with one stone\" หมายถึง \"ยิงปืนนัดเดียวได้นกสองตัว\" (ทำสิ่งเดียวแต่ได้ผลประโยชน์สองอย่างพร้อมกัน) ซึ่งเข้ากับสถานการณ์ที่ได้รับทั้งทุนการศึกษา (scholarship) และแล็ปท็อปฟรีพร้อมกัน ส่วนข้ออื่นหมายถึง อดนอนทำงานดึก (burn the midnight oil), ทำลายความอึดอัดในการพบกันครั้งแรก (break the ice), และรีบคว้าโอกาส (strike while the iron is hot)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-108",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: Why are you still awake at 2 a.m.?\nB: I have a deadline tomorrow, so I need to ________ tonight.",
+    "choices": [
+      "bite off more than I can chew",
+      "burn the midnight oil",
+      "be on cloud nine",
+      "break the ice"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"burn the midnight oil\" หมายถึง \"อดหลับอดนอนทำงานหรืออ่านหนังสือจนดึกดื่น\" ซึ่งสอดคล้องกับที่ B ยังตื่นอยู่ตอนตีสองเพราะมีกำหนดส่งงาน (deadline) วันพรุ่งนี้ ส่วน \"bite off more than one can chew\" หมายถึง รับภาระเกินตัว",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-109",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: You agreed to organize the event, lead the team, design the posters, and write the report?\nB: Yes, but now I’m overwhelmed. I think I ________.",
+    "choices": [
+      "Every cloud has a silver lining.",
+      "Strike while the iron is hot.",
+      "bit off more than I could chew.",
+      "Two heads are better than one."
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"bite off more than one can chew\" หมายถึง \"รับงานหรือภาระมากเกินกว่าที่จะรับมือไหว\" (ผันเป็นอดีต \"bit\" ตามรูปประโยค I think I ...) ซึ่งตรงกับที่ B รู้สึกท่วมท้น (overwhelmed) จากการรับหน้าที่หลายอย่างพร้อมกัน ส่วนข้ออื่นเป็นประโยคสมบูรณ์ที่ไม่สามารถต่อท้าย \"I think I\" ได้และไม่ตรงความหมาย",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-110",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: A famous company offered me a job right after graduation.\nB: Then don't wait too long. ________.",
+    "choices": [
+      "Practice makes perfect.",
+      "Strike while the iron is hot.",
+      "Better late than never.",
+      "Once in a blue moon."
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"Strike while the iron is hot.\" หมายถึง \"ตีเหล็กต้องตีตอนร้อน / รีบคว้าโอกาสเมื่อถึงเวลาเหมาะสม\" ซึ่งตรงกับคำแนะนำของ B ที่บอกให้รีบตอบรับข้อเสนองานอย่ามัวรอนาน ส่วนข้ออื่นหมายถึง ฝึกฝนบ่อยๆ แล้วจะเก่ง (Practice makes perfect), มาช้ายังดีกว่าไม่มา (Better late than never), และนานๆ ครั้ง (Once in a blue moon)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-111",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: Why didn't you come to school yesterday?\nB: I was feeling ________ and stayed in bed all day.",
+    "choices": [
+      "on cloud nine",
+      "under the weather",
+      "a blessing in disguise",
+      "a bad workman"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"under the weather\" หมายถึง \"รู้สึกไม่สบาย / ป่วยเล็กน้อย\" ซึ่งสอดคล้องกับเหตุผลที่ไม่ไปโรงเรียนและนอนพักอยู่บนเตียงทั้งวัน ส่วน \"on cloud nine\" หมายถึง มีความสุขมาก และ \"a blessing in disguise\" หมายถึง โชคร้ายที่กลายเป็นโชคดี",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-112",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I missed my flight and had to stay another day in the city.\nB: But you met your future business partner there, right? It was ________.",
+    "choices": [
+      "on cloud nine",
+      "a blessing in disguise",
+      "under the weather",
+      "a friend in need is a friend indeed"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"a blessing in disguise\" หมายถึง \"โชคร้ายที่กลายเป็นโชคดี\" ซึ่งตรงกับเหตุการณ์ที่ตกเครื่องบิน (โชคร้าย) แต่กลับได้พบคู่ค้าทางธุรกิจในอนาคต (โชคดี) ส่วนข้ออื่นหมายถึง มีความสุขมาก, ไม่สบาย, และเพื่อนแท้ในยามยาก",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-113",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: Sarah helped me when I lost my job and had no money.\nB: That's true. ________.",
+    "choices": [
+      "Actions speak louder than words.",
+      "Every cloud has a silver lining.",
+      "A friend in need is a friend indeed.",
+      "Better late than never."
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"A friend in need is a friend indeed.\" หมายถึง \"เพื่อนแท้คือเพื่อนที่คอยช่วยเหลือกันในยามลำบาก\" ซึ่งตรงกับที่ Sarah ช่วยเหลือ A ในตอนที่ตกงานและไม่มีเงิน ส่วน \"Actions speak louder than words.\" หมายถึง การกระทำสำคัญกว่าคำพูด และ \"Every cloud has a silver lining.\" หมายถึง ในเรื่องร้ายย่อมมีเรื่องดีแฝงอยู่",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-114",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: Jack says his computer is the reason he failed the project.\nB: Maybe, but ________.",
+    "choices": [
+      "a bad workman always blames his tools",
+      "practice makes perfect",
+      "when in Rome, do as the Romans do",
+      "strike while the iron is hot"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน \"a bad workman always blames his tools\" หมายถึง \"รำไม่ดีโทษปี่โทษกลอง\" (คนที่ทำงานผิดพลาดมักโทษเครื่องมือหรือสิ่งรอบข้าง) ซึ่งตรงกับกรณีที่ Jack โทษคอมพิวเตอร์ว่าเป็นสาเหตุให้ทำงานโปรเจกต์ไม่สำเร็จ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-115",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: I just found out that I won first prize in the competition!\nB: You must be ________!",
+    "choices": [
+      "under the weather",
+      "once in a blue moon",
+      "on cloud nine",
+      "burning the midnight oil"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"on cloud nine\" หมายถึง \"มีความสุขมาก / ดีใจสุดๆ\" ซึ่งเข้ากับอารมณ์ของคนที่เพิ่งทราบว่าตนเองชนะรางวัลที่หนึ่ง (won first prize) ในการแข่งขัน ส่วนข้ออื่นหมายถึง ไม่สบาย, นานๆ ครั้ง, และอดนอนทำงานดึก",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-116",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: Tom always says he cares about the environment.\nB: Maybe, but he still throws trash on the ground. ________.",
+    "choices": [
+      "The early bird catches the worm",
+      "Every cloud has a silver lining",
+      "Actions speak louder than words",
+      "Two heads are better than one"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน \"Actions speak louder than words\" หมายถึง \"การกระทำสำคัญกว่าคำพูด\" ซึ่งตรงกับกรณีที่ Tom พูดว่ารักสิ่งแวดล้อม แต่การกระทำกลับทิ้งขยะลงบนพื้น ส่วน \"The early bird catches the worm\" หมายถึง คนที่ตื่นตัวหรือเริ่มก่อนย่อมได้เปรียบ และ \"Two heads are better than one\" หมายถึง สองหัวดีกว่าหัวเดียว",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-117",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "A: That new student looks very quiet and unfriendly.\nB: You should talk to her first. ________.",
+    "choices": [
+      "Don't judge a book by its cover",
+      "A friend in need is a friend indeed",
+      "Burn the midnight oil",
+      "On cloud nine"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน \"Don't judge a book by its cover\" หมายถึง \"อย่าตัดสินคนหรือสิ่งของจากรูปลักษณ์ภายนอก\" ซึ่งตรงกับคำแนะนำให้ลองพูดคุยกับนักเรียนใหม่ก่อนแทนที่จะตัดสินจากท่าทางภายนอกที่ดูเงียบขรึมและไม่เป็นมิตร",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-118",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "During the meeting, Sarah decided to ________ the issue of workplace safety.",
+    "choices": [
+      "bring up",
+      "turn off",
+      "look after",
+      "drop off"
+    ],
+    "answer": 0,
+    "explanation": "กริยาวลี \"bring up\" หมายถึง \"หยิบยกขึ้นมาพูด / เสนอประเด็น\" จึงเหมาะกับประโยคที่ Sarah ตัดสินใจหยิบยกประเด็นความปลอดภัยในที่ทำงาน (the issue of workplace safety) ขึ้นมาพูดในที่ประชุม ส่วนข้ออื่นหมายถึง ปิด (turn off), ดูแล (look after), และไปส่ง (drop off)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-119",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "I usually ________ at 6:00 a.m. and go for a short walk.",
+    "choices": [
+      "find out",
+      "get up",
+      "check out",
+      "come across"
+    ],
+    "answer": 1,
+    "explanation": "กริยาวลี \"get up\" หมายถึง \"ตื่นนอน / ลุกจากเตียง\" ซึ่งตรงกับบริบทที่บอกเวลา 6:00 น. แล้วออกไปเดินเล่น ส่วนข้ออื่นหมายถึง ค้นพบ (find out), ตรวจสอบ/ลองดู (check out), และพบโดยบังเอิญ (come across)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-120",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "It's getting dark. Could you please ________ the lights?",
+    "choices": [
+      "take off",
+      "go through",
+      "turn on",
+      "give up"
+    ],
+    "answer": 2,
+    "explanation": "กริยาวลี \"turn on\" หมายถึง \"เปิด (เครื่องใช้ไฟฟ้า/ไฟ)\" ซึ่งสอดคล้องกับสถานการณ์ที่เริ่มมืดแล้วจึงขอให้ช่วยเปิดไฟ ส่วนข้ออื่นหมายถึง ถอดออก (take off), ตรวจสอบอย่างละเอียด (go through), และยอมแพ้ (give up)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-121",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Don't forget to ________ the air conditioner before leaving the room.",
+    "choices": [
+      "turn off",
+      "pick up",
+      "set up",
+      "work out"
+    ],
+    "answer": 0,
+    "explanation": "กริยาวลี \"turn off\" หมายถึง \"ปิด (เครื่องใช้ไฟฟ้า)\" จึงเหมาะกับประโยคเตือนให้ปิดเครื่องปรับอากาศ (air conditioner) ก่อนออกจากห้อง ส่วนข้ออื่นหมายถึง รับ/หยิบขึ้นมา (pick up), จัดเตรียม/ก่อตั้ง (set up), และแก้ปัญหา/ออกกำลังกาย (work out)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-122",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "You should ________ a jacket because it might get cold tonight.",
+    "choices": [
+      "run out of",
+      "put on",
+      "go over",
+      "find out"
+    ],
+    "answer": 1,
+    "explanation": "กริยาวลี \"put on\" หมายถึง \"สวมใส่\" จึงเหมาะกับการแนะนำให้ใส่เสื้อแจ็กเก็ต (a jacket) เพราะคืนนี้อากาศอาจจะหนาว ส่วนข้ออื่นหมายถึง หมด (run out of), ทบทวน (go over), และค้นพบ (find out)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-123",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Please ________ your shoes before entering the house.",
+    "choices": [
+      "take off",
+      "look for",
+      "check out",
+      "get along with"
+    ],
+    "answer": 0,
+    "explanation": "กริยาวลี \"take off\" หมายถึง \"ถอดออก\" ซึ่งตรงกับการขอให้ถอดรองเท้า (your shoes) ก่อนเข้าบ้าน ส่วนข้ออื่นหมายถึง มองหา (look for), ตรวจสอบ (check out), และเข้ากันได้ดีกับ (get along with)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-124",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "I've been ________ my glasses for an hour, but I still can't find them.",
+    "choices": [
+      "bringing up",
+      "looking for",
+      "checking out",
+      "getting along with"
+    ],
+    "answer": 1,
+    "explanation": "กริยาวลี \"look for\" (รูป V-ing ใน Present Perfect Continuous: have been looking for) หมายถึง \"มองหา\" ซึ่งตรงกับบริบทที่หาแว่นตามาเป็นชั่วโมงแล้วแต่ก็ยังหาไม่เจอ (still can't find them) ส่วนข้ออื่นหมายถึง หยิบยกขึ้นมาพูด (bring up), ตรวจสอบ (check out), และเข้ากันได้ดีกับ (get along with)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-125",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "The police are trying to ________ who was responsible for the accident.",
+    "choices": [
+      "find out",
+      "turn on",
+      "drop off",
+      "put on"
+    ],
+    "answer": 0,
+    "explanation": "กริยาวลี \"find out\" หมายถึง \"ค้นพบ / หาคำตอบ / สืบหาข้อเท็จจริง\" ซึ่งตรงกับหน้าที่ของตำรวจที่กำลังพยายามสืบหาว่าใครเป็นผู้รับผิดชอบต่ออุบัติเหตุครั้งนี้ ส่วนข้ออื่นหมายถึง เปิด (turn on), ไปส่ง (drop off), และสวมใส่ (put on)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-126",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Could you ________ the package from the post office for me?",
+    "choices": [
+      "give up",
+      "pick up",
+      "go over",
+      "look after"
+    ],
+    "answer": 1,
+    "explanation": "กริยาวลี \"pick up\" หมายถึง \"ไปรับ / หยิบขึ้นมา\" จึงเหมาะกับการขอให้ช่วยไปรับพัสดุ (the package) ที่ไปรษณีย์แทน ส่วนข้ออื่นหมายถึง ยอมแพ้ (give up), ทบทวน (go over), และดูแล (look after)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-127",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "The school bus will ________ the students at the museum before returning to campus.",
+    "choices": [
+      "come across",
+      "get up",
+      "drop off",
+      "set up"
+    ],
+    "answer": 2,
+    "explanation": "กริยาวลี \"drop off\" หมายถึง \"ไปส่ง / ส่งผู้โดยสารลง\" ซึ่งตรงกับประโยคที่รถโรงเรียนจะไปส่งนักเรียนที่พิพิธภัณฑ์ก่อนกลับไปยังวิทยาเขต ส่วนข้ออื่นหมายถึง พบโดยบังเอิญ (come across), ตื่นนอน (get up), และจัดเตรียม/ก่อตั้ง (set up)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-128",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Even though the task was difficult, she refused to ________.",
+    "choices": [
+      "give up",
+      "turn off",
+      "find out",
+      "bring up"
+    ],
+    "answer": 0,
+    "explanation": "กริยาวลี \"give up\" หมายถึง \"ยอมแพ้\" ซึ่งสอดคล้องกับความหมายเชิงขัดแย้งของประโยค (Even though... แม้ว่างานจะยาก แต่เธอก็ปฏิเสธที่จะยอมแพ้) ส่วนข้ออื่นหมายถึง ปิด (turn off), ค้นพบ (find out), และหยิบยกขึ้นมาพูด (bring up)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-conv-129",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)",
+    "question": "Before the final exam, I plan to ________ all my notes one more time.",
+    "choices": [
+      "check out",
+      "go through",
+      "put on",
+      "run out of"
+    ],
+    "answer": 1,
+    "explanation": "กริยาวลี \"go through\" หมายถึง \"ตรวจสอบอย่างละเอียด / อ่านทบทวน\" ซึ่งเข้ากับบริบทก่อนสอบปลายภาคที่วางแผนจะอ่านทบทวนโน้ตทั้งหมดอีกครั้ง (all my notes one more time) ส่วนข้ออื่นหมายถึง ลองดู/เช็กเอาต์ (check out), สวมใส่ (put on), และหมด (run out of)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Conversation ชุด 1-3)"
+  }
+]

@@ -298,7 +298,7 @@ interface SubjectCardProps {
   onPracticeTopic?: (topic: string) => void
 }
 
-const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-teaching', 'kb-law'])
+const READY_SUBJECTS = new Set(['kb-major', 'ka-analysis', 'ka-english', 'ka-civil', 'kb-teaching', 'kb-law'])
 
 const SUBJECT_QUICK_TOPICS: Record<string, { id: string; label: string }[]> = {
   'kb-major': [
@@ -306,6 +306,18 @@ const SUBJECT_QUICK_TOPICS: Record<string, { id: string; label: string }[]> = {
     { id: '🧪 เคมี', label: '🧪 เคมี' },
     { id: '🧬 ชีววิทยา', label: '🧬 ชีววิทยา' },
     { id: '🪐 โลก ดาราศาสตร์ และอวกาศ', label: '🪐 โลก/ดาราศาสตร์' }
+  ],
+  'ka-analysis': [
+    { id: 'ข้อสอบเสมือนจริง ก1 ภาษาไทย ชุดที่ 1 (50 ข้อ)', label: '📝 เสมือนจริง ไทย ชุด 1 (50 ข้อ)' },
+    { id: 'แนวข้อสอบ ภาษาไทย ไฟล์ 1 (หลักภาษาและการใช้ภาษา)', label: '📘 ภาษาไทย หลักภาษา (265 ข้อ)' },
+    { id: 'แนวข้อสอบ คณิต ชุด 1: อนุกรม แผนภาพ โอเปอเรท', label: '🧮 คณิต ชุด 1 อนุกรมฯ (76 ข้อ)' },
+    { id: 'ข้อสอบเสมือนจริง คณิต-เหตุผล ชุดที่ 5 (FINAL)', label: '🔥 เสมือนจริง คณิต ชุด 5 (35 ข้อ)' }
+  ],
+  'ka-english': [
+    { id: 'ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)', label: '📝 เสมือนจริง 2026 ชุด 1 (50 ข้อ)' },
+    { id: 'ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)', label: '🔥 รอบพิเศษ ชุด 1 (50 ข้อ)' },
+    { id: 'แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)', label: '📘 Grammar ไวยากรณ์ (124 ข้อ)' },
+    { id: 'แนวข้อสอบ Conversation (บทสนทนา ชุด 1-3)', label: '💬 Conversation บทสนทนา (129 ข้อ)' }
   ],
   'ka-civil': [
     { id: 'ข้อสอบเสมือนจริง ก3 ชุด 1 (50 ข้อ)', label: '📝 ชุด 1 (50 ข้อ)' },
@@ -372,7 +384,7 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
           <button
             onClick={() => {
               alert(
-                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "ข้าราชการที่ดี (666 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ที่พร้อมใช้งานแล้วครับ!`
+                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึกจาก 6 หมวดที่พร้อมใช้งานแล้ว ได้แก่ ภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน", "กฎหมายการศึกษาฯ" และ "วิชาเอก (วิทยาศาสตร์)" ครับ!`
               )
             }}
             className="shrink-0 flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 text-slate-400 text-xs font-semibold active:scale-95 transition-all"
@@ -391,6 +403,10 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
               ? 'เลือกฝึกเฉพาะ 4 หมวดวิชาเอก:'
               : subject.id === 'kb-teaching'
               ? 'หัวข้อยอดนิยม (กด "ฝึกวิชานี้" เพื่อดูครบ 12 บท):'
+              : subject.id === 'ka-analysis'
+              ? 'ภาษาไทย + คณิต-เหตุผล (กด "ฝึกวิชานี้" เพื่อดูครบทุกชุด):'
+              : subject.id === 'ka-english'
+              ? 'ภาษาอังกฤษ ก2 (กด "ฝึกวิชานี้" เพื่อดูครบ 9 ชุด):'
               : 'เลือกฝึกข้อสอบเสมือนจริง 2569:'}
           </span>
           <div className={`grid ${quickTopics.length === 4 ? 'grid-cols-2' : 'grid-cols-1'} gap-1.5`}>

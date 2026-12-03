@@ -13,7 +13,7 @@ import {
 import type { Question } from '../types'
 import { recordAnswer, saveExamHistory } from '../db'
 import { MathText } from './MathText'
-import { shuffleQuestionChoices } from '../utils/shuffleChoices'
+import { shuffleQuestionChoices, getChoiceLabels } from '../utils/shuffleChoices'
 
 interface PracticeSessionProps {
   title: string
@@ -54,8 +54,8 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
   const currentSelected = selectedAnswers[currentIndex]
   const isAnswered = currentSelected !== undefined
 
-  // Choice letters for Thai exam (ก - ซ)
-  const choiceLabels = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ']
+  // Choice letters (A - I for ka-english, ก - ฌ for Thai subjects)
+  const choiceLabels = getChoiceLabels(currentQ?.subject)
 
   const handleSelectChoice = async (index: number) => {
     if (isAnswered) return // already answered
@@ -182,6 +182,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
           <div className="flex flex-col gap-2.5">
             {sessionQuestions.map((q, idx) => {
               const isCorrect = selectedAnswers[idx] === q.answer
+              const qLabels = getChoiceLabels(q.subject)
               return (
                 <div
                   key={q.id}
@@ -204,11 +205,11 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({
                     </p>
                     <div className="mt-1 flex items-center gap-2 text-[11px]">
                       <span className="text-slate-500">
-                        ตอบ: {choiceLabels[selectedAnswers[idx] ?? 0]}
+                        ตอบ: {qLabels[selectedAnswers[idx] ?? 0]}
                       </span>
                       {!isCorrect && (
                         <span className="text-emerald-700 font-semibold">
-                          (เฉลย: {choiceLabels[q.answer]})
+                          (เฉลย: {qLabels[q.answer]})
                         </span>
                       )}
                     </div>

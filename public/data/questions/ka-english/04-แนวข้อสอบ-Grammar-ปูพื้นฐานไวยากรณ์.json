@@ -1,0 +1,1819 @@
+[
+  {
+    "id": "ka-english-tutor69-gram-001",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "There are 1 _________ and 2 __________ in the car.",
+    "choices": [
+      "man, child",
+      "man, children",
+      "men, child",
+      "men, children"
+    ],
+    "answer": 1,
+    "explanation": "จำนวน 1 (เอกพจน์) ใช้คำนามเอกพจน์คือ man (ผู้ชาย 1 คน) ส่วนจำนวน 2 (พหูพจน์) ใช้รูปพหูพจน์ที่ไม่เติม s ของ child คือ children (เด็กๆ) ดังนั้นคำตอบที่ถูกต้องคือ man, children (ในรถมีผู้ชาย 1 คนและเด็ก 2 คน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-002",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "There are 1 _________ and 2 _________ in the net.",
+    "choices": [
+      "crab, fish",
+      "crab, fishes",
+      "crabs, fish",
+      "crabs, fishes"
+    ],
+    "answer": 0,
+    "explanation": "จำนวน 1 ใช้คำนามเอกพจน์คือ crab (ปู 1 ตัว) ส่วนจำนวน 2 ใช้รูปพหูพจน์ของ fish ซึ่งคงรูปเดิมเป็น fish (ปลา) โดยไม่เติม -es ในการนับจำนวนทั่วไป ดังนั้นคำตอบคือ crab, fish (ในตาข่ายมีปู 1 ตัวและปลา 2 ตัว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-003",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I would like 2 ___________ of ______________, please.",
+    "choices": [
+      "bottle, beer",
+      "bottles, beer",
+      "bottle, beers",
+      "bottles, beers"
+    ],
+    "answer": 1,
+    "explanation": "มีจำนวน 2 ขวด จึงต้องเติม s ที่ภาชนะนับได้เป็น bottles (ขวด) ส่วน beer (เบียร์) เป็นคำนามนับไม่ได้ (uncountable noun) จึงไม่เติม s หลัง of ดังนั้นคำตอบคือ bottles, beer (ฉันขอเบียร์ 2 ขวด)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-004",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "There are ________________ students in the group.",
+    "choices": [
+      "many",
+      "much",
+      "a few",
+      "both"
+    ],
+    "answer": 0,
+    "explanation": "students (นักเรียน) เป็นคำนามนับได้พหูพจน์ (มีหลายคนที่เติม s) จึงใช้คำบอกปริมาณ many (มาก/จำนวนมาก) ไม่ใช้ much ที่ใช้กับคำนามนับไม่ได้ หรือ both (ทั้งสอง) ดังนั้นประโยคนี้หมายถึงมีนักเรียนจำนวนมากอยู่ในกลุ่ม",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-005",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The police want to ask you ______________________ questions.",
+    "choices": [
+      "a",
+      "the",
+      "some",
+      "any"
+    ],
+    "answer": 2,
+    "explanation": "ประโยคนี้เป็นประโยคบอกเล่าและคำนาม questions (คำถาม) เป็นพหูพจน์ จึงใช้ some (บ้าง/จำนวนหนึ่ง) ไม่ใช้ a (ใช้นำหน้าเอกพจน์) และไม่ใช้ any (ใช้ในประโยคปฏิเสธหรือคำถาม) ประโยคนี้แปลว่า ตำรวจต้องการถามคำถามคุณสักสองสามข้อ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-006",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We do not have _______________ children.",
+    "choices": [
+      "a",
+      "the",
+      "some",
+      "any"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคนี้เป็นประโยคปฏิเสธ (do not have = ไม่มี) และตามด้วยคำนามพหูพจน์ children (ลูกๆ/เด็กๆ) จึงต้องใช้ any แปลว่า พวกเราไม่มีลูกเลย",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-007",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Do you have ________________ pets?",
+    "choices": [
+      "a",
+      "the",
+      "some",
+      "any"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคนี้เป็นประโยคคำถาม (Do you have...?) และตามด้วยคำนามพหูพจน์ pets (สัตว์เลี้ยง) จึงใช้ any แปลว่า คุณมีสัตว์เลี้ยงบ้างไหม",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-008",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Christina invited ____________ friends to dinner.",
+    "choices": [
+      "she",
+      "her",
+      "hers",
+      "herself"
+    ],
+    "answer": 1,
+    "explanation": "หน้าคำนาม friends (เพื่อนๆ) ต้องใช้คำคุณศัพท์แสดงความเป็นเจ้าของ (possessive adjective) โดย Christina เป็นผู้หญิง จึงใช้ her (ของหล่อน) ประโยคนี้แปลว่า คริสตินาเชิญเพื่อนๆ ของเธอมาทานอาหารเย็น",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-009",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "_____________ gave the gift to ___________.",
+    "choices": [
+      "we, they",
+      "we, them",
+      "us, they",
+      "us, them"
+    ],
+    "answer": 1,
+    "explanation": "ช่องแรกอยู่หน้ากริยา gave (ให้) ทำหน้าที่เป็นประธาน จึงใช้รูปประธาน we (พวกเรา) ส่วนช่องที่สองอยู่หลังบุพบท to ทำหน้าที่เป็นกรรม จึงใช้รูปกรรม them (พวกเขา) แปลว่า พวกเราให้ของขวัญแก่พวกเขา",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-010",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I saw ________ once, but I do not remember _________ name.",
+    "choices": [
+      "he, him",
+      "he, his",
+      "him, his",
+      "his, him"
+    ],
+    "answer": 2,
+    "explanation": "ช่องแรกอยู่หลังกริยา saw (เห็น) จึงใช้สรรพนามรูปกรรม him (เขา) ส่วนช่องที่สองอยู่หน้าคำนาม name (ชื่อ) จึงใช้คำคุณศัพท์แสดงความเป็นเจ้าของ his (ของเขา) แปลว่า ฉันเคยเจอเขาครั้งหนึ่ง แต่ฉันจำชื่อเขาไม่ได้",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-011",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "John has a brother and a sister. ________ brother is 25, and _______ sister is 21.",
+    "choices": [
+      "His, her",
+      "His, his",
+      "Her, his",
+      "Her, her"
+    ],
+    "answer": 1,
+    "explanation": "ทั้งพี่ชาย/น้องชาย (brother) และพี่สาว/น้องสาว (sister) ต่างเป็นของ John ซึ่งเป็นผู้ชายทั้งคู่ จึงต้องใช้คำคุณศัพท์แสดงความเป็นเจ้าของของเพศชายคือ His และ his (พี่/น้องชายของเขาอายุ 25 ปี และพี่/น้องสาวของเขาอายุ 21 ปี)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-012",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Please take care of _______________________.",
+    "choices": [
+      "you",
+      "your",
+      "yours",
+      "yourself"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคคำสั่ง Please take care of... (กรุณาดูแล...) มีประธานที่ละไว้คือ you เมื่อกรรมเป็นบุคคลเดียวกับประธานจึงใช้สรรพนามสะท้อน (reflexive pronoun) คือ yourself (ตัวคุณเอง) แปลว่า ดูแลตัวเองด้วยนะ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-013",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Whose camera is this? It is _____________.",
+    "choices": [
+      "I",
+      "me",
+      "my",
+      "mine"
+    ],
+    "answer": 3,
+    "explanation": "หลัง It is ไม่มีคำนาม camera ตามมา จึงต้องใช้สรรพนามแสดงความเป็นเจ้าของ (possessive pronoun) คือ mine (ของฉัน) เพื่อแทนคำว่า my camera แปลว่า นี่คือกล้องของใคร มันเป็นของฉัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-014",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Is this _________________ seat?",
+    "choices": [
+      "you",
+      "your",
+      "yours",
+      "yourself"
+    ],
+    "answer": 1,
+    "explanation": "หน้าคำนาม seat (ที่นั่ง) ต้องใช้คำคุณศัพท์แสดงความเป็นเจ้าของ (possessive adjective) คือ your (ของคุณ) แปลว่า นี่คือที่นั่งของคุณใช่ไหม",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-015",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Do you have ______________________?",
+    "choices": [
+      "phone number Tim",
+      "phone number's Tim",
+      "Tim's phone number",
+      "Tim phone number"
+    ],
+    "answer": 2,
+    "explanation": "การใช้ Apostrophe s ('s) แสดงความเป็นเจ้าของต้องวางชื่อเจ้าของไว้ข้างหน้า ตามด้วย 's และสิ่งที่ถูกเป็นเจ้าของ จึงเป็น Tim's phone number (เบอร์โทรศัพท์ของทิม) แปลว่า คุณมีเบอร์โทรศัพท์ของทิมไหม",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-016",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I see _______________________ in your left eye.",
+    "choices": [
+      "something",
+      "anything",
+      "everything",
+      "nobody"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคนี้เป็นประโยคบอกเล่า จึงใช้ something (บางสิ่งบางอย่าง) ซึ่งเข้ากับความหมาย \"ฉันเห็นอะไรบางอย่างอยู่ในตาซ้ายของคุณ\" (in your left eye = ในตาข้างซ้ายของคุณ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-017",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "This house is empty. _______________________ lives here.",
+    "choices": [
+      "everyone",
+      "someone",
+      "no one",
+      "anyone"
+    ],
+    "answer": 2,
+    "explanation": "ประโยคแรกบอกว่า This house is empty. (บ้านหลังนี้ว่างเปล่า) ดังนั้นประโยคถัดมาจึงต้องมีความหมายว่า \"ไม่มีใครอาศัยอยู่ที่นี่\" ซึ่งตรงกับคำว่า no one (ไม่มีใคร)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-018",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I do not know _____________________ at my new school.",
+    "choices": [
+      "everybody",
+      "somebody",
+      "nobody",
+      "anybody"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคนี้เป็นประโยคปฏิเสธ (do not know = ไม่รู้จัก) จึงต้องใช้ anybody (ใครเลย) เพื่อไม่ให้เกิดการปฏิเสธซ้อนปฏิเสธเหมือน nobody แปลว่า ฉันไม่รู้จักใครเลยที่โรงเรียนใหม่ของฉัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-019",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Tom __________ his bag at school and could not find it later.",
+    "choices": [
+      "lost",
+      "stood",
+      "wrote",
+      "kept"
+    ],
+    "answer": 0,
+    "explanation": "ใช้กริยาช่อง 2 ใน Past Simple (`lost` = ทำหาย) เพราะเป็นเหตุการณ์ในอดีต สังเกตจาก `could not find it later` (ไม่สามารถหามันเจอในภายหลัง) ส่วนตัวเลือกอื่นไม่ตรงความหมาย (`stood` = ยืน, `wrote` = เขียน, `kept` = เก็บรักษา)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-020",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We __________ many beautiful animals at the zoo yesterday.",
+    "choices": [
+      "came",
+      "saw",
+      "felt",
+      "told"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ `saw` (กริยาช่อง 2 ของ `see` = เห็น) เพราะมีคำบอกเวลาในอดีต `yesterday` (เมื่อวานนี้) และสอดคล้องกับกรรม `many beautiful animals` (สัตว์สวยงามมากมาย) ที่สวนสัตว์ (`zoo`)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-021",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The teacher __________ the lesson with a short video.",
+    "choices": [
+      "left",
+      "brought",
+      "began",
+      "thought"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ `began` (กริยาช่อง 2 ของ `begin` = เริ่มต้น) เพราะมีความหมายว่าครูเริ่มต้นบทเรียน (`the lesson`) ด้วยวิดีโอสั้น ๆ (`a short video`) ส่วน `left` (ออกจาก), `brought` (นำมา), และ `thought` (คิด) ไม่เข้ากับบริบท",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-022",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "My uncle __________ me a birthday present last weekend.",
+    "choices": [
+      "took",
+      "found",
+      "gave",
+      "became"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ `gave` (กริยาช่อง 2 ของ `give` = ให้) เพราะมีคำบอกเวลาในอดีต `last weekend` (สุดสัปดาห์ที่แล้ว) และตรงกับโครงสร้างให้ของขวัญวันเกิด (`birthday present`) แก่ฉัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-023",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Anna __________ a letter to her friend in Australia.",
+    "choices": [
+      "heard",
+      "went",
+      "put",
+      "wrote"
+    ],
+    "answer": 3,
+    "explanation": "ใช้ `wrote` (กริยาช่อง 2 ของ `write` = เขียน) เพราะเข้ากับกรรม `a letter` (จดหมาย) ถึงเพื่อนในออสเตรเลีย ส่วน `heard` (ได้ยิน), `went` (ไป), และ `put` (วาง) ไม่ตรงกับความหมายของประโยค",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-024",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Franky usually ________ coffee in the morning.",
+    "choices": [
+      "drink",
+      "drinks",
+      "is drinking",
+      "are drinking"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Present Simple (`drinks`) เพราะมีคำบอกความถี่ `usually` (โดยปกติ) แสดงกิจวัตรประจำวัน และประธาน `Franky` เป็นเอกพจน์บุรุษที่ 3 กริยาจึงต้องเติม `-s`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-025",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Look! The children ________ in the rain right now.",
+    "choices": [
+      "play",
+      "plays",
+      "is playing",
+      "are playing"
+    ],
+    "answer": 3,
+    "explanation": "ใช้ Present Continuous (`are playing`) เพราะมีคำว่า `Look!` (ดูสิ!) และ `right now` (ตอนนี้/เดี๋ยวนี้) บอกเหตุการณ์ที่กำลังเกิดขึ้น และประธาน `The children` (เด็ก ๆ) เป็นพหูพจน์ จึงใช้ `are`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-026",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Sarah ________ to school by bus every day.",
+    "choices": [
+      "go",
+      "goes",
+      "is going",
+      "are going"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Present Simple (`goes`) เพราะมีคำบอกเวลา `every day` (ทุกวัน) แสดงกิจวัตรประจำวัน และประธาน `Sarah` เป็นเอกพจน์บุรุษที่ 3 กริยา `go` จึงต้องเติม `-es` เป็น `goes`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-027",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Please be quiet. The baby ________ now.",
+    "choices": [
+      "sleep",
+      "sleeps",
+      "is sleeping",
+      "are sleeping"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ Present Continuous (`is sleeping`) เพราะมีประโยค `Please be quiet.` (กรุณาเงียบหน่อย) และคำว่า `now` (ตอนนี้) แสดงเหตุการณ์ที่กำลังดำเนินอยู่ ประธาน `The baby` เป็นเอกพจน์จึงใช้ `is`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-028",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We ________ English every Monday and Wednesday.",
+    "choices": [
+      "study",
+      "studies",
+      "is studying",
+      "are studying"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Present Simple (`study`) เพราะมีคำว่า `every Monday and Wednesday` (ทุกวันจันทร์และวันพุธ) แสดงกิจวัตรที่ทำเป็นประจำ และประธาน `We` (พวกเรา) เป็นพหูพจน์ กริยาจึงไม่ต้องเติม `-s`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-029",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I cannot talk now. I ________ my homework.",
+    "choices": [
+      "do",
+      "does",
+      "is doing",
+      "am doing"
+    ],
+    "answer": 3,
+    "explanation": "ใช้ Present Continuous (`am doing`) เพราะคำว่า `now` (ตอนนี้) ในประโยคก่อนหน้าบ่งชี้สิ่งที่กำลังทำอยู่ในขณะที่พูดว่าคุยตอนนี้ไม่ได้ และประธาน `I` ต้องใช้คู่กับ `am`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-030",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Listen! Someone ________ the piano upstairs.",
+    "choices": [
+      "play",
+      "plays",
+      "is playing",
+      "are playing"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ Present Continuous (`is playing`) เพราะมีคำอุทาน `Listen!` (ฟังสิ!) บ่งบอกเหตุการณ์ที่กำลังเกิดขึ้นขณะพูด และประธาน `Someone` (ใครบางคน) ถือเป็นเอกพจน์เสมอ จึงใช้ `is`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-031",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Today, the manager ________ from home because the office is closed.",
+    "choices": [
+      "work",
+      "works",
+      "is working",
+      "are working"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ Present Continuous (`is working`) เพราะ `Today` (วันนี้) ร่วมกับเหตุผลที่ว่าสำนักงานปิด (`the office is closed`) แสดงเหตุการณ์ชั่วคราวที่เกิดขึ้นในช่วงเวลานี้ และประธาน `the manager` (ผู้จัดการ) เป็นเอกพจน์จึงใช้ `is`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-032",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "By this time next year, I ____________ in university. (2567)",
+    "choices": [
+      "graduate",
+      "will graduate",
+      "graduated",
+      "will have graduated"
+    ],
+    "answer": 3,
+    "explanation": "ใช้ Future Perfect (`will have graduated`) เพราะมีคำบอกเวลา `By this time next year` (ภายในเวลานี้ของปีหน้า) เพื่อบอกเหตุการณ์ที่จะสำเร็จเสร็จสิ้นก่อนเวลาหนึ่งในอนาคต (โครงสร้าง `will have + V3`)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-033",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "By the time we arrive, the movie __________. (2568)",
+    "choices": [
+      "already starts",
+      "will already start",
+      "already started",
+      "will have already started"
+    ],
+    "answer": 3,
+    "explanation": "ใช้ Future Perfect (`will have already started`) ตามโครงสร้าง `By the time + Present Simple, S + will have + V3` เพื่อบอกว่าเมื่อถึงเวลาที่พวกเราไปถึง หนังก็จะเริ่มฉายไปแล้วเรียบร้อย (`already` = แล้ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-034",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "She usually ________ coffee before work.",
+    "choices": [
+      "drinks",
+      "drank",
+      "is drinking"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Present Simple (`drinks`) เพราะมีคำบอกความถี่ `usually` (โดยปกติ) แสดงกิจวัตรประจำวัน และประธาน `She` เป็นเอกพจน์บุรุษที่ 3 กริยาจึงเติม `-s`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-035",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I ________ to Japan last summer.",
+    "choices": [
+      "travel",
+      "traveled",
+      "are traveling"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Past Simple (`traveled`) เพราะมีคำบอกเวลาในอดีต `last summer` (ฤดูร้อนที่แล้ว) แสดงเหตุการณ์ที่เกิดขึ้นและจบลงไปแล้วในอดีต",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-036",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I ________ my homework when the light went out.",
+    "choices": [
+      "was doing",
+      "did",
+      "have done"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Past Continuous (`was doing`) คู่กับ Past Simple (`went out`) เพื่อบอกว่าฉันกำลังทำการบ้านอยู่ (`was doing`) ในขณะที่ไฟดับแทรกเข้ามา (`when the light went out`)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-037",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We ________ this movie three times already.",
+    "choices": [
+      "saw",
+      "have seen",
+      "will see"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Present Perfect (`have seen`) เพราะมีคำว่า `already` (แล้ว) และบอกจำนวนครั้ง `three times` (สามครั้ง) แสดงประสบการณ์ที่ทำมาแล้วตั้งแต่อดีตจนถึงปัจจุบัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-038",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "He ________ English since he was a child.",
+    "choices": [
+      "has studied",
+      "studied",
+      "studies"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Present Perfect (`has studied`) เพราะมีคำว่า `since` (ตั้งแต่) ตามด้วยเหตุการณ์ในอดีต (`he was a child`) แสดงการกระทำที่เริ่มในอดีตและต่อเนื่องมาจนถึงปัจจุบัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-039",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The students are tired because they ________ all morning.",
+    "choices": [
+      "studied",
+      "were studying",
+      "have been studying"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ Present Perfect Continuous (`have been studying`) เพราะผลลัพธ์ยังปรากฏในปัจจุบัน (`are tired` = เหนื่อยในตอนนี้) จากการเรียนต่อเนื่องมาตลอดทั้งเช้า (`all morning`)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-040",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "By the time we arrived, the train ________.",
+    "choices": [
+      "leaves",
+      "had left",
+      "has left"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Past Perfect (`had left`) ตามโครงสร้าง `By the time + Past Simple (arrived), S + had + V3` เพื่อบอกเหตุการณ์ที่เกิดเสร็จสิ้นก่อนอีกเหตุการณ์หนึ่งในอดีต (รถไฟออกไปแล้วก่อนที่พวกเราจะมาถึง)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-041",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "At this time tomorrow, we ________ to Phuket.",
+    "choices": [
+      "travel",
+      "will travel",
+      "will be traveling"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ Future Continuous (`will be traveling`) เพราะมีคำบอกเวลาเจาะจงในอนาคต `At this time tomorrow` (ในเวลานี้ของวันพรุ่งนี้) แสดงเหตุการณ์ที่กำลังจะดำเนินอยู่ ณ เวลานั้น",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-042",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The manager _________ the results yet.",
+    "choices": [
+      "doesn't announce",
+      "isn't announcing",
+      "hasn't announced"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ Present Perfect รูปปฏิเสธ (`hasn't announced`) เพราะมีคำว่า `yet` (ยัง) ท้ายประโยคปฏิเสธ ซึ่งแสดงว่าผู้จัดการยังไม่ได้ประกาศผล (`the results`) จนถึงปัจจุบัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-043",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "They ________ dinner when I called them.",
+    "choices": [
+      "were having",
+      "have had",
+      "had had"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Past Continuous (`were having`) เพื่อแสดงเหตุการณ์ที่กำลังดำเนินอยู่ในอดีต (กำลังทานอาหารเย็น) ก่อนมีเหตุการณ์ในรูป Past Simple (`when I called them` = ตอนที่ฉันโทรหาพวกเขา) เข้ามาแทรก",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-044",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We ________ here for ten years.",
+    "choices": [
+      "lived",
+      "have lived",
+      "are living"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Present Perfect (`have lived`) เพราะมีคำว่า `for ten years` (เป็นเวลาสิบปี) แสดงเหตุการณ์ที่เริ่มในอดีตและยังอาศัยอยู่ต่อเนื่องมาจนถึงปัจจุบัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-045",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Listen! Someone ________ the guitar upstairs.",
+    "choices": [
+      "Played",
+      "plays",
+      "is playing"
+    ],
+    "answer": 2,
+    "explanation": "ใช้ Present Continuous (`is playing`) เพราะมีคำอุทาน `Listen!` (ฟังสิ!) บอกเหตุการณ์ที่กำลังเกิดขึ้นขณะพูด และประธาน `Someone` (ใครบางคน) เป็นเอกพจน์จึงใช้ `is`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-046",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "After he ________ his homework, he went to bed.",
+    "choices": [
+      "had finished",
+      "finishes",
+      "has finished"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Past Perfect (`had finished`) เพราะเป็นเหตุการณ์ที่ทำเสร็จสมบูรณ์ก่อนอีกเหตุการณ์หนึ่งในอดีต (`he went to bed` = เขาเข้านอน) สังเกตได้จากคำเชื่อม `After` (หลังจากที่)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-047",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "She ________ for the bus for over an hour.",
+    "choices": [
+      "waits",
+      "has been waiting",
+      "is waiting"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Present Perfect Continuous (`has been waiting`) เพราะมีคำว่า `for over an hour` (เป็นเวลานานกว่าหนึ่งชั่วโมง) เน้นการรอคอยที่ดำเนินต่อเนื่องตั้งแต่อดีตจนถึงปัจจุบัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-048",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We ________ lunch before the meeting starts.",
+    "choices": [
+      "will have finished",
+      "finish",
+      "finished"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Future Perfect (`will have finished`) เพราะมีอนุประโยค `before + Present Simple` (`before the meeting starts`) เพื่อบอกเหตุการณ์ที่จะทำเสร็จสิ้นสมบูรณ์ก่อนที่การประชุมจะเริ่มขึ้นในอนาคต",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-049",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I ________ this book yet.",
+    "choices": [
+      "didn't read",
+      "haven't read",
+      "don't read"
+    ],
+    "answer": 1,
+    "explanation": "ใช้ Present Perfect รูปปฏิเสธ (`haven't read`) เพราะมีคำว่า `yet` (ยัง) ท้ายประโยคปฏิเสธ ซึ่งแสดงว่าฉันยังไม่ได้อ่านหนังสือเล่มนี้จนถึงปัจจุบัน",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-050",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Are you ______________ in Japanese culture?",
+    "choices": [
+      "interest",
+      "interests",
+      "interested",
+      "interesting"
+    ],
+    "answer": 2,
+    "explanation": "ใช้คุณศัพท์ลงท้าย `-ed` (`interested`) เพื่อบอกความรู้สึกของคนว่า \"คุณรู้สึกสนใจในวัฒนธรรมญี่ปุ่นหรือไม่\" และใช้คู่กับบุพบท `in` (`be interested in` = สนใจใน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-051",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I feel so ______________. I need to rest a bit.",
+    "choices": [
+      "tire",
+      "tires",
+      "tired",
+      "tiring"
+    ],
+    "answer": 2,
+    "explanation": "ใช้คุณศัพท์ลงท้าย `-ed` (`tired` = รู้สึกเหนื่อย) เพราะเป็นการบอกความรู้สึกของประธาน `I` หลังคำว่า `feel` (รู้สึก) จึงต้องพักผ่อนสักหน่อย (`rest a bit`)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-052",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I don't want to talk to Gina. She is very _______________.",
+    "choices": [
+      "annoy",
+      "annoys",
+      "annoyed",
+      "annoying"
+    ],
+    "answer": 3,
+    "explanation": "ใช้คุณศัพท์ลงท้าย `-ing` (`annoying` = น่ารำคาญ) เพื่อบอกลักษณะของ `Gina` ที่ทำให้คนอื่นรู้สึกรำคาญ จึงไม่อยากคุยด้วย (ต่างจาก `annoyed` ที่แปลว่ารู้สึกรำคาญ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-053",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Next month, my family is going to Italy. We are very ______________.",
+    "choices": [
+      "excite",
+      "excites",
+      "excited",
+      "exciting"
+    ],
+    "answer": 2,
+    "explanation": "ใช้คุณศัพท์ลงท้าย `-ed` (`excited` = รู้สึกตื่นเต้น) เพราะเป็นการบอกความรู้สึกของพวกเรา (`We`) ที่กำลังจะได้ไปประเทศอิตาลีในเดือนหน้า",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-054",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I don't understand English. It's too ____________________ for me.",
+    "choices": [
+      "confuse",
+      "confuses",
+      "confused",
+      "confusing"
+    ],
+    "answer": 3,
+    "explanation": "ใช้คุณศัพท์ลงท้าย `-ing` (`confusing` = น่าสับสน/ชวนให้งง) เพื่อบอกลักษณะของภาษาอังกฤษ (`It`) ที่ทำให้ผู้พูดรู้สึกไม่เข้าใจและสับสน (ต่างจาก `confused` ที่ใช้กับความรู้สึกของคน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-055",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Christina __________ her grandparents once a month.",
+    "choices": [
+      "visit",
+      "visits",
+      "visited"
+    ],
+    "answer": 1,
+    "explanation": "คำบอกเวลา \"once a month\" (เดือนละครั้ง) แสดงกิจวัตรประจำ ใช้ Present Simple และประธาน Christina เป็นเอกพจน์ กริยาจึงต้องเติม s เป็น visits (เยี่ยม)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-056",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Can you turn off the TV? I ____________.",
+    "choices": [
+      "study",
+      "studied",
+      "am studying"
+    ],
+    "answer": 2,
+    "explanation": "ประโยค \"Can you turn off the TV?\" (ช่วยปิดทีวีหน่อยได้ไหม) แสดงว่าผู้พูดกำลังอ่านหนังสืออยู่ ณ ขณะที่พูด จึงใช้ Present Continuous (am + V-ing) คือ am studying (กำลังเรียน/อ่านหนังสือ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-057",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Please wait a moment. The manager ______ on the phone now.",
+    "choices": [
+      "talks",
+      "is talking",
+      "talked"
+    ],
+    "answer": 1,
+    "explanation": "มีคำว่า \"Please wait a moment\" (กรุณารอสักครู่) และ \"now\" (ตอนนี้) บอกเหตุการณ์ที่กำลังดำเนินอยู่ในปัจจุบัน จึงใช้ Present Continuous คือ is talking (กำลังคุยโทรศัพท์)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-058",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "She ______ her homework already.",
+    "choices": [
+      "finishes",
+      "finished",
+      "has finished"
+    ],
+    "answer": 2,
+    "explanation": "คำว่า \"already\" (เรียบร้อยแล้ว) มักใช้กับ Present Perfect (has/have + V3) เพื่อบอกเหตุการณ์ที่ทำเสร็จแล้วในปัจจุบัน ประธาน She ใช้ has finished (ทำการบ้านเสร็จแล้ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-059",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "______ you ever ______ sushi before?",
+    "choices": [
+      "Did / eat",
+      "Have / eaten",
+      "Are / eating"
+    ],
+    "answer": 1,
+    "explanation": "คำว่า \"ever ... before\" (เคย...มาก่อนไหม) ใช้ถามประสบการณ์ตั้งแต่อดีตจนถึงปัจจุบัน ต้องใช้ Present Perfect (Have/Has + S + ever + V3) คือ Have you ever eaten",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-060",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "He ______ three books this year.",
+    "choices": [
+      "writes",
+      "wrote",
+      "has written"
+    ],
+    "answer": 2,
+    "explanation": "ช่วงเวลา \"this year\" (ปีนี้) ยังไม่จบลง และระบุจำนวนผลงานที่ทำมาแล้วจนถึงตอนนี้ (\"three books\") จึงใช้ Present Perfect คือ has written (เขียนไปแล้ว 3 เล่ม)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-061",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Jack is exhausted because he ______ since early morning.",
+    "choices": [
+      "worked",
+      "is working",
+      "has been working"
+    ],
+    "answer": 2,
+    "explanation": "มี \"since early morning\" (ตั้งแต่เช้าตรู่) ร่วมกับผลที่เห็นในปัจจุบันคือ \"is exhausted\" (เหนื่อยล้ามาก) แสดงการกระทำที่ทำต่อเนื่องมาจนถึงปัจจุบัน จึงใช้ Present Perfect Continuous คือ has been working",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-062",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The students ______ hard recently because final exams are coming.",
+    "choices": [
+      "studied",
+      "have studied",
+      "have been studying"
+    ],
+    "answer": 2,
+    "explanation": "คำว่า \"recently\" (เมื่อเร็วๆ นี้/ช่วงนี้) ร่วมกับเหตุผล \"because final exams are coming\" (เพราะใกล้สอบปลายภาคแล้ว) เน้นความต่อเนื่องของการอ่านหนังสือในช่วงที่ผ่านมาจนถึงปัจจุบัน จึงใช้ Present Perfect Continuous คือ have been studying",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-063",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We ______ that restaurant two weeks ago.",
+    "choices": [
+      "visit",
+      "visited",
+      "have visited"
+    ],
+    "answer": 1,
+    "explanation": "คำบอกเวลา \"two weeks ago\" (สองสัปดาห์ที่แล้ว) ระบุเวลาในอดีตที่จบไปแล้วชัดเจน จึงใช้ Past Simple (V2) คือ visited (ไปเยือน/ไปทาน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-064",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We ______ to Chiang Mai last summer.",
+    "choices": [
+      "go",
+      "went",
+      "have gone"
+    ],
+    "answer": 1,
+    "explanation": "คำบอกเวลา \"last summer\" (ฤดูร้อนที่แล้ว) ระบุอดีตที่จบสิ้นไปแล้ว จึงใช้ Past Simple (V2) ของ go คือ went (ไป)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-065",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "When I opened the window, it ______ heavily outside.",
+    "choices": [
+      "Rains",
+      "rained",
+      "was raining"
+    ],
+    "answer": 2,
+    "explanation": "โครงสร้าง When + Past Simple (opened), Past Continuous (was/were + V-ing) ใช้เมื่อมีเหตุการณ์หนึ่งกำลังดำเนินอยู่ (ฝนกำลังตกหนัก) แล้วมีอีกเหตุการณ์เข้ามาแทรก (ฉันเปิดหน้าต่าง) จึงใช้ was raining",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-066",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The train ______ before we reached the station.",
+    "choices": [
+      "leaves",
+      "had left",
+      "was leaving"
+    ],
+    "answer": 1,
+    "explanation": "เหตุการณ์ที่เกิดก่อนอีกเหตุการณ์หนึ่งในอดีต (\"before we reached the station\" ก่อนที่เราจะไปถึงสถานี) ใช้ Past Perfect (had + V3) รถไฟออกไปก่อนหน้าแล้ว จึงใช้ had left (ออกไปแล้ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-067",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Before the teacher entered the room, the students ______ loudly.",
+    "choices": [
+      "talked",
+      "had talked",
+      "were talking"
+    ],
+    "answer": 1,
+    "explanation": "โครงสร้าง Before + S + V2 (entered), S + had + V3 ใช้ Past Perfect เพื่อเน้นว่าเหตุการณ์แรก (นักเรียนคุยกันเสียงดัง) เกิดขึ้นก่อนที่ครูจะเดินเข้ามาในห้อง จึงใช้ had talked",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-068",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I’m sure your team ______ the match.",
+    "choices": [
+      "wins",
+      "will win",
+      "is winning"
+    ],
+    "answer": 1,
+    "explanation": "วลี \"I’m sure\" (ฉันมั่นใจว่า) เป็นการคาดการณ์หรือแสดงความเชื่อเกี่ยวกับอนาคต จึงใช้ Future Simple (will + V1) คือ will win (จะชนะการแข่งขัน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-069",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "This time next year, we ______ in a new office.",
+    "choices": [
+      "Work",
+      "will be working",
+      "will have worked"
+    ],
+    "answer": 1,
+    "explanation": "คำบอกเวลา \"This time next year\" (เวลานี้ในปีหน้า) ระบุจุดเวลาที่กำลังดำเนินอยู่ในอนาคต จึงใช้ Future Continuous (will be + V-ing) คือ will be working (กำลังทำงานอยู่)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-070",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "This time tomorrow, we ______ on the beach.",
+    "choices": [
+      "relax",
+      "will relax",
+      "will be relaxing"
+    ],
+    "answer": 2,
+    "explanation": "คำบอกเวลา \"This time tomorrow\" (เวลานี้ในวันพรุ่งนี้) แสดงเหตุการณ์ที่กำลังจะเกิดขึ้น ณ เวลานั้นในอนาคต จึงใช้ Future Continuous คือ will be relaxing (กำลังพักผ่อนอยู่บนชายหาด)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-071",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "By next June, he ______ from university.",
+    "choices": [
+      "graduates",
+      "will graduate",
+      "will have graduated"
+    ],
+    "answer": 2,
+    "explanation": "คำว่า \"By next June\" (ภายในเดือนมิถุนายนหน้า) แสดงเหตุการณ์ที่จะเสร็จสมบูรณ์ก่อนกำหนดเวลาในอนาคต จึงใช้ Future Perfect (will have + V3) คือ will have graduated (จะเรียนจบแล้ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-072",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "By 2030, scientists ______ a cure for many diseases.",
+    "choices": [
+      "discover",
+      "will discover",
+      "will have discovered"
+    ],
+    "answer": 2,
+    "explanation": "คำว่า \"By 2030\" (ภายในปี 2030) บอกจุดเวลาในอนาคตที่เหตุการณ์จะสำเร็จเรียบร้อยแล้ว จึงใช้ Future Perfect คือ will have discovered (จะค้นพบยารักษาโรค)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-073",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Tom ______ tennis every Saturday since he was ten.",
+    "choices": [
+      "plays",
+      "played",
+      "has been playing"
+    ],
+    "answer": 2,
+    "explanation": "มี \"since he was ten\" (ตั้งแต่เขาอายุ 10 ขวบ) แสดงการกระทำที่เริ่มในอดีตและดำเนินต่อเนื่องมาจนถึงปัจจุบัน จึงใช้ Present Perfect Continuous คือ has been playing (เล่นเทนนิสมาโดยตลอด)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-074",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Tina studied very hard, ______ she passed the exam with excellent scores.",
+    "choices": [
+      "because",
+      "so",
+      "although",
+      "until"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคหน้าเป็นเหตุ (ขยันเรียนมาก) และประโยคหลังเป็นผล (สอบผ่านด้วยคะแนนดีเยี่ยม) จึงใช้คำสันธานบอกผลลัพธ์คือ so (ดังนั้น)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-075",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "______ he was tired, he continued working on the project.",
+    "choices": [
+      "Because",
+      "After",
+      "Even though",
+      "So"
+    ],
+    "answer": 2,
+    "explanation": "ใจความสองส่วนขัดแย้งกัน (\"เขาเหนื่อย\" กับ \"เขายังคงทำงานโปรเจกต์ต่อ\") จึงใช้ Even though (ถึงแม้ว่า) เชื่อมความขัดแย้ง",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-076",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We will not pay for the food ______________ it is not what we ordered.",
+    "choices": [
+      "and",
+      "but",
+      "so",
+      "because"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคหลังบอกเหตุผลว่าทำไมจะไม่จ่ายค่าอาหาร (\"ไม่ใช่อาหารที่เราสั่ง\") จึงใช้ because (เพราะว่า)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-077",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We need to leave now ______ we do not miss the train.",
+    "choices": [
+      "although",
+      "so that",
+      "however",
+      "until"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคหลังบอกจุดประสงค์ (\"จะได้ไม่พลาดรถไฟ\") จึงใช้คำสันธานบอกจุดประสงค์คือ so that (เพื่อว่า/จะได้)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-078",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The road was closed. ______, we had to take another route.",
+    "choices": [
+      "However",
+      "Therefore",
+      "Although",
+      "After"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคแรกเป็นเหตุ (ถนนถูกปิด) ประโยคหลังเป็นผล (เราต้องใช้เส้นทางอื่น) และอยู่ต้นประโยคหลังจุด full stop จึงใช้ Therefore (ดังนั้น)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-079",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We can eat at a Thai restaurant, ______ we can order pizza.",
+    "choices": [
+      "therefore",
+      "or",
+      "because",
+      "although"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคเสนอทางเลือก 2 อย่าง (กินที่ร้านอาหารไทย หรือ สั่งพิซซ่า) จึงใช้คำสันธานบอกทางเลือกคือ or (หรือ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-080",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I waited for my friend ______ 8 p.m.",
+    "choices": [
+      "therefore",
+      "because",
+      "until",
+      "after"
+    ],
+    "answer": 2,
+    "explanation": "ประโยคบอกว่าฉันรอเพื่อนต่อเนื่องไปถึงเวลา 2 ทุ่ม จึงใช้คำบอกเวลา until (จนกระทั่ง)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-081",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I enjoy reading books, ______ I also like watching movies.",
+    "choices": [
+      "but",
+      "and",
+      "however",
+      "until"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคทั้งสองคล้อยตามกัน (ชอบอ่านหนังสือ และ ชอบดูหนังด้วย) จึงใช้คำสันธานเชื่อมความคล้อยตามคือ and (และ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-082",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The teacher was angry _____ the noisy students.",
+    "choices": [
+      "with",
+      "at",
+      "for",
+      "to"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน angry with + บุคคล แปลว่า \"โกรธใคร\" (คุณครูโกรธนักเรียนที่ส่งเสียงดัง) จึงใช้ with",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-083",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "My aunt is married _____ a Canadian man.",
+    "choices": [
+      "with",
+      "to",
+      "for",
+      "at"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน married to + บุคคล แปลว่า \"แต่งงานกับ\" (ป้าของฉันแต่งงานกับชายชาวแคนาดา) ข้อนี้ต้องระวังไม่สับสนกับ with ในภาษาไทย จึงใช้ to",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-084",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "She is responsible _____ the new project.",
+    "choices": [
+      "of",
+      "with",
+      "for",
+      "in"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน responsible for แปลว่า \"รับผิดชอบต่อ...\" (เธอรับผิดชอบโปรเจกต์ใหม่) จึงใช้ for",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-085",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Thailand is famous _____ beautiful beaches.",
+    "choices": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "answer": 1,
+    "explanation": "สำนวน famous for แปลว่า \"มีชื่อเสียงในด้าน...\" (ประเทศไทยมีชื่อเสียงด้านชายหาดที่สวยงาม) จึงใช้ for",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-086",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "He is very good _____ playing football.",
+    "choices": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "answer": 2,
+    "explanation": "สำนวน good at (+ V-ing/คำนาม) แปลว่า \"เก่งในด้าน...\" (เขาเก่งในการเล่นฟุตบอลมาก) จึงใช้ at",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-087",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I am interested _____ history and culture.",
+    "choices": [
+      "in",
+      "on",
+      "at",
+      "with"
+    ],
+    "answer": 0,
+    "explanation": "สำนวน interested in แปลว่า \"สนใจใน...\" (ฉันสนใจในประวัติศาสตร์และวัฒนธรรม) จึงใช้ in",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-088",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Glass _________________ from sand.",
+    "choices": [
+      "make",
+      "makes",
+      "is made",
+      "making"
+    ],
+    "answer": 2,
+    "explanation": "ประธาน Glass (แก้ว) ไม่สามารถทำตัวเองได้ ต้องเป็น Passive Voice (ถูกทำขึ้นจากทราย) และเป็นข้อเท็จจริงทั่วไปจึงใช้ Present Simple Passive คือ is made (ถูกผลิต/ทำขึ้น)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-089",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "A famous artist ______ this picture in 1998.",
+    "choices": [
+      "painted",
+      "was painted",
+      "is painted",
+      "painting"
+    ],
+    "answer": 0,
+    "explanation": "ประธาน \"A famous artist\" (ศิลปินที่มีชื่อเสียง) เป็นผู้กระทำกริยา (วาดภาพนี้) และมีคำบอกอดีต \"in 1998\" จึงใช้ Active Voice ในรูป Past Simple (V2) คือ painted (วาด)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-090",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The telephone __________________ in 1876 by Alexander Graham Bell.",
+    "choices": [
+      "invented",
+      "is invented",
+      "was invented",
+      "inventing"
+    ],
+    "answer": 2,
+    "explanation": "ประธาน \"The telephone\" (โทรศัพท์) เป็นผู้ถูกประดิษฐ์ขึ้น และมีคำบอกอดีต \"in 1876\" กับผู้กระทำ \"by Alexander Graham Bell\" จึงใช้ Past Simple Passive คือ was invented (ถูกประดิษฐ์ขึ้น)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-091",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "English ______ in many countries around the world.",
+    "choices": [
+      "speaks",
+      "is spoken",
+      "spoke",
+      "speaking"
+    ],
+    "answer": 1,
+    "explanation": "ประธาน \"English\" (ภาษาอังกฤษ) เป็นสิ่งที่ถูกพูดโดยผู้คน และเป็นข้อเท็จจริงในปัจจุบัน จึงใช้ Present Simple Passive คือ is spoken (ถูกใช้พูด)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-092",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "My grandfather ______ this house many years ago.",
+    "choices": [
+      "built",
+      "was built",
+      "is built",
+      "building"
+    ],
+    "answer": 0,
+    "explanation": "ประธาน \"My grandfather\" (คุณปู่ของฉัน) เป็นผู้สร้างบ้านหลังนี้เอง และมีคำบอกอดีต \"many years ago\" (หลายปีมาแล้ว) จึงใช้ Active Voice ในรูป Past Simple คือ built (สร้าง)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-093",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "This photo _________________ by my brother.",
+    "choices": [
+      "takes",
+      "took",
+      "is taken",
+      "was taken"
+    ],
+    "answer": 3,
+    "explanation": "ประธาน \"This photo\" (รูปถ่ายใบนี้) ถูกถ่ายโดยพี่ชาย (\"by my brother\") ซึ่งเป็นเหตุการณ์ที่ถ่ายเสร็จสิ้นไปแล้วในอดีต จึงใช้ Past Simple Passive คือ was taken (ถูกถ่าย)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-094",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I am so sorry. The tickets were _________________ out.",
+    "choices": [
+      "sell",
+      "sold",
+      "selling",
+      "to sell"
+    ],
+    "answer": 1,
+    "explanation": "ประธาน \"The tickets\" (ตั๋ว) ถูกขายหมดไปแล้ว และมีกริยา \"were\" นำหน้า จึงต้องตามด้วยกริยาช่อง 3 (V3) เพื่อสร้าง Passive Voice คือ sold (sold out = ขายหมด)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-095",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If I study hard, I ______ the exam.",
+    "choices": [
+      "will pass",
+      "would pass",
+      "would have passed"
+    ],
+    "answer": 0,
+    "explanation": "เป็น If Clause Type 1 (เงื่อนไขที่เป็นไปได้ในปัจจุบัน/อนาคต) โครงสร้าง If + S + V1 (study), S + will + V1 จึงตอบ will pass (จะสอบผ่าน)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-096",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If I were rich, I ______ around the world.",
+    "choices": [
+      "will travel",
+      "would travel",
+      "would have traveled"
+    ],
+    "answer": 1,
+    "explanation": "เป็น If Clause Type 2 (เรื่องสมมติตรงข้ามความจริงในปัจจุบัน: \"ถ้าฉันรวย\") โครงสร้าง If + S + V2/were, S + would + V1 จึงตอบ would travel (จะเดินทางรอบโลก)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-097",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If Tom had studied harder, he ______ the test.",
+    "choices": [
+      "will pass",
+      "would pass",
+      "would have passed"
+    ],
+    "answer": 2,
+    "explanation": "เป็น If Clause Type 3 (เรื่องสมมติในอดีตที่แก้ไขไม่ได้แล้ว) โครงสร้าง If + S + had + V3 (had studied), S + would have + V3 จึงตอบ would have passed (คงสอบผ่านไปแล้ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-098",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If my parents lived in Bangkok, I ______ them every weekend.",
+    "choices": [
+      "will visit",
+      "would visit",
+      "would have visited"
+    ],
+    "answer": 1,
+    "explanation": "เป็น If Clause Type 2 (สมมติไม่เป็นจริงในปัจจุบัน) เพราะประโยคเงื่อนไขใช้ V2 (\"lived\") ประโยคหลักจึงต้องใช้ would + V1 คือ would visit (จะไปเยี่ยมทุกสุดสัปดาห์)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-099",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If she practices every day, she ______ improve quickly.",
+    "choices": [
+      "will improve",
+      "would improve",
+      "would have improved"
+    ],
+    "answer": 0,
+    "explanation": "เป็น If Clause Type 1 (เหตุการณ์ที่เป็นไปได้ทั่วไป) เพราะประโยคเงื่อนไขใช้ V1 (\"practices\") ประโยคหลักจึงใช้ will + V1 คือ will improve (จะพัฒนาขึ้นอย่างรวดเร็ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-100",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If we had known the answer, we ______ you.",
+    "choices": [
+      "will tell",
+      "would tell",
+      "would have told"
+    ],
+    "answer": 2,
+    "explanation": "เป็น If Clause Type 3 (สมมติเหตุการณ์ที่ผ่านไปแล้วในอดีต) เพราะประโยคเงื่อนไขใช้ had + V3 (\"had known\") ประโยคหลักจึงต้องใช้ would have + V3 คือ would have told (คงบอกคุณไปแล้ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-101",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If they had booked earlier, they ______ cheaper tickets.",
+    "choices": [
+      "will get",
+      "would get",
+      "would have gotten"
+    ],
+    "answer": 2,
+    "explanation": "เป็น If Clause Type 3 (สมมติเหตุการณ์ในอดีต) เพราะประโยคเงื่อนไขใช้ had + V3 (\"had booked\") ประโยคหลักจึงต้องใช้ would have + V3 คือ would have gotten (คงได้ตั๋วราคาถูกกว่านี้ไปแล้ว)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-102",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "If you turn off the lights, we ______ electricity.",
+    "choices": [
+      "will save",
+      "would save",
+      "would have saved"
+    ],
+    "answer": 0,
+    "explanation": "เป็น If Clause Type 1 (เงื่อนไขที่เป็นจริง/เป็นไปได้) เพราะประโยคเงื่อนไขใช้ V1 (\"turn off\" ปิดไฟ) ประโยคหลักจึงใช้ will + V1 คือ will save (จะช่วยประหยัดไฟฟ้า)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-103",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I'm smart, ________________?",
+    "choices": [
+      "am I",
+      "amn't I",
+      "am I not",
+      "aren't I"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคบอกเล่าที่ขึ้นต้นด้วย `I'm` (`I am`) เมื่อทำ Question Tag จะใช้รูปปฏิเสธพิเศษคือ `aren't I` (ไม่ใช่ `amn't I`) ส่วน `smart` แปลว่า ฉลาด/ดูดี",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-104",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "This is the way to the museum, ________________?",
+    "choices": [
+      "is this",
+      "isn't this",
+      "is it",
+      "isn't it"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคที่ขึ้นต้นด้วย `This` หรือ `That` เมื่อนำมาทำ Question Tag ต้องเปลี่ยนเป็นสรรพนาม `it` และเนื่องจากประโยคหน้าเป็นบอกเล่า (`is`) แท็กจึงเป็นรูปปฏิเสธ `isn't it`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-105",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Penguins can't fly, ________________?",
+    "choices": [
+      "can't it",
+      "can they",
+      "can it",
+      "can't they"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคหน้าเป็นปฏิเสธ (`can't`) แท็กจึงต้องเป็นบอกเล่า (`can`) และประธาน `Penguins` (นกเพนกวินหลายตัว) เป็นพหูพจน์ จึงใช้สรรพนาม `they` แทน เป็น `can they`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-106",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "We mustn't drink poison, ________________?",
+    "choices": [
+      "must we",
+      "mustn't we",
+      "are we",
+      "will we"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคหน้าเป็นปฏิเสธที่ใช้ Modal verb `mustn't` (ต้องไม่ดื่มยาพิษ; `poison` = ยาพิษ) แท็กจึงใช้กริยาช่วยตัวเดิมในรูปบอกเล่ากับประธานเดิมคือ `must we`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-107",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I haven't paid for the book, ________________?",
+    "choices": [
+      "have I",
+      "haven't I",
+      "do I",
+      "did I"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคหน้าเป็น Present Perfect รูปปฏิเสธ (`haven't paid` = ยังไม่ได้จ่ายเงิน) แท็กจึงต้องใช้กริยาช่วย `have` ในรูปบอกเล่าคู่กับประธาน `I` เป็น `have I`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-108",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "They come here often, ________________?",
+    "choices": [
+      "are they",
+      "aren't they",
+      "do they",
+      "don't they"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคหน้าเป็น Present Simple รูปบอกเล่าที่ใช้กริยาแท้ `come` กับประธานพหูพจน์ `They` จึงต้องใช้กริยาช่วย `do` ในรูปปฏิเสธเป็น `don't they` (`often` = บ่อยๆ)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-109",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "She likes vegetables, ________________?",
+    "choices": [
+      "does she",
+      "doesn't she",
+      "is she",
+      "isn't she"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคหน้าเป็น Present Simple รูปบอกเล่าที่ใช้กริยาแท้ `likes` กับประธานเอกพจน์ `She` แท็กจึงใช้กริยาช่วย `does` ในรูปปฏิเสธเป็น `doesn't she` (`vegetables` = ผัก)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-110",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "You went to the market yesterday, ________________?",
+    "choices": [
+      "do you",
+      "don't you",
+      "did you",
+      "didn't you"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคหน้าเป็น Past Simple รูปบอกเล่า (`went` เป็นกริยาช่อง 2 ของ `go` และมีคำบอกเวลาอดีต `yesterday`) จึงใช้กริยาช่วย `did` ในรูปปฏิเสธเป็น `didn't you`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-111",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Wait for me here, ________________?",
+    "choices": [
+      "will you",
+      "do you",
+      "can you",
+      "shall you"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคคำสั่งหรือขอร้อง (Imperative) ที่ขึ้นต้นด้วยกริยาช่องที่ 1 (`Wait for me here` = รอฉันที่นี่นะ) เมื่อทำ Question Tag จะใช้ `will you`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-112",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Don't drive too fast, ________________?",
+    "choices": [
+      "will you",
+      "do you",
+      "can you",
+      "shall you"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคคำสั่งห้ามที่ขึ้นต้นด้วย `Don't` (`Don't drive too fast` = อย่าขับรถเร็วเกินไป) เมื่อทำ Question Tag จะใช้ `will you` เสมอ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-113",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Let's sing together, ________________?",
+    "choices": [
+      "will you",
+      "will we",
+      "shall you",
+      "shall we"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคเชิญชวนที่ขึ้นต้นด้วย `Let's` (`Let's sing together` = พวกเรามาร้องเพลงด้วยกันเถอะ) ใน Question Tag จะใช้ `shall we` เสมอ",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-114",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I bought a laptop ______ was very sophisticated.",
+    "choices": [
+      "who",
+      "whose",
+      "which",
+      "where"
+    ],
+    "answer": 2,
+    "explanation": "คำนามข้างหน้าคือ `a laptop` (แล็ปท็อป = สิ่งของ) และทำหน้าที่เป็นประธานของอนุประโยคขยาย (`was very sophisticated` = ที่ทันสมัย/ซับซ้อนมาก) จึงใช้ Relative Pronoun `which`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-115",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "This is the restaurant ______ we had dinner last night.",
+    "choices": [
+      "where",
+      "who",
+      "whose",
+      "when"
+    ],
+    "answer": 0,
+    "explanation": "คำนามข้างหน้าคือ `the restaurant` (ร้านอาหาร = สถานที่) และประโยคตามหลังมีโครงสร้างสมบูรณ์แล้ว (`we had dinner last night`) จึงใช้ `where` (สถานที่ซึ่ง/ที่ที่) เพื่อขยายสถานที่",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-116",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The boy ______ bike was stolen reported it to the police.",
+    "choices": [
+      "which",
+      "who",
+      "whose",
+      "where"
+    ],
+    "answer": 2,
+    "explanation": "หลังช่องว่างเป็นคำนาม `bike` (จักรยาน) เพื่อแสดงความเป็นเจ้าของของ `The boy` (เด็กชายที่จักรยานของเขาถูกขโมย; `stolen` = ถูกขโมย) จึงใช้ `whose`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-117",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The teacher ______ teaches math is very kind.",
+    "choices": [
+      "which",
+      "who",
+      "where",
+      "when"
+    ],
+    "answer": 1,
+    "explanation": "คำนามข้างหน้าคือ `The teacher` (ครู = บุคคล) และทำหน้าที่เป็นประธานของกริยา `teaches` จึงใช้ `who` (ผู้ที่สอนวิชาคณิตศาสตร์; `kind` = ใจดี)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-118",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "This is the park ______ many people exercise in the morning.",
+    "choices": [
+      "who",
+      "when",
+      "where",
+      "whose"
+    ],
+    "answer": 2,
+    "explanation": "คำนามข้างหน้าคือ `the park` (สวนสาธารณะ = สถานที่) และอนุประโยคตามหลังกล่าวถึงการทำกิจกรรมในสถานที่นั้น (`many people exercise` = ผู้คนจำนวนมากออกกำลังกาย) จึงใช้ `where`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-119",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The cat ______ tail is black belongs to my friend.",
+    "choices": [
+      "whose",
+      "who",
+      "where",
+      "when"
+    ],
+    "answer": 0,
+    "explanation": "หลังช่องว่างเป็นคำนาม `tail` (หาง) เพื่อแสดงความเป็นเจ้าของของ `The cat` (แมวที่หางของมันมีสีดำ; `belongs to` = เป็นของ) จึงใช้ `whose`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-120",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "Summer is the season ______ many tourists visit this island.",
+    "choices": [
+      "who",
+      "whose",
+      "where",
+      "when"
+    ],
+    "answer": 3,
+    "explanation": "คำนามข้างหน้าคือ `the season` (ฤดูกาล = เวลา) เพื่อขยายความว่าเป็นช่วงเวลาที่นักท่องเที่ยวมาเยือนเกาะนี้ (`tourists` = นักท่องเที่ยว, `island` = เกาะ) จึงใช้ `when`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-121",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I met a woman ______ husband works in Japan.",
+    "choices": [
+      "where",
+      "whose",
+      "when",
+      "which"
+    ],
+    "answer": 1,
+    "explanation": "หลังช่องว่างเป็นคำนาม `husband` (สามี) เพื่อแสดงความเป็นเจ้าของของ `a woman` (ผู้หญิงที่สามีของเธอทำงานในประเทศญี่ปุ่น) จึงใช้ `whose`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-122",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "The new intern, ___________ name I always forget, is very punctual. (2568)",
+    "choices": [
+      "who",
+      "whose",
+      "where",
+      "when"
+    ],
+    "answer": 1,
+    "explanation": "หลังช่องว่างเป็นคำนาม `name` (ชื่อ) เพื่อแสดงความเป็นเจ้าของของ `The new intern` (เด็กฝึกงานคนใหม่ที่ฉันมักลืมชื่อของเขา; `punctual` = ตรงต่อเวลา) จึงใช้ `whose`",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-123",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "He enjoys __________ to music in his free time. (2568)",
+    "choices": [
+      "listen",
+      "listens",
+      "listening",
+      "to listen"
+    ],
+    "answer": 2,
+    "explanation": "คำกริยา `enjoy` (ชอบ/เพลิดเพลิน) ต้องตามด้วย Gerund (`V-ing`) เสมอ ไม่ใช้ `to + V.1` จึงตอบ `listening` (`in his free time` = ในเวลาว่างของเขา)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  },
+  {
+    "id": "ka-english-tutor69-gram-124",
+    "subject": "ka-english",
+    "topic": "แนวข้อสอบ Grammar (ปูพื้นฐานไวยากรณ์ ชุด 1-3)",
+    "question": "I suggest that he __________ a break before continuing his work. (2568)",
+    "choices": [
+      "take",
+      "takes",
+      "taking",
+      "to take"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคนี้เป็น Subjunctive Mood หลังกริยาแสดงคำแนะนำ `suggest that + ประธาน + V.infinitive` (กริยารูปเดิมไม่ผันตามประธาน) ดังนั้นแม้ประธานคือ `he` กริยาก็ยังคงรูปเดิมไม่เติม `-s` คือ `take` (`take a break` = หยุดพัก)",
+    "source": "ชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ (Grammar ชุด 1-3)"
+  }
+]

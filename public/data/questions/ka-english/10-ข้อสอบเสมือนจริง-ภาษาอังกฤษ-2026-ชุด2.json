@@ -1,0 +1,752 @@
+[
+  {
+    "id": "ka-english-mock2026-s2-001",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Did you _________ a lot of time on your exam?",
+    "choices": [
+      "spend",
+      "spends",
+      "spent",
+      "spending"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคคำถามใน Past Simple Tense ที่มีกริยาช่วย \"Did\" นำหน้า ต้องตามด้วยกริยาช่องที่ 1 รูปเดิม (V.infinitive) คือ \"spend\" (ใช้เวลา)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-002",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "I haven’t seen her ________ she left Bangkok.",
+    "choices": [
+      "for",
+      "since",
+      "when",
+      "while"
+    ],
+    "answer": 1,
+    "explanation": "โครงสร้าง \"Present Perfect (haven't seen) + since + Past Simple (she left Bangkok)\" ใช้ \"since\" (ตั้งแต่) เพื่อบอกจุดเริ่มต้นของเหตุการณ์ในอดีตจนถึงปัจจุบัน ส่วน \"for\" ใช้ตามด้วยระยะเวลา",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-003",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "The sun _______ in the east.",
+    "choices": [
+      "rise",
+      "rises",
+      "is rising",
+      "has risen"
+    ],
+    "answer": 1,
+    "explanation": "เป็นข้อเท็จจริงตามธรรมชาติ (general truth) จึงใช้ Present Simple Tense และประธาน \"The sun\" เป็นเอกพจน์ กริยาจึงต้องเติม -s เป็น \"rises\" (ขึ้น)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-004",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Sam: I’m getting hungry.\nSung: __________.",
+    "choices": [
+      "So do I.",
+      "So am I.",
+      "Also I.",
+      "Also do."
+    ],
+    "answer": 1,
+    "explanation": "ประโยคของ Sam ใช้กริยา \"am\" (I'm = I am) การตอบเห็นด้วยกับประโยคบอกเล่าจึงใช้โครงสร้าง \"So + กริยาช่วย (am) + ประธาน (I)\" เป็น \"So am I.\" แปลว่า \"ฉันก็เหมือนกัน\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-005",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "There’s McDonald’s just across the street, ______?",
+    "choices": [
+      "is it",
+      "isn’t it",
+      "is there",
+      "isn’t there"
+    ],
+    "answer": 3,
+    "explanation": "Question Tag ของประโยคบอกเล่าที่ขึ้นต้นด้วย \"There’s\" (There is) ต้องใช้รูปปฏิเสธและคงคำว่า there ไว้ จึงเป็น \"isn’t there\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-006",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "The Thai food restaurant is on __________.",
+    "choices": [
+      "one of floor",
+      "the floor one",
+      "the first floor",
+      "floor number one"
+    ],
+    "answer": 2,
+    "explanation": "การบอกชั้นของอาคารในภาษาอังกฤษใช้ \"the + เลขลำดับที่ (ordinal number) + floor\" ดังนั้น \"ชั้น 1\" จึงใช้ \"the first floor\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-007",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "The restaurant has many kinds of food. _______ noodles and rich dishes.",
+    "choices": [
+      "Most",
+      "Almost",
+      "Mostly",
+      "Most of"
+    ],
+    "answer": 2,
+    "explanation": "ใช้คำวิเศษณ์ \"Mostly\" (โดยมาก/ส่วนใหญ่) เพื่อขยายใจความในวลีที่ละคำกริยาไว้ว่าส่วนใหญ่เป็นก๋วยเตี๋ยวและอาหารจานหลัก ส่วน \"Most\" และ \"Most of\" เป็นตัวบอกปริมาณที่ต้องวางหน้าคำนาม",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-008",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Kru Tipp is one of _________ on earth.",
+    "choices": [
+      "a good teacher",
+      "good teachers",
+      "best teachers",
+      "the best teachers"
+    ],
+    "answer": 3,
+    "explanation": "โครงสร้าง \"one of + the + คำคุณศัพท์ขั้นสูงสุด (superlative) + คำนามพหูพจน์\" จึงต้องใช้ \"the best teachers\" แปลว่า \"หนึ่งในครูที่ดีที่สุดในโลก\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-009",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "There’s going to be an eclipse of the sun tomorrow at 2.40 pm. ________ your teacher let you out of class to look at it?",
+    "choices": [
+      "Do",
+      "Did",
+      "Are",
+      "Will"
+    ],
+    "answer": 3,
+    "explanation": "เหตุการณ์เกิดขึ้นในอนาคต (tomorrow at 2.40 pm) และกริยาหลัก \"let\" เป็นรูปช่องที่ 1 (V.infinitive) จึงต้องใช้กริยาช่วย \"Will\" เพื่อสร้างประโยคคำถามใน Future Simple Tense",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-010",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Don’t look _________ at a sun eclipse without sunglasses because it will damage your eyes.",
+    "choices": [
+      "direct",
+      "directly",
+      "directed",
+      "directing"
+    ],
+    "answer": 1,
+    "explanation": "ต้องการคำวิเศษณ์ (adverb) มาขยายกริยา \"look\" (มอง) จึงใช้ \"directly\" (โดยตรง) แปลว่า \"อย่ามองสุริยุปราคาโดยตรงโดยไม่สวมแว่นกันแดด\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-011",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "The nurse checked the patient's temperature _________.",
+    "choices": [
+      "care",
+      "cares",
+      "careful",
+      "carefully"
+    ],
+    "answer": 3,
+    "explanation": "ต้องการคำวิเศษณ์ (adverb) มาขยายกริยา \"checked\" (ตรวจวัด) ว่าทำอย่างไร จึงใช้ \"carefully\" (อย่างระมัดระวัง/อย่างละเอียด)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-012",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Julius just returned from his _______ trip in the Himalayas.",
+    "choices": [
+      "excite",
+      "excited",
+      "excites",
+      "exciting"
+    ],
+    "answer": 3,
+    "explanation": "คำคุณศัพท์ที่ลงท้ายด้วย -ing ใช้ขยายคำนามเพื่อบอกลักษณะที่น่าเป็นเช่นนั้น ดังนั้น \"exciting trip\" จึงหมายถึง \"การเดินทางที่น่าตื่นเต้น\" ส่วน \"excited\" ใช้บอกความรู้สึกของคน (รู้สึกตื่นเต้น)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-013",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "We must __________ the project before Friday.",
+    "choices": [
+      "Finish",
+      "Finishing",
+      "Finished",
+      "To finish"
+    ],
+    "answer": 0,
+    "explanation": "กริยาช่วย (modal verb) อย่าง \"must\" (ต้อง) ต้องตามด้วยกริยาช่องที่ 1 รูปเดิมที่ไม่ผัน (base form) คือ \"Finish\" (ทำให้เสร็จ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-014",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "The new bridge ___________ in just two years.",
+    "choices": [
+      "built",
+      "has built",
+      "was built",
+      "were built"
+    ],
+    "answer": 2,
+    "explanation": "ประธาน \"The new bridge\" (สะพานแห่งใหม่) เป็นสิ่งไม่มีชีวิตและเป็นเอกพจน์ ไม่สามารถสร้างตัวเองได้ จึงต้องใช้รูป Passive Voice (be + V.3) คู่กับกริยาเอกพจน์คือ \"was built\" (ถูกสร้างขึ้น)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-015",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "This medicine should ______________ after meals.",
+    "choices": [
+      "take",
+      "takes",
+      "to take",
+      "be taken"
+    ],
+    "answer": 3,
+    "explanation": "ประธาน \"This medicine\" (ยานี้) เป็นผู้ถูกกระทำ จึงต้องใช้ Passive Voice หลังกริยาช่วย \"should\" ตามโครงสร้าง \"should + be + V.3\" เป็น \"be taken\" (ควรถูกรับประทานหลังอาหาร)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-016",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Please ________ all the questions before handing in your test.",
+    "choices": [
+      "complete",
+      "achieve",
+      "avoid",
+      "apply"
+    ],
+    "answer": 0,
+    "explanation": "\"complete\" หมายถึง \"ทำให้เสร็จสมบูรณ์/ทำจนครบ\" จึงแปลว่า \"กรุณาทำข้อสอบให้ครบทุกข้อก่อนส่ง\" (achieve = บรรลุ, avoid = หลีกเลี่ยง, apply = สมัคร/ประยุกต์ใช้)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-017",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Could you ________ your booking by replying to this email?",
+    "choices": [
+      "attend",
+      "contribute",
+      "confirm",
+      "approve"
+    ],
+    "answer": 2,
+    "explanation": "\"confirm\" หมายถึง \"ยืนยัน\" ซึ่งเข้ากับบริบทการยืนยันการจอง (booking) ด้วยการตอบกลับอีเมล (attend = เข้าร่วม, contribute = มีส่วนร่วม, approve = อนุมัติ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-018",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Students must ________ with one another during the group activity.",
+    "choices": [
+      "confirm",
+      "complete",
+      "cooperate",
+      "apply"
+    ],
+    "answer": 2,
+    "explanation": "\"cooperate with\" หมายถึง \"ร่วมมือกับ\" ซึ่งสอดคล้องกับการทำงานร่วมกันในกิจกรรมกลุ่ม (group activity) และใช้คู่กับบุพบท \"with\" (confirm = ยืนยัน, complete = ทำให้เสร็จ, apply = สมัคร)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-019",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Reading every day can help you ________ your English skills.",
+    "choices": [
+      "explain",
+      "evaluate",
+      "develop",
+      "decide"
+    ],
+    "answer": 2,
+    "explanation": "\"develop\" หมายถึง \"พัฒนา\" ใช้คู่กับ \"skills\" (ทักษะ) เพื่อสื่อว่าการอ่านทุกวันช่วยให้พัฒนาทักษะภาษาอังกฤษได้ (explain = อธิบาย, evaluate = ประเมิน, decide = ตัดสินใจ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-020",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Let's ________ the problem before making a decision.",
+    "choices": [
+      "improve",
+      "discuss",
+      "encourage",
+      "define"
+    ],
+    "answer": 1,
+    "explanation": "\"discuss\" หมายถึง \"หารือ/อภิปราย\" จึงหมายความว่า \"เรามาหารือถึงปัญหานี้กันก่อนตัดสินใจ\" (improve = ปรับปรุง, encourage = สนับสนุน, define = นิยาม)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-021",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "The manager will ________ each worker's performance at the end of the year.",
+    "choices": [
+      "evaluate",
+      "develop",
+      "define",
+      "discuss"
+    ],
+    "answer": 0,
+    "explanation": "\"evaluate\" หมายถึง \"ประเมินผล\" ใช้คู่กับ \"performance\" (ผลการปฏิบัติงาน) เพื่อบอกว่าจะมีการประเมินผลงานของพนักงานแต่ละคนตอนสิ้นปี (develop = พัฒนา, define = นิยาม, discuss = อภิปราย)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-022",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Citizens over 18 can vote in the national ________.",
+    "choices": [
+      "department",
+      "election",
+      "document",
+      "employer"
+    ],
+    "answer": 1,
+    "explanation": "\"election\" หมายถึง \"การเลือกตั้ง\" ซึ่งสอดคล้องกับคำว่า \"vote\" (ลงคะแนนเสียง) สำหรับพลเมืองที่มีอายุเกิน 18 ปี (department = แผนก, document = เอกสาร, employer = นายจ้าง)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-023",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "You must pay the registration ________ before the course begins.",
+    "choices": [
+      "budget",
+      "duty",
+      "fee",
+      "document"
+    ],
+    "answer": 2,
+    "explanation": "\"registration fee\" หมายถึง \"ค่าธรรมเนียมการลงทะเบียน\" จึงตรงกับบริบทของการจ่ายเงิน (pay) ก่อนคอร์สเรียนเริ่ม (budget = งบประมาณ, duty = หน้าที่, document = เอกสาร)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-024",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "You must pay a ________ if you park your car in a no-parking area.",
+    "choices": [
+      "fine",
+      "income",
+      "license",
+      "project"
+    ],
+    "answer": 0,
+    "explanation": "\"fine\" ในบริบทนี้เป็นคำนามแปลว่า \"ค่าปรับ\" โดย \"pay a fine\" หมายถึง \"จ่ายค่าปรับ\" เมื่อจอดรถในเขตห้ามจอด (income = รายได้, license = ใบอนุญาต, project = โครงการ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-025",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Her monthly ________ is enough to support her family.",
+    "choices": [
+      "regulation",
+      "income",
+      "position",
+      "policy"
+    ],
+    "answer": 1,
+    "explanation": "\"monthly income\" หมายถึง \"รายได้ต่อเดือน\" ซึ่งเพียงพอที่จะใช้เลี้ยงดูครอบครัว (support her family) (regulation = กฎระเบียบ, position = ตำแหน่ง, policy = นโยบาย)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-026",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Everyone must obey the ________ of the country.",
+    "choices": [
+      "law",
+      "officer",
+      "project",
+      "local"
+    ],
+    "answer": 0,
+    "explanation": "กริยา \"obey\" (ปฏิบัติตาม/เชื่อฟัง) ใช้คู่กับ \"law\" (กฎหมาย) แปลว่าทุกคนต้องปฏิบัติตามกฎหมายของประเทศ (officer = เจ้าหน้าที่, project = โครงการ, local = ท้องถิ่น)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-027",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "You need a driver's ________ before you can drive a car.",
+    "choices": [
+      "policy",
+      "license",
+      "fine",
+      "regulation"
+    ],
+    "answer": 1,
+    "explanation": "\"driver's license\" หมายถึง \"ใบอนุญาตขับขี่ (ใบขับขี่)\" ซึ่งจำเป็นต้องมีก่อนขับรถยนต์ (policy = นโยบาย, fine = ค่าปรับ, regulation = กฎระเบียบ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-028",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Lily: Let’s go eat at McDonald’s!\nLiam: _________. That’s what we always have.",
+    "choices": [
+      "I really like hamburgers.",
+      "I am sick of French fries.",
+      "McDonald's is open until midnight.",
+      "I forgot to bring my wallet."
+    ],
+    "answer": 1,
+    "explanation": "สำนวน \"be sick of...\" แปลว่า \"เบื่อหน่าย...\" Liam ตอบว่าเบื่อเฟรนช์ฟรายส์แล้ว เพราะ \"That’s what we always have.\" (นั่นเป็นสิ่งที่เรากินกันเป็นประจำอยู่แล้ว) จึงสอดคล้องกับการบ่นเรื่องกินของเดิมซ้ำๆ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-029",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: Kru Neung wants his students to be quiet and listen to his teaching. He said: “___________________.”",
+    "choices": [
+      "Can you shut up?",
+      "Can you have some manners?",
+      "Can you stop your mouth?",
+      "Can you give me your attention for a while?"
+    ],
+    "answer": 3,
+    "explanation": "เมื่อครูต้องการให้นักเรียนเงียบและตั้งใจฟังการสอนอย่างสุภาพ ควรพูดว่า \"Can you give me your attention for a while?\" (ช่วยตั้งใจฟังครูสักครู่ได้ไหม) ส่วน \"shut up\" (หุบปาก) ไม่สุภาพ และ \"stop your mouth\" ไม่เป็นธรรมชาติในภาษาอังกฤษ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-030",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: During an interview, the candidate is asked about her motto. She said: “___________________.”",
+    "choices": [
+      "There are 4 people in my family.",
+      "I used to work at a textile factory.",
+      "Where there’s a will, there’s a way.",
+      "I am hardworking, friendly, and organized."
+    ],
+    "answer": 2,
+    "explanation": "\"motto\" แปลว่า \"คติประจำใจ\" จึงต้องตอบเป็นสุภาษิตคือ \"Where there’s a will, there’s a way.\" (ความพยายามอยู่ที่ไหน ความสำเร็จอยู่ที่นั่น) ส่วนข้ออื่นเป็นการบอกเรื่องครอบครัว ประสบการณ์ทำงาน และบุคลิกภาพ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-031",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: You are talking to your best friend who failed a math test. You say, “______________.”",
+    "choices": [
+      "You always get a good job.",
+      "Your IQ is below average.",
+      "Your parents must be proud of you.",
+      "I’m sorry that you didn’t pass the test."
+    ],
+    "answer": 3,
+    "explanation": "เมื่อเพื่อนสนิทสอบตกวิชาคณิตศาสตร์ ควรกล่าวแสดงความเห็นอกเห็นใจและเสียใจด้วยอย่างเหมาะสม คือ \"I’m sorry that you didn’t pass the test.\" (เสียใจด้วยนะที่คุณสอบไม่ผ่าน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-032",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: You visit your friend at his apartment. His room is so dirty. You say, “_____________.”",
+    "choices": [
+      "Don’t mess with me.",
+      "I’m so messy.",
+      "How messy!",
+      "How dare you!"
+    ],
+    "answer": 2,
+    "explanation": "เมื่อเห็นห้องของเพื่อนสกปรกและรกมาก สามารถอุทานด้วยโครงสร้าง \"How + adjective!\" คือ \"How messy!\" แปลว่า \"ช่างรก/สกปรกอะไรอย่างนี้!\" (Don't mess with me = อย่ามายุ่งกับฉัน, How dare you! = กล้าดียังไง)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-033",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Neung: Hi, Tipp. I haven’t seen you for ages. _____________.\nTipp: So far so good!",
+    "choices": [
+      "How about you?",
+      "How far is your house?",
+      "How have you been?",
+      "Do you live far from here?"
+    ],
+    "answer": 2,
+    "explanation": "เมื่อไม่ได้เจอกันนาน (\"haven’t seen you for ages\") การถามสารทุกข์สุกดิบว่าที่ผ่านมาเป็นอย่างไรบ้างใช้คำถามว่า \"How have you been?\" ซึ่งสอดคล้องกับคำตอบ \"So far so good!\" (จนถึงตอนนี้ก็เรื่อยๆ/ดีอยู่)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-034",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "At the bank\nA: Good morning. I'd like to open a savings account.\nB: ______________.",
+    "choices": [
+      "Please fill out this form.",
+      "Your table is ready.",
+      "The history books are upstairs.",
+      "Your room is on the third floor."
+    ],
+    "answer": 0,
+    "explanation": "ที่ธนาคาร เมื่อลูกค้าต้องการเปิดบัญชีออมทรัพย์ (\"open a savings account\") พนักงานจะให้กรอกแบบฟอร์ม จึงตอบว่า \"Please fill out this form.\" (กรุณากรอกแบบฟอร์มนี้ครับ/ค่ะ) โดย \"fill out\" แปลว่า กรอกข้อมูล",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-035",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "At the Restaurant\nA: I'd like a cheeseburger and a glass of orange juice, please.\nB: ______________.",
+    "choices": [
+      "Your passport, please.",
+      "Please sign your name here.",
+      "Certainly. I'll bring your order soon.",
+      "You can borrow it for two weeks."
+    ],
+    "answer": 2,
+    "explanation": "ที่ร้านอาหาร เมื่อลูกค้าสั่งชีสเบอร์เกอร์และน้ำส้ม พนักงานควรตอบรับและแจ้งว่าจะนำอาหารมาเสิร์ฟให้ คือ \"Certainly. I'll bring your order soon.\" (ได้เลยครับ/ค่ะ เดี๋ยวจะรีบนำออเดอร์มาให้)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-036",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "At the Library\nA: Excuse me. Where can I find books about science?\nB: ______________.",
+    "choices": [
+      "They are on the second floor.",
+      "Your room is ready.",
+      "Would you like fries or a salad?",
+      "Please enter your PIN number."
+    ],
+    "answer": 0,
+    "explanation": "ที่ห้องสมุด เมื่อถามหาตำแหน่งของหนังสือวิทยาศาสตร์ (\"Where can I find books about science?\") บรรณารักษ์จึงบอกตำแหน่งของหนังสือเหล่านั้น (\"They\" แทน books) ว่า \"They are on the second floor.\" (หนังสือเหล่านั้นอยู่ที่ชั้นสองครับ/ค่ะ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-037",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Shopping\nA: Excuse me. Do you have this T-shirt in a larger size?\nB: ______________.",
+    "choices": [
+      "Yes, I'll check the stock for you.",
+      "Your room is on the fourth floor.",
+      "Please return the book by Friday.",
+      "You need to fill out this application form."
+    ],
+    "answer": 0,
+    "explanation": "ในสถานการณ์ร้านขายเสื้อผ้า (Shopping) เมื่อลูกค้าถามหาเสื้อยืดไซส์ที่ใหญ่ขึ้น พนักงานควรตอบว่าจะช่วยตรวจดูสินค้าคงคลัง (check the stock) ให้ ส่วนตัวเลือกอื่นเป็นบริบทของโรงแรม ห้องสมุด และการกรอกใบสมัคร ซึ่งไม่ตรงกับสถานการณ์",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-038",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "[Sign: A white rectangular traffic sign with a black border showing a solid black obstruction on the upper left and a black arrow curving to the right past the obstruction and pointing upward.]\n\nIf a driver sees this sign, he must ____________.",
+    "choices": [
+      "Reduce speed",
+      "Go straight without turning",
+      "Keep right to avoid obstructions",
+      "Keep right when the other car is passing"
+    ],
+    "answer": 2,
+    "explanation": "ป้ายจราจรในภาพเป็นป้ายบังคับให้รถเบี่ยงชิดขวาเพื่อหลบสิ่งกีดขวางด้านซ้าย (ลูกศรสีดำโค้งไปทางขวาเพื่ออ้อมแถบสิ่งกีดขวางสีดำด้านบนซ้ายแล้วชี้ขึ้นตรง) ดังนั้นความหมายที่ถูกต้องคือ \"Keep right to avoid obstructions\" (ขับชิดขวาเพื่อหลีกเลี่ยงสิ่งกีดขวาง) ส่วนตัวเลือกอื่นไม่ตรงกับความหมายของป้ายนี้",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-039",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "[Sign: A yellow diamond-shaped warning road sign with a black border and black text reading:\nROAD\nFLOODED]\n\nWhen a bus driver sees this sign, what must he do?",
+    "choices": [
+      "mop the bus",
+      "drive through",
+      "reduce speed",
+      "change the route"
+    ],
+    "answer": 3,
+    "explanation": "ป้ายเตือนสีเหลืองรูปสี่เหลี่ยมข้าวหลามตัดมีข้อความว่า \"ROAD FLOODED\" หมายถึง \"ถนนข้างหน้าน้ำท่วม\" เมื่อคนขับรถโดยสาร (bus driver) พบป้ายนี้ ไม่ควรขับลุยน้ำท่วมเข้าไปเพราะอาจเกิดอันตรายและทำให้รถเสียหาย จึงต้องเปลี่ยนเส้นทางเดินรถ (\"change the route\") ส่วนตัวเลือกอื่นไม่เหมาะสม เช่น mop the bus (ถูพื้นรถบัส), drive through (ขับฝ่าไป) และ reduce speed (ลดความเร็ว)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-040",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "[Signs shown in a 2×2 grid:\n1. A square sign showing a whole pizza cut into 8 slices.\n2. A rounded-square sign showing a person placing a plate/tray onto a multi-tiered dish-return rack.\n3. A circular prohibition sign (circle with a diagonal slash) over a steaming cup and saucer.\n4. A circular prohibition sign (circle with a diagonal slash) over a burger and a drink cup with a straw.]\n\nAfter having lunch at the canteen\nMatt: Can we leave the plates on the table?\nRyan: I don’ think so. Look at the sign.\n\nWhich sign are they talking about?",
+    "choices": [
+      "Sign 1 (a sliced pizza)",
+      "Sign 2 (a person placing a plate/tray onto a dish-return rack)",
+      "Sign 3 (a prohibition sign over a steaming cup and saucer)",
+      "Sign 4 (a prohibition sign over a burger and a drink cup)"
+    ],
+    "answer": 1,
+    "explanation": "จากบทสนทนาหลังรับประทานอาหารกลางวันที่โรงอาหาร Matt ถามว่า \"เราทิ้งจานไว้บนโต๊ะได้ไหม\" (Can we leave the plates on the table?) Ryan ตอบว่า \"ฉันไม่คิดอย่างนั้นนะ ดูป้ายสิ\" ดังนั้นป้ายที่ทั้งสองคนพูดถึงคือภาพหมายเลข 2 (ตัวเลือก B) ซึ่งเป็นรูปคนกำลังนำจาน/ถาดอาหารไปวางเก็บคืนที่ชั้นวางภาชนะ ส่วนภาพที่ 1 เป็นรูปพิซซ่า ภาพที่ 3 เป็นป้ายห้ามนำเครื่องดื่ม/กาแฟ และภาพที่ 4 เป็นป้ายห้ามนำอาหารและเครื่องดื่ม",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-041",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "David Copperfield is harshly treated by his step-father, Mr. Murdstone, and by Mr. Murdstone’s sister. The little boy of eight is sent away to school and separated from his mother and his old nurse Peggotty. He has no other friends or relatives in the world except an aunt, Miss Trotwood, who has never forgiven him for being born a boy instead of a girl.\n\nDavid’s mother _________.",
+    "choices": [
+      "lives with David’s father for all her life",
+      "has got married at least two times",
+      "left David as soon as he was born",
+      "is Mr. Murdstone’s sister"
+    ],
+    "answer": 1,
+    "explanation": "จากเนื้อเรื่องระบุว่า Mr. Murdstone เป็นพ่อเลี้ยง (step-father) ของ David จึงสรุปได้ว่าแม่ของ David แต่งงานมาแล้วอย่างน้อย 2 ครั้ง (has got married at least two times) ส่วนคำว่า separated from แปลว่า ถูกแยกออกจากกัน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-042",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "David Copperfield is harshly treated by his step-father, Mr. Murdstone, and by Mr. Murdstone’s sister. The little boy of eight is sent away to school and separated from his mother and his old nurse Peggotty. He has no other friends or relatives in the world except an aunt, Miss Trotwood, who has never forgiven him for being born a boy instead of a girl.\n\nMiss Trotwood is _________.",
+    "choices": [
+      "David’s aunt",
+      "David’s old nurse",
+      "Mr. Murdstone’s wife",
+      "David’s step-mother"
+    ],
+    "answer": 0,
+    "explanation": "ในบทความระบุชัดเจนว่า \"except an aunt, Miss Trotwood\" ซึ่งแปลว่า Miss Trotwood เป็นป้า/น้า/อาผู้หญิง (aunt) ของ David ส่วน nurse (พี่เลี้ยงเด็ก) คือ Peggotty และ step-mother แปลว่า แม่เลี้ยง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-043",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "David Copperfield is harshly treated by his step-father, Mr. Murdstone, and by Mr. Murdstone’s sister. The little boy of eight is sent away to school and separated from his mother and his old nurse Peggotty. He has no other friends or relatives in the world except an aunt, Miss Trotwood, who has never forgiven him for being born a boy instead of a girl.\n\nMiss Trotwood ____________.",
+    "choices": [
+      "prefers a boy to a girl",
+      "prefers a girl to a boy",
+      "dislikes small children",
+      "has a child as old as David"
+    ],
+    "answer": 1,
+    "explanation": "เนื้อเรื่องระบุว่า Miss Trotwood ไม่เคยให้อภัย David ที่เกิดมาเป็นผู้ชายแทนที่จะเป็นผู้หญิง (\"never forgiven him for being born a boy instead of a girl\") แสดงว่าเธอชอบเด็กผู้หญิงมากกว่าเด็กผู้ชาย โดยสำนวน prefer A to B แปลว่า ชอบ A มากกว่า B",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-044",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Staff Investigated in Local Government Exam Fraud\n\nFive officials from Thailand’s Local Administration Department (LAD) are being investigated for cheating in recruitment exams for about 7,000 new government workers.\n\nThe National Anti-Corruption Commission (NACC) has collected more than 800,000 exam answer sheets. Investigators are checking whether any scores were changed. They are also looking at recruitment exams from previous years to find out if similar cheating happened before.\n\nPrime Minister Anutin Charnvirakul said that anyone found guilty, including government officials and exam applicants, will be punished. Government workers who cheated will lose their jobs.\n\nReports say that some applicants paid at least 350,000 baht to get a government job with a starting salary of 15,000 baht a month. Higher positions reportedly required bribes of up to 800,000 baht.\n\nSo far, investigators have questioned 15 people. They found that some official exam scores were different from the original computer records. For example, one applicant's real score was 45, but the official result showed 77. Another scored 52, but the official record showed 74. This suggests that some exam scores may have been changed illegally.\n\nWhat is the main topic of the passage?",
+    "choices": [
+      "A new government hiring program",
+      "Cheating in government recruitment exams",
+      "A rise in government salaries",
+      "Changes to university entrance exams"
+    ],
+    "answer": 1,
+    "explanation": "ใจความสำคัญของบทความนี้คือการทุจริตในการสอบคัดเลือกพนักงานราชการ/ท้องถิ่น (Cheating in government recruitment exams) โดยคำว่า fraud และ cheating แปลว่า การฉ้อโกงหรือการทุจริต และ recruitment exam แปลว่า การสอบคัดเลือกเข้าทำงาน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-045",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Staff Investigated in Local Government Exam Fraud\n\nFive officials from Thailand’s Local Administration Department (LAD) are being investigated for cheating in recruitment exams for about 7,000 new government workers.\n\nThe National Anti-Corruption Commission (NACC) has collected more than 800,000 exam answer sheets. Investigators are checking whether any scores were changed. They are also looking at recruitment exams from previous years to find out if similar cheating happened before.\n\nPrime Minister Anutin Charnvirakul said that anyone found guilty, including government officials and exam applicants, will be punished. Government workers who cheated will lose their jobs.\n\nReports say that some applicants paid at least 350,000 baht to get a government job with a starting salary of 15,000 baht a month. Higher positions reportedly required bribes of up to 800,000 baht.\n\nSo far, investigators have questioned 15 people. They found that some official exam scores were different from the original computer records. For example, one applicant's real score was 45, but the official result showed 77. Another scored 52, but the official record showed 74. This suggests that some exam scores may have been changed illegally.\n\nWhy are several government agencies investigating the case?",
+    "choices": [
+      "To organize new recruitment exams",
+      "To increase government salaries",
+      "To hire more government workers",
+      "To find out whether applicants paid officials to pass the exam"
+    ],
+    "answer": 3,
+    "explanation": "หน่วยงานของรัฐกำลังสอบสวนคดีนี้เพื่อตรวจสอบว่าผู้สมัครสอบจ่ายเงินหรือติดสินบน (bribes) ให้เจ้าหน้าที่เพื่อช่วยให้สอบผ่านหรือไม่ ส่วนตัวเลือกอื่นอย่างการจัดสอบใหม่ ขึ้นเงินเดือน หรือรับคนเพิ่ม ไม่ใช่เหตุผลของการสอบสวนตามเนื้อเรื่อง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-046",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Staff Investigated in Local Government Exam Fraud\n\nFive officials from Thailand’s Local Administration Department (LAD) are being investigated for cheating in recruitment exams for about 7,000 new government workers.\n\nThe National Anti-Corruption Commission (NACC) has collected more than 800,000 exam answer sheets. Investigators are checking whether any scores were changed. They are also looking at recruitment exams from previous years to find out if similar cheating happened before.\n\nPrime Minister Anutin Charnvirakul said that anyone found guilty, including government officials and exam applicants, will be punished. Government workers who cheated will lose their jobs.\n\nReports say that some applicants paid at least 350,000 baht to get a government job with a starting salary of 15,000 baht a month. Higher positions reportedly required bribes of up to 800,000 baht.\n\nSo far, investigators have questioned 15 people. They found that some official exam scores were different from the original computer records. For example, one applicant's real score was 45, but the official result showed 77. Another scored 52, but the official record showed 74. This suggests that some exam scores may have been changed illegally.\n\nWhat is the National Anti-Corruption Commission (NACC) checking?",
+    "choices": [
+      "Government budgets",
+      "Job applications",
+      "School records",
+      "Exam answer sheets and scores"
+    ],
+    "answer": 3,
+    "explanation": "ย่อหน้าที่ 2 ระบุว่า ป.ป.ช. (NACC) ได้รวบรวมกระดาษคำตอบ (exam answer sheets) กว่า 800,000 แผ่น และเจ้าหน้าที่กำลังตรวจสอบว่ามีการแก้ไขคะแนน (scores) หรือไม่ คำตอบจึงเป็นข้อ D",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-047",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Staff Investigated in Local Government Exam Fraud\n\nFive officials from Thailand’s Local Administration Department (LAD) are being investigated for cheating in recruitment exams for about 7,000 new government workers.\n\nThe National Anti-Corruption Commission (NACC) has collected more than 800,000 exam answer sheets. Investigators are checking whether any scores were changed. They are also looking at recruitment exams from previous years to find out if similar cheating happened before.\n\nPrime Minister Anutin Charnvirakul said that anyone found guilty, including government officials and exam applicants, will be punished. Government workers who cheated will lose their jobs.\n\nReports say that some applicants paid at least 350,000 baht to get a government job with a starting salary of 15,000 baht a month. Higher positions reportedly required bribes of up to 800,000 baht.\n\nSo far, investigators have questioned 15 people. They found that some official exam scores were different from the original computer records. For example, one applicant's real score was 45, but the official result showed 77. Another scored 52, but the official record showed 74. This suggests that some exam scores may have been changed illegally.\n\nWhat will happen to government workers who are found guilty?",
+    "choices": [
+      "They will lose their jobs.",
+      "They will receive a warning.",
+      "They will take the exam again.",
+      "They will be transferred to another office."
+    ],
+    "answer": 0,
+    "explanation": "ย่อหน้าที่ 3 ระบุตรงตัวว่า \"Government workers who cheated will lose their jobs.\" แปลว่า เจ้าหน้าที่รัฐที่ทุจริตจะตกงานหรือถูกไล่ออก (lose their jobs) ส่วนคำว่า found guilty แปลว่า ถูกตัดสินว่ามีความผิด",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-048",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Staff Investigated in Local Government Exam Fraud\n\nFive officials from Thailand’s Local Administration Department (LAD) are being investigated for cheating in recruitment exams for about 7,000 new government workers.\n\nThe National Anti-Corruption Commission (NACC) has collected more than 800,000 exam answer sheets. Investigators are checking whether any scores were changed. They are also looking at recruitment exams from previous years to find out if similar cheating happened before.\n\nPrime Minister Anutin Charnvirakul said that anyone found guilty, including government officials and exam applicants, will be punished. Government workers who cheated will lose their jobs.\n\nReports say that some applicants paid at least 350,000 baht to get a government job with a starting salary of 15,000 baht a month. Higher positions reportedly required bribes of up to 800,000 baht.\n\nSo far, investigators have questioned 15 people. They found that some official exam scores were different from the original computer records. For example, one applicant's real score was 45, but the official result showed 77. Another scored 52, but the official record showed 74. This suggests that some exam scores may have been changed illegally.\n\nWhat does the word \"They\" in the last paragraph refer to?\n\"They found that some official exam scores were different from the original computer records.\"",
+    "choices": [
+      "The exam applicants",
+      "The investigators",
+      "Government workers",
+      "The computer experts"
+    ],
+    "answer": 1,
+    "explanation": "ในย่อหน้าสุดท้าย ประโยคก่อนหน้าระบุว่า \"So far, investigators have questioned 15 people.\" (เจ้าหน้าที่สอบสวนได้สอบปากคำไปแล้ว 15 คน) ดังนั้นคำว่า They ในประโยคถัดมาจึงอ้างถึง The investigators (เจ้าหน้าที่สอบสวน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-049",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Staff Investigated in Local Government Exam Fraud\n\nFive officials from Thailand’s Local Administration Department (LAD) are being investigated for cheating in recruitment exams for about 7,000 new government workers.\n\nThe National Anti-Corruption Commission (NACC) has collected more than 800,000 exam answer sheets. Investigators are checking whether any scores were changed. They are also looking at recruitment exams from previous years to find out if similar cheating happened before.\n\nPrime Minister Anutin Charnvirakul said that anyone found guilty, including government officials and exam applicants, will be punished. Government workers who cheated will lose their jobs.\n\nReports say that some applicants paid at least 350,000 baht to get a government job with a starting salary of 15,000 baht a month. Higher positions reportedly required bribes of up to 800,000 baht.\n\nSo far, investigators have questioned 15 people. They found that some official exam scores were different from the original computer records. For example, one applicant's real score was 45, but the official result showed 77. Another scored 52, but the official record showed 74. This suggests that some exam scores may have been changed illegally.\n\nWhich word is closest in meaning to \"bribe\" in the passage?",
+    "choices": [
+      "reward",
+      "payment",
+      "gift",
+      "donation"
+    ],
+    "answer": 1,
+    "explanation": "คำว่า bribe แปลว่า สินบน (เงินที่จ่ายอย่างผิดกฎหมายเพื่อให้ได้สิ่งที่ต้องการ) ในตัวเลือกทั้งหมด คำว่า payment (การจ่ายเงิน) มีความหมายใกล้เคียงที่สุด ส่วน reward (รางวัล), gift (ของขวัญ) และ donation (เงินบริจาค) ไม่ตรงความหมายในบริบทนี้",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-mock2026-s2-050",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)",
+    "question": "Staff Investigated in Local Government Exam Fraud\n\nFive officials from Thailand’s Local Administration Department (LAD) are being investigated for cheating in recruitment exams for about 7,000 new government workers.\n\nThe National Anti-Corruption Commission (NACC) has collected more than 800,000 exam answer sheets. Investigators are checking whether any scores were changed. They are also looking at recruitment exams from previous years to find out if similar cheating happened before.\n\nPrime Minister Anutin Charnvirakul said that anyone found guilty, including government officials and exam applicants, will be punished. Government workers who cheated will lose their jobs.\n\nReports say that some applicants paid at least 350,000 baht to get a government job with a starting salary of 15,000 baht a month. Higher positions reportedly required bribes of up to 800,000 baht.\n\nSo far, investigators have questioned 15 people. They found that some official exam scores were different from the original computer records. For example, one applicant's real score was 45, but the official result showed 77. Another scored 52, but the official record showed 74. This suggests that some exam scores may have been changed illegally.\n\nWhat does the difference between the official scores and the computer records suggest?",
+    "choices": [
+      "The exams were too difficult.",
+      "Some applicants forgot to finish the test.",
+      "Some exam scores may have been changed illegally.",
+      "The computers stopped working during the exam."
+    ],
+    "answer": 2,
+    "explanation": "ประโยคสุดท้ายของบทความระบุว่า \"This suggests that some exam scores may have been changed illegally.\" ซึ่งหมายความว่าคะแนนสอบบางส่วนอาจถูกเปลี่ยนแปลงอย่างผิดกฎหมาย (changed illegally)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2"
+  }
+]

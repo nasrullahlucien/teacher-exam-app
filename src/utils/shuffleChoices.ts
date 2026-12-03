@@ -6,16 +6,19 @@ import type { Question } from '../types'
  * If any choice contains these, we keep the original order to preserve logic.
  */
 const RELATIVE_PATTERNS = [
-  /ข้อ\s*[กขคงจฉชซ]/,
-  /ทั้ง\s*[กขคงจฉชซ]/,
+  /ข้อ\s*[กขคงจฉชซฌ]/,
+  /ทั้ง\s*[กขคงจฉชซฌ]/,
   /ถูกทั้งข้อ/,
-  /เหมือนข้อ\s*[กขคงจฉชซ]/,
+  /เหมือนข้อ\s*[กขคงจฉชซฌ]/,
   /ถูกทุกข้อ/,
   /ผิดทุกข้อ/,
   /ไม่มีข้อถูก/,
   /ไม่มีข้อใดถูก/,
   /ไม่มีข้อใดกล่าวถูก/,
-  /ไม่มีข้อใดกล่าวไม่ถูก/
+  /ไม่มีข้อใดกล่าวไม่ถูก/,
+  /\ball of the above\b/i,
+  /\bnone of the above\b/i,
+  /\bboth\s+[A-D]\s+and\s+[A-D]\b/i
 ]
 
 export function canShuffleChoices(choices?: string[], explanation?: string): boolean {
@@ -23,15 +26,25 @@ export function canShuffleChoices(choices?: string[], explanation?: string): boo
   if (choices.some((c) => RELATIVE_PATTERNS.some((pattern) => pattern.test(c)))) {
     return false
   }
-  // If explanation contains a letter-by-letter breakdown of choices (e.g. "ก. ผิด ... ข. ถูก"),
+  // If explanation contains a letter-by-letter breakdown of choices (e.g. "ก. ผิด ... ข. ถูก" or "A. ... B. ..."),
   // preserve original choice order so the explanation letters remain accurate.
-  if (explanation && /(?:วิเคราะห์ตัวเลือก|(?:^|\n)\s*[-•]?\s*(?:ข้อ\s*)?ก\.\s*(?:ถูก|ผิด|ไม่ถูก))/.test(explanation)) {
+  if (
+    explanation &&
+    (/(?:วิเคราะห์ตัวเลือก|(?:^|\n)\s*[-•]?\s*(?:ข้อ\s*)?ก\.\s*(?:ถูก|ผิด|ไม่ถูก))/.test(explanation) ||
+      /(?:^|\n|\s)A\.\s[\s\S]*?(?:^|\n|\s)B\.\s/.test(explanation) ||
+      /ข้อ\s*A[\s\S]*?ข้อ\s*B/.test(explanation))
+  ) {
     return false
   }
   return true
 }
 
-const THAI_CHOICE_LABELS = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ']
+export const THAI_CHOICE_LABELS = ['ก', 'ข', 'ค', 'ง', 'จ', 'ฉ', 'ช', 'ซ', 'ฌ']
+export const ENG_CHOICE_LABELS = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I']
+
+export function getChoiceLabels(subjectId?: string): string[] {
+  return subjectId === 'ka-english' ? ENG_CHOICE_LABELS : THAI_CHOICE_LABELS
+}
 
 /**
  * Shuffles choices of a single question and recalculates the answer index,
@@ -59,14 +72,25 @@ export function shuffleQuestionChoices(question: Question): Question {
 
   let explanation = question.explanation
   if (explanation && oldAnswer !== newAnswer) {
-    const oldLetter = THAI_CHOICE_LABELS[oldAnswer]
-    const newLetter = THAI_CHOICE_LABELS[newAnswer]
-    if (oldLetter && newLetter) {
+    const oldThai = THAI_CHOICE_LABELS[oldAnswer]
+    const newThai = THAI_CHOICE_LABELS[newAnswer]
+    if (oldThai && newThai) {
       explanation = explanation
-        .replace(new RegExp(`เฉลยข้อ\\s*${oldLetter}`, 'g'), `เฉลยข้อ ${newLetter}`)
-        .replace(new RegExp(`ตอบข้อ\\s*${oldLetter}`, 'g'), `ตอบข้อ ${newLetter}`)
-        .replace(new RegExp(`ข้อ\\s*${oldLetter}\\.`, 'g'), `ข้อ ${newLetter}.`)
-        .replace(new RegExp(`ข้อ\\s*${oldLetter}\\s*ถูก`, 'g'), `ข้อ ${newLetter} ถูก`)
+        .replace(new RegExp(`เฉลยข้อ\\s*${oldThai}`, 'g'), `เฉลยข้อ ${newThai}`)
+        .replace(new RegExp(`ตอบข้อ\\s*${oldThai}`, 'g'), `ตอบข้อ ${newThai}`)
+        .replace(new RegExp(`ข้อ\\s*${oldThai}\\.`, 'g'), `ข้อ ${newThai}.`)
+        .replace(new RegExp(`ข้อ\\s*${oldThai}\\s*ถูก`, 'g'), `ข้อ ${newThai} ถูก`)
+    }
+    if (question.subject === 'ka-english') {
+      const oldEng = ENG_CHOICE_LABELS[oldAnswer]
+      const newEng = ENG_CHOICE_LABELS[newAnswer]
+      if (oldEng && newEng) {
+        explanation = explanation
+          .replace(new RegExp(`เฉลย(?:ข้อ)?\\s*${oldEng}\\b`, 'g'), `เฉลย ${newEng}`)
+          .replace(new RegExp(`ตอบ(?:ข้อ)?\\s*${oldEng}\\b`, 'g'), `ตอบ ${newEng}`)
+          .replace(new RegExp(`ข้อ\\s*${oldEng}\\.`, 'g'), `ข้อ ${newEng}.`)
+          .replace(new RegExp(`ข้อ\\s*${oldEng}\\s*ถูก`, 'g'), `ข้อ ${newEng} ถูก`)
+      }
     }
   }
 

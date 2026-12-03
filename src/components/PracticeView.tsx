@@ -30,7 +30,7 @@ type Step =
   | 'select_subject_topic'
   | 'configure'
 
-const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-teaching', 'kb-law'])
+const READY_SUBJECTS = new Set(['kb-major', 'ka-analysis', 'ka-english', 'ka-civil', 'kb-teaching', 'kb-law'])
 
 // Topics directly from สารบัญวิชาเอก.md
 export const MAJOR_SYLLABUS_TOPICS: Record<string, string[]> = {
@@ -84,15 +84,17 @@ export const MAJOR_SYLLABUS_TOPICS: Record<string, string[]> = {
 export function isMatchingTopic(qTopic?: string, targetTopic?: string): boolean {
   if (!qTopic || !targetTopic) return false
   if (qTopic === targetTopic) return true
-  // Match prefix before dash/hyphen or parenthesis, e.g. "2. แรงในชีวิตประจำวัน"
-  const qClean = qTopic.split(/[-–(]/)[0].trim()
-  const targetClean = targetTopic.split(/[-–(]/)[0].trim()
-  if (qClean && targetClean && qClean === targetClean) return true
 
-  // Match by number prefix e.g. "2." or "3.1" (must distinguish 3.1 vs 3.2)
+  // Fuzzy prefix/number matching only for numbered syllabus topics (e.g. "2. แรงในชีวิตประจำวัน (...)")
   const qNum = qTopic.match(/^(\d+\.\d+|\d+\.)/)?.[1]
   const targetNum = targetTopic.match(/^(\d+\.\d+|\d+\.)/)?.[1]
   if (qNum && targetNum && qNum === targetNum) return true
+
+  if (qNum && targetNum) {
+    const qClean = qTopic.split(/[-–(]/)[0].trim()
+    const targetClean = targetTopic.split(/[-–(]/)[0].trim()
+    if (qClean && targetClean && qClean === targetClean) return true
+  }
 
   return false
 }
@@ -184,7 +186,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
           // Locked subjects (only sample questions)
           const targetName = subjList.find((s) => s.id === initialSubjectId)?.name || 'นี้'
           alert(
-            `🔒 หมวดวิชา "${targetName}" ยังไม่พร้อมใช้งานสำหรับการฝึกจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ ระบบได้เปิด "วิชาเอก (วิทยาศาสตร์)" ให้แทน หรือเลือกฝึก "ข้าราชการที่ดี" และ "กฎหมายการศึกษาฯ" ได้เลยครับ`
+            `🔒 หมวดวิชา "${targetName}" ยังไม่พร้อมใช้งานสำหรับการฝึกจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ ระบบได้เปิด "วิชาเอก (วิทยาศาสตร์)" ให้แทน หรือเลือกฝึกภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน" และ "กฎหมายการศึกษาฯ" ได้เลยครับ`
           )
           setSelectedSubjectId('kb-major')
           setCurrentStep('select_major_discipline')
@@ -489,12 +491,14 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         <div className="p-3.5 rounded-2xl bg-amber-50/90 border border-amber-200/80 text-amber-900 flex items-start gap-2.5 text-xs shadow-xs">
           <span className="text-base shrink-0">💡</span>
           <div className="leading-relaxed">
-            <span className="font-bold">สถานะความพร้อม:</span> เปิดให้ฝึกทำจริงแล้ว 4 หมวด ได้แก่{' '}
+            <span className="font-bold">สถานะความพร้อม:</span> เปิดให้ฝึกทำจริงแล้ว 6 หมวด (ภาค ก ครบทั้ง 3 วิชา + ภาค ข 3 วิชา) ได้แก่{' '}
+            <span className="font-bold text-indigo-800">ภาค ก1 การคิดวิเคราะห์ (ไทย + คณิต)</span>,{' '}
+            <span className="font-bold text-rose-800">ภาค ก2 ภาษาอังกฤษ</span>,{' '}
             <span className="font-bold text-blue-800">ภาค ก3 ข้าราชการที่ดี</span>,{' '}
-            <span className="font-bold text-teal-800">ภาค ข1 การจัดการเรียนการสอน (12 บท)</span>,{' '}
+            <span className="font-bold text-teal-800">ภาค ข1 การจัดการเรียนการสอน</span>,{' '}
             <span className="font-bold text-emerald-800">ภาค ข3 กฎหมายการศึกษาฯ</span> และ{' '}
             <span className="font-bold text-purple-800">วิชาเอก วิทยาศาสตร์</span>{' '}
-            ส่วนหมวดอื่นอยู่ระหว่างจัดทำ (<span className="font-semibold text-amber-700">เร็วๆ นี้</span>)
+            ส่วนอีก 2 หมวดอยู่ระหว่างจัดทำ (<span className="font-semibold text-amber-700">เร็วๆ นี้</span>)
           </div>
         </div>
 
@@ -573,7 +577,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             type="button"
             onClick={() => {
               alert(
-                '🔒 ขณะนี้หมวดวิชาอื่นๆ ยังอยู่ในช่วงจัดเตรียมข้อสอบฉบับเต็ม (มีเพียงตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "วิชาเอก (วิทยาศาสตร์)" ซึ่งมีข้อสอบครบถ้วนกว่า 1,350 ข้อพร้อมฝึกทำจริงแล้วครับ'
+                '🔒 ขณะนี้ยังมีอีก 2 หมวดวิชา (แนวการปฏิรูปการศึกษา, ความรอบรู้ทั่วไป) ที่อยู่ระหว่างจัดทำข้อสอบฉบับเต็ม\n\n✨ แนะนำให้เลือกฝึกจาก 6 หมวดที่พร้อมใช้งานแล้ว ได้แก่ ภาค ก ครบทั้ง 3 วิชา (การคิดวิเคราะห์, ภาษาอังกฤษ, ข้าราชการที่ดี) รวมถึง การจัดการเรียนการสอน, กฎหมายการศึกษาฯ และวิชาเอก (วิทยาศาสตร์) ครับ'
               )
             }}
             className="w-full p-4 rounded-3xl bg-slate-100 border border-slate-200/80 text-slate-600 shadow-xs flex items-center justify-between opacity-80 hover:opacity-100 transition-all active:scale-[0.98]"
@@ -622,7 +626,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     setCurrentStep('select_subject_topic')
                   } else {
                     alert(
-                      `🔒 หมวดวิชา "${s.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึก "ข้าราชการที่ดี", "กฎหมายการศึกษาฯ" หรือ "วิชาเอก (วิทยาศาสตร์)" ที่พร้อมฝึกจริงแล้วครับ!`
+                      `🔒 หมวดวิชา "${s.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึกภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน", "กฎหมายการศึกษาฯ" หรือ "วิชาเอก (วิทยาศาสตร์)" ที่พร้อมฝึกจริงแล้วครับ!`
                     )
                   }
                 }}
@@ -988,7 +992,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
     }
     const allTopics = Array.from(topicCountsMap.entries()).sort(([a], [b]) => {
       const rank = (name: string) =>
-        name.startsWith('ข้อสอบเสมือนจริง')
+        name.startsWith('ข้อสอบเสมือนจริง') || name.startsWith('ตะลุยข้อสอบ')
           ? 0
           : name.startsWith('แนวข้อสอบ') || isNumberedChapter(name)
           ? 1
@@ -1060,7 +1064,8 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         {/* Individual exam sets & topics */}
         <div className="flex flex-col gap-2">
           {allTopics.map(([topicName, count], idx) => {
-            const isMockSet = topicName.startsWith('ข้อสอบเสมือนจริง')
+            const isMockSet =
+              topicName.startsWith('ข้อสอบเสมือนจริง') || topicName.startsWith('ตะลุยข้อสอบ')
             const isTutorSet = topicName.startsWith('แนวข้อสอบ') || isNumberedChapter(topicName)
             return (
               <button
@@ -1098,13 +1103,19 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     </span>
                     {isMockSet && (
                       <span className="text-[10px] text-indigo-600 font-medium">
-                        ข้อสอบเสมือนจริง ปี 2569 • ทำครบชุดตามลำดับ
+                        ข้อสอบเสมือนจริง / ตะลุยข้อสอบ ปี 2569 • ทำครบชุดตามลำดับ
                       </span>
                     )}
                     {isTutorSet && (
                       <span className="text-[10px] text-blue-600 font-medium">
                         {selectedSubjectId === 'kb-teaching'
                           ? 'แนวข้อสอบชีทติว ข1 มาตรฐานการสอน • พร้อมเฉลยละเอียด'
+                          : selectedSubjectId === 'ka-english'
+                          ? 'แนวข้อสอบชีทติว ก2 ภาษาอังกฤษ ครูทิพย์ • พร้อมเฉลยและคำแปลภาษาไทย'
+                          : selectedSubjectId === 'ka-analysis'
+                          ? topicName.includes('คณิต')
+                            ? 'แนวข้อสอบชีทติว ก1.2-1.3 คณิต-เหตุผล • พร้อมวิธีทำละเอียด'
+                            : 'แนวข้อสอบชีทติว ก1 ภาษาไทย • พร้อมเฉลยและคำอธิบาย'
                           : 'แนวข้อสอบชีทติว ก3 • แยกตาม พ.ร.บ. พร้อมเฉลยละเอียด'}
                       </span>
                     )}

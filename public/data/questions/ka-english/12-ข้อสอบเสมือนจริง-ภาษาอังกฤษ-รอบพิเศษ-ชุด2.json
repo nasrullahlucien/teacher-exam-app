@@ -1,0 +1,752 @@
+[
+  {
+    "id": "ka-english-spec2026-s2-001",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "I really enjoy ______ new people when I travel.",
+    "choices": [
+      "meet",
+      "to meet",
+      "meeting",
+      "met"
+    ],
+    "answer": 2,
+    "explanation": "คำกริยา enjoy (สนุก/เพลิดเพลินกับ) ต้องตามด้วยคำกริยาเติม -ing (Gerund) จึงใช้ meeting (พบปะ) เพื่อหมายถึง 'ฉันสนุกกับการพบปะผู้คนใหม่ ๆ เวลาเดินทาง'",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-002",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "My teacher encouraged me ______ for the scholarship.",
+    "choices": [
+      "apply",
+      "applying",
+      "to apply",
+      "applied"
+    ],
+    "answer": 2,
+    "explanation": "โครงสร้าง encourage + กรรม + to + V.inf (ส่งเสริม/สนับสนุนให้ใครทำอะไร) ดังนั้นหลัง encouraged me จึงต้องตามด้วย to apply (สมัครขอรับทุนการศึกษา scholarship)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-003",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The manager asked me ______ the report by Monday.",
+    "choices": [
+      "finish",
+      "finishing",
+      "to finish",
+      "finished"
+    ],
+    "answer": 2,
+    "explanation": "โครงสร้าง ask + กรรม + to + V.inf (ขอให้/สั่งให้ใครทำอะไร) ดังนั้นหลัง asked me จึงต้องตามด้วย to finish (ทำรายงานให้เสร็จ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-004",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The teacher told us ______ our mobile phones during the examination.",
+    "choices": [
+      "not use",
+      "not using",
+      "not to use",
+      "don't use"
+    ],
+    "answer": 2,
+    "explanation": "โครงสร้าง tell + กรรม + not to + V.inf (บอก/สั่งไม่ให้ใครทำอะไร) จึงใช้ not to use (ไม่ให้ใช้โทรศัพท์มือถือระหว่างสอบ examination)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-005",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "My new apartment is not ______ my previous one.",
+    "choices": [
+      "as spacious as",
+      "more spacious a",
+      "so spacious than",
+      "the most spacious as"
+    ],
+    "answer": 0,
+    "explanation": "การเปรียบเทียบขั้นเท่ากันในประโยคปฏิเสธใช้โครงสร้าง not as + adjective + as (ไม่...เท่ากับ) จึงเลือก as spacious as ซึ่งแปลว่า 'อพาร์ตเมนต์ใหม่ไม่กว้างขวางเท่าที่เดิม'",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-006",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The students were excited ______ they had never visited a science museum before.",
+    "choices": [
+      "although",
+      "because",
+      "despite",
+      "unless"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคหลังบอกเหตุผลว่าทำไมนักเรียนจึงตื่นเต้น (excited) คือเพราะไม่เคยไปพิพิธภัณฑ์วิทยาศาสตร์มาก่อน จึงใช้คำเชื่อม because (เพราะว่า) ส่วน although แปลว่า แม้ว่า, despite ตามด้วยนาม/V.ing และ unless แปลว่า เว้นแต่",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-007",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "________ very tired, he continued working until midnight.",
+    "choices": [
+      "Although",
+      "Because",
+      "Despite",
+      "Unless"
+    ],
+    "answer": 0,
+    "explanation": "Although (แม้ว่า) เป็นคำสันธานที่สามารถละประธานและกริยา verb to be ได้ในอนุประโยค (ลดรูปจาก Although he was very tired) ส่วน Despite เป็นคำบุพบทต้องตามด้วยคำนามหรือกริยาเติม -ing (เช่น being very tired) ไม่สามารถตามด้วยคำคุณศัพท์โดยตรงได้",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-008",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "When I was a child, I ______ play outside with my friends every evening.",
+    "choices": [
+      "use to",
+      "used to",
+      "was used to",
+      "am used to"
+    ],
+    "answer": 1,
+    "explanation": "used to + V.inf ใช้บอกนิสัยหรือสิ่งที่เคยทำเป็นประจำในอดีตแต่ปัจจุบันไม่ได้ทำแล้ว (เคยเล่นข้างนอกกับเพื่อนทุกเย็น) ส่วน be used to ต้องตามด้วยคำนามหรือ V.ing ซึ่งแปลว่าคุ้นเคยกับ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-009",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "I haven't finished my assignment ______, but I expect to complete it tonight.",
+    "choices": [
+      "already",
+      "still",
+      "yet",
+      "ever"
+    ],
+    "answer": 2,
+    "explanation": "yet (ยัง) นิยมวางไว้ท้ายประโยคปฏิเสธหรือประโยคคำถามใน Present Perfect เพื่อบอกว่า 'ยังไม่เสร็จ' ส่วน already มักใช้ในประโยคบอกเล่าและอยู่หน้ากริยาหลักหรือท้ายประโยคบอกเล่า",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-010",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "If she had studied harder, she ______ the examination.",
+    "choices": [
+      "will pass",
+      "would pass",
+      "had passed",
+      "would have passed"
+    ],
+    "answer": 3,
+    "explanation": "เป็นประโยคเงื่อนไขแบบที่ 3 (Third Conditional) กล่าวถึงเหตุการณ์สมมติในอดีตที่ไม่ได้เกิดขึ้นจริง โครงสร้างคือ If + S + had + V.3, S + would have + V.3 จึงเลือก would have passed (คงจะสอบผ่านไปแล้ว)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-011",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Neither my brother nor my sister ______ interested in playing football.",
+    "choices": [
+      "are",
+      "is",
+      "have",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "โครงสร้าง Neither ... nor ... ให้ผันคำกริยาตามประธานตัวหลังซึ่งใกล้กริยามากที่สุด ในที่นี้คือ my sister (เอกพจน์) และใช้คู่กับ interested in (สนใจใน) จึงต้องใช้ is",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-012",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "You have already submitted your application, ______?",
+    "choices": [
+      "haven't you",
+      "didn't you",
+      "don't you",
+      "aren't you"
+    ],
+    "answer": 0,
+    "explanation": "Question Tag สำหรับประโยคบอกเล่าที่ใช้ Present Perfect (have + V.3) ให้ดึงกริยาช่วย have มาทำเป็นรูปปฏิเสธและตามด้วยประธานของประโยค จึงเป็น haven't you",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-013",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Let's take a short break before continuing the lesson, ______?",
+    "choices": [
+      "will we",
+      "shall we",
+      "don't we",
+      "aren't we"
+    ],
+    "answer": 1,
+    "explanation": "Question Tag สำหรับประโยคชักชวนที่ขึ้นต้นด้วย Let's (Let us) จะใช้ shall we เสมอ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-014",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Several important documents ______ during the office renovation last week.",
+    "choices": [
+      "were lost",
+      "have lost",
+      "had been losing",
+      "are losing"
+    ],
+    "answer": 0,
+    "explanation": "ประธาน Several important documents (เอกสารสำคัญหลายฉบับ) เป็นพหูพจน์และถูกกระทำ (Passive Voice) ร่วมกับคำบอกเวลาในอดีต last week จึงต้องใช้ Past Simple Passive คือ were lost (สูญหายไป)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-015",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "She asked me where ______.",
+    "choices": [
+      "did I live",
+      "do I live",
+      "I lived",
+      "was I living"
+    ],
+    "answer": 2,
+    "explanation": "เป็นคำถามทางอ้อม (Indirect Question / Reported Speech) หลังคำว่า where ต้องเรียงประโยคแบบบอกเล่า (ประธาน + กริยา) และเปลี่ยนเป็นรูปอดีตให้สอดคล้องกับ asked จึงใช้ I lived",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-016",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Air pollution can have a serious ________ on people's health.",
+    "choices": [
+      "method",
+      "tradition",
+      "impact",
+      "source"
+    ],
+    "answer": 2,
+    "explanation": "have an impact on หมายถึง 'ส่งผลกระทบต่อ' ประโยคนี้แปลว่า มลพิษทางอากาศสามารถส่งผลกระทบอย่างรุนแรงต่อสุขภาพของผู้คน ส่วน method (วิธีการ), tradition (ประเพณี), source (แหล่งที่มา)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-017",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The teacher asked students to ________ the two pictures and find three differences.",
+    "choices": [
+      "support",
+      "maintain",
+      "recognize",
+      "compare"
+    ],
+    "answer": 3,
+    "explanation": "compare แปลว่า 'เปรียบเทียบ' ซึ่งสอดคล้องกับบริบทการเปรียบเทียบภาพสองภาพเพื่อหาความแตกต่าง 3 จุด (differences) ส่วน support (สนับสนุน), maintain (รักษาไว้), recognize (จดจำ/ตระหนัก)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-018",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The police are still trying to ________ the cause of the accident.",
+    "choices": [
+      "reduce",
+      "identify",
+      "contribute",
+      "achieve"
+    ],
+    "answer": 1,
+    "explanation": "identify แปลว่า 'ระบุ/หาสาเหตุ' ตำรวจยังคงพยายามระบุสาเหตุของอุบัติเหตุ ส่วน reduce (ลด), contribute (มีส่วนร่วม), achieve (บรรลุผล)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-019",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The number of students at the school has ________ from 800 to 600 this year.",
+    "choices": [
+      "decreased",
+      "expanded",
+      "improved",
+      "developed"
+    ],
+    "answer": 0,
+    "explanation": "decreased แปลว่า 'ลดลง' ซึ่งตรงกับตัวเลขนักเรียนที่ลดลงจาก 800 คนเหลือ 600 คน ส่วน expanded (ขยายตัว), improved (ดีขึ้น), developed (พัฒนา)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-020",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The company wants to ________ its business by opening five new stores next year.",
+    "choices": [
+      "prevent",
+      "examine",
+      "expand",
+      "respond"
+    ],
+    "answer": 2,
+    "explanation": "expand แปลว่า 'ขยาย' บริษัทต้องการขยายธุรกิจโดยเปิดสาขาใหม่ 5 แห่งในปีหน้า ส่วน prevent (ป้องกัน), examine (ตรวจสอบ), respond (ตอบสนอง)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-021",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The doctor told him to ________ the amount of sugar he eats every day.",
+    "choices": [
+      "generate",
+      "establish",
+      "obtain",
+      "reduce"
+    ],
+    "answer": 3,
+    "explanation": "reduce แปลว่า 'ลดลง' หมอบอกให้เขาลดปริมาณน้ำตาลที่รับประทานในแต่ละวัน ส่วน generate (สร้าง/ผลิต), establish (ก่อตั้ง), obtain (ได้รับ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-022",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Learning a new language requires time, patience, and regular ________.",
+    "choices": [
+      "practice",
+      "investment",
+      "conservation",
+      "consumption"
+    ],
+    "answer": 0,
+    "explanation": "practice แปลว่า 'การฝึกฝน' การเรียนภาษาใหม่ต้องอาศัยเวลา ความอดทน และการฝึกฝนอย่างสม่ำเสมอ ส่วน investment (การลงทุน), conservation (การอนุรักษ์), consumption (การบริโภค)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-023",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The teacher asked students to use information from reliable ________ when writing their reports.",
+    "choices": [
+      "sources",
+      "attitudes",
+      "consequences",
+      "perspectives"
+    ],
+    "answer": 0,
+    "explanation": "reliable sources แปลว่า 'แหล่งข้อมูลที่น่าเชื่อถือ' ครูให้นักเรียนใช้ข้อมูลจากแหล่งที่น่าเชื่อถือในการเขียนรายงาน ส่วน attitudes (ทัศนคติ), consequences (ผลที่ตามมา), perspectives (มุมมอง)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-024",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The new bus service is more ________ because passengers can now travel to work in less time.",
+    "choices": [
+      "complex",
+      "efficient",
+      "significant",
+      "widespread"
+    ],
+    "answer": 1,
+    "explanation": "efficient แปลว่า 'มีประสิทธิภาพ' เพราะผู้โดยสารสามารถเดินทางไปทำงานได้ในเวลาน้อยลง ส่วน complex (ซับซ้อน), significant (สำคัญ), widespread (แพร่หลาย)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-025",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Students must learn how to ________ between facts and opinions when reading news articles.",
+    "choices": [
+      "contribute",
+      "demonstrate",
+      "distinguish",
+      "implement"
+    ],
+    "answer": 2,
+    "explanation": "distinguish between A and B แปลว่า 'แยกแยะความแตกต่างระหว่าง A กับ B' นักเรียนต้องเรียนรู้วิธีแยกแยะระหว่างข้อเท็จจริง (facts) และความคิดเห็น (opinions) ส่วน contribute (มีส่วนร่วม), demonstrate (สาธิต/แสดงให้เห็น), implement (นำไปปฏิบัติ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-026",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "The new shopping mall offers ________ activities for visitors, including shopping, dining, and watching movies.",
+    "choices": [
+      "various",
+      "specific",
+      "primary",
+      "accurate"
+    ],
+    "answer": 0,
+    "explanation": "various แปลว่า 'หลากหลาย' ห้างสรรพสินค้าแห่งใหม่มีกิจกรรมหลากหลายสำหรับผู้มาเยือน เช่น ช็อปปิ้ง รับประทานอาหาร และดูหนัง ส่วน specific (เฉพาะเจาะจง), primary (หลัก/ขั้นต้น), accurate (แม่นยำ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-027",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Drinking enough water is ________ for keeping your body healthy, especially during hot weather.",
+    "choices": [
+      "available",
+      "financial",
+      "various",
+      "essential"
+    ],
+    "answer": 3,
+    "explanation": "essential แปลว่า 'จำเป็น/สำคัญอย่างยิ่ง' การดื่มน้ำให้เพียงพอเป็นสิ่งจำเป็นต่อการรักษาสุขภาพร่างกายให้แข็งแรง ส่วน available (มีอยู่/ว่าง), financial (ทางการเงิน), various (หลากหลาย)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-028",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: Your friend looks upset because she has lost her wallet. You say, \"____________.\"",
+    "choices": [
+      "You should buy a more expensive wallet.",
+      "I don't think you need a wallet anymore.",
+      "You must be excited about losing it.",
+      "That's terrible! Have you checked where you last used it?"
+    ],
+    "answer": 3,
+    "explanation": "เมื่อเพื่อนเสียใจ (upset) เพราะทำกระเป๋าสตางค์หาย (lost her wallet) ควรแสดงความเห็นอกเห็นใจและแนะนำวิธีช่วยแก้ปัญหาอย่างเหมาะสมว่า That's terrible! Have you checked where you last used it? (แย่จังเลย! ลองเช็กดูหรือยังว่าใช้ครั้งสุดท้ายที่ไหน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-029",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: You are staying at a hotel, but the air conditioner in your room isn't working. You call the reception and say, \"____________.\"",
+    "choices": [
+      "I'd like to book another room for next month.",
+      "Could you send someone to take a look at the air conditioner?",
+      "Can you tell me what time breakfast is served?",
+      "I'd like to know if the hotel has a swimming pool."
+    ],
+    "answer": 1,
+    "explanation": "เมื่อเครื่องปรับอากาศในห้องพักโรงแรมไม่ทำงาน (isn't working) การโทรแจ้งแผนกต้อนรับที่เหมาะสมที่สุดคือ Could you send someone to take a look at the air conditioner? (ช่วยส่งคนมาดูเครื่องปรับอากาศหน่อยได้ไหมครับ/คะ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-030",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: Your friend asks for your opinion about a movie, but you didn't enjoy it very much. You say, \"____________.\"",
+    "choices": [
+      "You shouldn't watch movies like that.",
+      "I haven't watched any movies recently.",
+      "It wasn't really my kind of movie, to be honest.",
+      "Everyone who watched it must have loved it."
+    ],
+    "answer": 2,
+    "explanation": "โจทย์ระบุว่าเพื่อนถามความเห็นเกี่ยวกับภาพยนตร์ แต่คุณไม่ได้ชอบมันมากนัก คำตอบที่สุภาพและตรงสถานการณ์ที่สุดคือ \"It wasn't really my kind of movie, to be honest.\" (พูดตามตรง มันไม่ใช่หนังแนวของฉันเท่าไร) โดยสำนวน \"not one's kind of...\" แปลว่า ไม่ใช่แนวที่ชอบ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-031",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: You are at a train station and want to know whether the train to the airport has already left. You ask a staff member, \"____________.\"",
+    "choices": [
+      "Has the train to the airport departed yet?",
+      "How much does a taxi to the airport cost?",
+      "Where can I collect my luggage?",
+      "Is there a restaurant near the airport?"
+    ],
+    "answer": 0,
+    "explanation": "คุณอยู่ที่สถานีรถไฟและต้องการทราบว่ารถไฟไปสนามบินออกไปแล้วหรือยัง จึงควรถามเจ้าหน้าที่ว่า \"Has the train to the airport departed yet?\" (รถไฟไปสนามบินออกเดินทางหรือยัง) โดยคำว่า \"depart\" แปลว่า ออกเดินทาง และ \"collect luggage\" แปลว่า รับสัมภาระ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-032",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Situation: Your teacher asks you to submit an assignment tomorrow, but you need more time to finish it. You say, \"____________.\"",
+    "choices": [
+      "I don't think this assignment is important.",
+      "You should give us less homework next time.",
+      "I won't submit it because I'm too busy.",
+      "Would it be possible to have an extra day to complete it?"
+    ],
+    "answer": 3,
+    "explanation": "คุณครูสั่งให้ส่งงานพรุ่งนี้ แต่คุณต้องการเวลาเพิ่มเพื่อทำให้งานเสร็จ ประโยคขออนุญาตที่สุภาพและเหมาะสมที่สุดคือ \"Would it be possible to have an extra day to complete it?\" (เป็นไปได้ไหมที่จะขอเวลาเพิ่มอีกหนึ่งวันเพื่อทำงานนี้ให้เสร็จ) โดย \"an extra day\" แปลว่า เวลาเพิ่มอีกหนึ่งวัน และ \"submit an assignment\" แปลว่า ส่งงาน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-033",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "At the Airport\nA: Excuse me, my suitcase hasn't arrived at the baggage claim area.\nB: ______________.",
+    "choices": [
+      "You should arrive at least two hours before departure.",
+      "Your boarding gate is at the end of the hallway.",
+      "The flight is expected to arrive on time.",
+      "I'm sorry to hear that. Could you describe your suitcase?"
+    ],
+    "answer": 3,
+    "explanation": "ผู้โดยสาร (A) แจ้งว่ากระเป๋าเดินทางยังมาไม่ถึงบริเวณรับกระเป๋า (baggage claim area) เจ้าหน้าที่ (B) จึงควรแสดงความเสียใจและขอให้ช่วยอธิบายลักษณะกระเป๋าเพื่อติดตามหาว่า \"I'm sorry to hear that. Could you describe your suitcase?\" (เสียใจด้วยนะครับ/คะ ช่วยอธิบายลักษณะกระเป๋าเดินทางของคุณหน่อยได้ไหม) โดย \"boarding gate\" แปลว่า ประตูขึ้นเครื่อง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-034",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "At School\nA: I'm having trouble understanding this assignment. Could you explain it again?\nB: ______________.",
+    "choices": [
+      "Of course. Which part are you having difficulty with?",
+      "I'm afraid the deadline was yesterday.",
+      "You should submit your work before Friday.",
+      "I think your assignment was very well written."
+    ],
+    "answer": 0,
+    "explanation": "A บอกว่ามีปัญหาในการทำความเข้าใจงานที่ได้รับมอบหมายและขอให้ช่วยอธิบายอีกครั้ง B จึงควรตอบรับและถามเจาะจงว่าติดปัญหาส่วนไหนว่า \"Of course. Which part are you having difficulty with?\" (ได้เลย มีปัญหาตรงส่วนไหนล่ะ) โดย \"have difficulty with...\" แปลว่า มีปัญหาหรือทำได้ยากในเรื่อง...",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-035",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "At a Job Interview\nA: Could you tell me why you're interested in working for our company?\nB: ______________.",
+    "choices": [
+      "I'd like to know how many days off I can take.",
+      "I haven't received my salary yet.",
+      "I admire your company's work and believe I can contribute to the team.",
+      "I think the office is quite far from my home."
+    ],
+    "answer": 2,
+    "explanation": "ในการสัมภาษณ์งาน เมื่อผู้สัมภาษณ์ถามเหตุผลที่สนใจทำงานกับบริษัท คำตอบที่เหมาะสมและแสดงความตั้งใจคือ \"I admire your company's work and believe I can contribute to the team.\" (ฉันชื่นชมผลงานของบริษัทคุณและเชื่อว่าสามารถมีส่วนช่วยทีมได้) โดย \"admire\" แปลว่า ชื่นชม และ \"contribute to\" แปลว่า มีส่วนร่วม/สร้างประโยชน์ให้",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-036",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Talking to a Friend\nA: I've been feeling really stressed about my final exams lately.\nB: ______________.",
+    "choices": [
+      "Congratulations! You must be very proud of yourself.",
+      "That sounds tough. Have you tried taking short breaks while studying?",
+      "I didn't know you had already passed all your exams.",
+      "You should celebrate your success with your family."
+    ],
+    "answer": 1,
+    "explanation": "A บอกว่าช่วงนี้รู้สึกเครียดเรื่องการสอบปลายภาคมาก เพื่อน B จึงควรแสดงความเห็นใจและแนะนำวิธีคลายเครียดว่า \"That sounds tough. Have you tried taking short breaks while studying?\" (ฟังดูหนักหนาเลยนะ ลองพักเบรกสั้นๆ ระหว่างอ่านหนังสือดูหรือยัง) โดย \"take short breaks\" แปลว่า พักเบรกสั้นๆ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-037",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Making an Appointment\nA: Hello, I'd like to make an appointment with Dr. Smith for next Monday.\nB: ______________.",
+    "choices": [
+      "I'm sorry, but your prescription has expired.",
+      "Certainly. Would you prefer morning or afternoon?",
+      "You should take this medicine twice a day.",
+      "The doctor has been working here for ten years."
+    ],
+    "answer": 1,
+    "explanation": "A ติดต่อขอนัดหมายพบคุณหมอสมิธในวันจันทร์หน้า เจ้าหน้าที่ B จึงตอบรับและถามช่วงเวลาที่สะดวกเป็นเช้าหรือบ่ายว่า \"Certainly. Would you prefer morning or afternoon?\" (ได้ครับ/ค่ะ สะดวกเป็นช่วงเช้าหรือช่วงบ่ายดี) โดย \"make an appointment\" แปลว่า ทำการนัดหมาย และ \"prescription\" แปลว่า ใบสั่งยา",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-038",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Sign: Yellow triangular warning sign with a black border showing a black figure slipping backward on wavy lines (Slippery floor warning).]\n\nWhat should you do when you see this sign?",
+    "choices": [
+      "Avoid walking because the floor may be slippery.",
+      "Take off your shoes before entering.",
+      "Walk quickly to avoid danger.",
+      "Stay away because the floor is too hot."
+    ],
+    "answer": 0,
+    "explanation": "ป้ายเตือนรูปสามเหลี่ยมสีเหลืองขอบดำที่มีภาพคนกำลังลื่นหงายหลังบนพื้นผิวที่เป็นคลื่น หมายถึง \"ระวังพื้นลื่น\" (Caution: Slippery floor) ดังนั้นเมื่อเห็นป้ายนี้ควรหลีกเลี่ยงการเดินบริเวณดังกล่าวเพราะพื้นอาจลื่นได้ คำตอบที่ถูกต้องคือข้อ A (Avoid walking because the floor may be slippery.) ส่วนข้อ B (ถอดรองเท้าก่อนเข้า), ข้อ C (เดินเร็ว ๆ เพื่อเลี่ยงอันตราย) และข้อ D (พื้นร้อนเกินไป) ไม่ตรงกับความหมายของป้าย",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-039",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Sign: Red square safety sign showing a white fire extinguisher icon next to white flames.]\n\nWhat does this sign indicate?",
+    "choices": [
+      "A place where fires are not allowed",
+      "A location of fire safety equipment",
+      "An area where people can start fires",
+      "An emergency meeting point"
+    ],
+    "answer": 1,
+    "explanation": "ป้ายสี่เหลี่ยมสีแดงที่มีสัญลักษณ์ถังดับเพลิงสีขาวอยู่ข้างเปลวไฟ เป็นป้ายความปลอดภัยที่ใช้บอกตำแหน่งของอุปกรณ์ดับเพลิงหรืออุปกรณ์ความปลอดภัยด้านอัคคีภัย ดังนั้นคำตอบที่ถูกต้องคือข้อ B (A location of fire safety equipment) ส่วนข้อ A (สถานที่ห้ามก่อไฟ), ข้อ C (พื้นที่ที่สามารถก่อไฟได้) และข้อ D (จุดรวมพลฉุกเฉิน) ไม่ถูกต้อง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-040",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Sign: Circular prohibition sign with a red border and a red diagonal slash across a black silhouette of a dog on a leash.]\n\nWhat does this sign tell visitors?",
+    "choices": [
+      "Dogs must be kept on a leash.",
+      "Dogs are not allowed in this area.",
+      "Only small dogs are allowed here.",
+      "Visitors must be careful of dangerous dogs."
+    ],
+    "answer": 1,
+    "explanation": "ป้ายวงกลมสีขาวขอบแดงที่มีเส้นทแยงสีแดงขีดทับรูปสุนัขจูงสายจูง เป็นป้ายห้าม (Prohibition sign) ซึ่งหมายถึง \"ห้ามนำสุนัขเข้าบริเวณนี้\" ดังนั้นคำตอบที่ถูกต้องคือข้อ B (Dogs are not allowed in this area.) ส่วนข้อ A (ต้องใส่สายจูงสุนัข), ข้อ C (อนุญาตเฉพาะสุนัขตัวเล็ก) และข้อ D (ระวังสุนัขอันตราย) ไม่ตรงกับความหมายของป้ายห้าม",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-041",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Product Graphic: GreenFields NATURAL FOODS — HONEY NUT GRANOLA]\nCrunchy oats, nuts and seeds for a healthier you.\nBadges: HIGH IN FIBRE | SOURCE OF PROTEIN | NO ARTIFICIAL COLOURS | NO ARTIFICIAL FLAVOURS\n\nINGREDIENTS:\nWhole grain oats (55%), honey (12%), almonds (10%), pumpkin seeds (8%), sunflower seeds (8%), dried cranberries (5%), coconut flakes (2%).\nAllergens: Contains nuts. May contain traces of peanuts, milk and soy.\n\nSTORAGE:\nKeep in a cool, dry place.\nOnce opened, reseal tightly and consume within 4 weeks.\n\nBEST BEFORE: 15 MAR 2026 | L3247B\n\nNUTRITION INFORMATION\nServing size: 40 g (about 1/2 cup) | Servings per pack: 8\n- Energy: Per 40 g: 760 kJ | Per 100 g: 1,900 kJ\n- Protein: Per 40 g: 6 g | Per 100 g: 15 g\n- Fat: Per 40 g: 10 g | Per 100 g: 25 g\n - Saturated fat: Per 40 g: 1.5 g | Per 100 g: 3.8 g\n- Carbohydrate: Per 40 g: 20 g | Per 100 g: 50 g\n - Sugars: Per 40 g: 8 g | Per 100 g: 20 g\n- Fibre: Per 40 g: 4 g | Per 100 g: 10 g\n- Sodium: Per 40 g: 40 mg | Per 100 g: 100 mg\n\nFooter: A SMALL STEP FOR A GREENER PLANET | PLEASE RECYCLE\n\nHow much protein is there in one serving (40 g) of this granola?",
+    "choices": [
+      "1.5 g",
+      "6 g",
+      "8 g",
+      "20 g"
+    ],
+    "answer": 1,
+    "explanation": "จากตารางข้อมูลโภชนาการ (NUTRITION INFORMATION) ระบุว่าขนาดหนึ่งหน่วยบริโภค (Serving size) คือ 40 g (about 1/2 cup) และในคอลัมน์ Per 40 g แถว Protein (โปรตีน) ระบุปริมาณไว้ 6 g (ส่วน 1.5 g คือ Saturated fat, 8 g คือ Sugars และ 20 g คือ Carbohydrate) ดังนั้นคำตอบที่ถูกต้องคือข้อ B (6 g)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-042",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Product Graphic: GreenFields NATURAL FOODS — HONEY NUT GRANOLA]\nCrunchy oats, nuts and seeds for a healthier you.\nBadges: HIGH IN FIBRE | SOURCE OF PROTEIN | NO ARTIFICIAL COLOURS | NO ARTIFICIAL FLAVOURS\n\nINGREDIENTS:\nWhole grain oats (55%), honey (12%), almonds (10%), pumpkin seeds (8%), sunflower seeds (8%), dried cranberries (5%), coconut flakes (2%).\nAllergens: Contains nuts. May contain traces of peanuts, milk and soy.\n\nSTORAGE:\nKeep in a cool, dry place.\nOnce opened, reseal tightly and consume within 4 weeks.\n\nBEST BEFORE: 15 MAR 2026 | L3247B\n\nNUTRITION INFORMATION\nServing size: 40 g (about 1/2 cup) | Servings per pack: 8\n- Energy: Per 40 g: 760 kJ | Per 100 g: 1,900 kJ\n- Protein: Per 40 g: 6 g | Per 100 g: 15 g\n- Fat: Per 40 g: 10 g | Per 100 g: 25 g\n - Saturated fat: Per 40 g: 1.5 g | Per 100 g: 3.8 g\n- Carbohydrate: Per 40 g: 20 g | Per 100 g: 50 g\n - Sugars: Per 40 g: 8 g | Per 100 g: 20 g\n- Fibre: Per 40 g: 4 g | Per 100 g: 10 g\n- Sodium: Per 40 g: 40 mg | Per 100 g: 100 mg\n\nFooter: A SMALL STEP FOR A GREENER PLANET | PLEASE RECYCLE\n\nWhat should you do after opening the pack?",
+    "choices": [
+      "Finish it within 4 days.",
+      "Keep it in the refrigerator.",
+      "Seal it tightly and eat it within 4 weeks.",
+      "Leave it at room temperature without a lid."
+    ],
+    "answer": 2,
+    "explanation": "ในหัวข้อการเก็บรักษา (STORAGE) บนบรรจุภัณฑ์ระบุว่า \"Keep in a cool, dry place. Once opened, reseal tightly and consume within 4 weeks.\" (เก็บในที่เย็นและแห้ง เมื่อเปิดซองแล้วให้ปิดปากซองให้สนิทและบริโภคให้หมดภายใน 4 สัปดาห์) ซึ่งตรงกับข้อ C (Seal it tightly and eat it within 4 weeks.) ส่วนข้อ A ผิดเพราะระบุ 4 days ไม่ใช่ 4 weeks, ข้อ B ไม่ได้ระบุให้แช่ตู้เย็น และข้อ D ขัดกับคำแนะนำที่ให้ปิดให้สนิท",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-043",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Product Graphic: GreenFields NATURAL FOODS — HONEY NUT GRANOLA]\nCrunchy oats, nuts and seeds for a healthier you.\nBadges: HIGH IN FIBRE | SOURCE OF PROTEIN | NO ARTIFICIAL COLOURS | NO ARTIFICIAL FLAVOURS\n\nINGREDIENTS:\nWhole grain oats (55%), honey (12%), almonds (10%), pumpkin seeds (8%), sunflower seeds (8%), dried cranberries (5%), coconut flakes (2%).\nAllergens: Contains nuts. May contain traces of peanuts, milk and soy.\n\nSTORAGE:\nKeep in a cool, dry place.\nOnce opened, reseal tightly and consume within 4 weeks.\n\nBEST BEFORE: 15 MAR 2026 | L3247B\n\nNUTRITION INFORMATION\nServing size: 40 g (about 1/2 cup) | Servings per pack: 8\n- Energy: Per 40 g: 760 kJ | Per 100 g: 1,900 kJ\n- Protein: Per 40 g: 6 g | Per 100 g: 15 g\n- Fat: Per 40 g: 10 g | Per 100 g: 25 g\n - Saturated fat: Per 40 g: 1.5 g | Per 100 g: 3.8 g\n- Carbohydrate: Per 40 g: 20 g | Per 100 g: 50 g\n - Sugars: Per 40 g: 8 g | Per 100 g: 20 g\n- Fibre: Per 40 g: 4 g | Per 100 g: 10 g\n- Sodium: Per 40 g: 40 mg | Per 100 g: 100 mg\n\nFooter: A SMALL STEP FOR A GREENER PLANET | PLEASE RECYCLE\n\nWhich of the following statements is TRUE about this product?",
+    "choices": [
+      "It contains no sugar.",
+      "It is suitable for people with nut allergies.",
+      "It contains artificial colours and flavours.",
+      "It may contain traces of milk and soy."
+    ],
+    "answer": 3,
+    "explanation": "จากข้อมูลสารก่อภูมิแพ้ (Allergens) ระบุไว้ว่า \"Contains nuts. May contain traces of peanuts, milk and soy.\" (มีส่วนประกอบของถั่ว และอาจมีร่องรอยของถั่วลิสง นม และถั่วเหลือง) จึงตรงกับข้อ D (It may contain traces of milk and soy.) ส่วนข้อ A ผิดเพราะมีน้ำตาล (Sugars 8 g ต่อ 40 g และมีน้ำผึ้ง 12%), ข้อ B ผิดเพราะมีถั่ว (Contains nuts) จึงไม่เหมาะสำหรับผู้แพ้ถั่ว และข้อ C ผิดเพราะบนซองระบุว่า NO ARTIFICIAL COLOURS และ NO ARTIFICIAL FLAVOURS",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-044",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Product Tag: TrailMate TRAVEL GEAR — DAYPACK 20L]\nLIGHTER JOURNEYS / BRIGHTER DAYS\nCOMPACT. DURABLE. READY FOR ADVENTURE.\n\nFeatures:\n- LIGHTWEIGHT: ONLY 450 g\n- WATER-RESISTANT: KEEPS YOUR BELONGINGS DRY\n- LAPTOP SLEEVE: FITS UP TO 15 INCHES\n- SIDE POCKETS: FOR WATER BOTTLE\n\nIDEAL FOR:\n- Day trips\n- City travel\n- Hiking\n- Everyday use\n\nCARE INSTRUCTIONS:\n- Hand wash with mild soap\n- Do not bleach\n- Air dry in the shade\n\nWhich item can you put in the laptop sleeve?",
+    "choices": [
+      "A water bottle",
+      "A 15-inch laptop",
+      "Hiking shoes",
+      "A mobile phone"
+    ],
+    "answer": 1,
+    "explanation": "จากป้ายข้อมูลผลิตภัณฑ์ในส่วนคุณสมบัติหลักระบุว่า \"LAPTOP SLEEVE: FITS UP TO 15 INCHES\" (ช่องใส่แล็ปท็อป ใส่ได้ขนาดสูงสุด 15 นิ้ว) ส่วนขวดน้ำ (water bottle) ระบุให้ใส่ในช่องด้านข้าง (SIDE POCKETS: FOR WATER BOTTLE) ดังนั้นคำตอบที่ถูกต้องคือข้อ B (A 15-inch laptop)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-045",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Product Tag: TrailMate TRAVEL GEAR — DAYPACK 20L]\nLIGHTER JOURNEYS / BRIGHTER DAYS\nCOMPACT. DURABLE. READY FOR ADVENTURE.\n\nFeatures:\n- LIGHTWEIGHT: ONLY 450 g\n- WATER-RESISTANT: KEEPS YOUR BELONGINGS DRY\n- LAPTOP SLEEVE: FITS UP TO 15 INCHES\n- SIDE POCKETS: FOR WATER BOTTLE\n\nIDEAL FOR:\n- Day trips\n- City travel\n- Hiking\n- Everyday use\n\nCARE INSTRUCTIONS:\n- Hand wash with mild soap\n- Do not bleach\n- Air dry in the shade\n\nHow should you clean this backpack?",
+    "choices": [
+      "Put it in a washing machine.",
+      "Use bleach to remove stains.",
+      "Hand wash it with mild soap.",
+      "Dry it in direct sunlight."
+    ],
+    "answer": 2,
+    "explanation": "ในหัวข้อคำแนะนำการดูแลรักษา (CARE INSTRUCTIONS) ระบุไว้ว่า \"Hand wash with mild soap\" (ซักด้วยมือโดยใช้สบู่อ่อน), \"Do not bleach\" (ห้ามใช้สารฟอกขาว) และ \"Air dry in the shade\" (ตากให้แห้งในที่ร่ม) ดังนั้นคำตอบที่ถูกต้องคือข้อ C (Hand wash it with mild soap.) ส่วนข้อ A (ซักเครื่อง), ข้อ B (ใช้สารฟอกขาว) และข้อ D (ตากแดดโดยตรง) ไม่ตรงกับคำแนะนำบนป้ายสินค้า",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-046",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "[Product Tag: TrailMate TRAVEL GEAR — DAYPACK 20L]\nLIGHTER JOURNEYS / BRIGHTER DAYS\nCOMPACT. DURABLE. READY FOR ADVENTURE.\n\nFeatures:\n- LIGHTWEIGHT: ONLY 450 g\n- WATER-RESISTANT: KEEPS YOUR BELONGINGS DRY\n- LAPTOP SLEEVE: FITS UP TO 15 INCHES\n- SIDE POCKETS: FOR WATER BOTTLE\n\nIDEAL FOR:\n- Day trips\n- City travel\n- Hiking\n- Everyday use\n\nCARE INSTRUCTIONS:\n- Hand wash with mild soap\n- Do not bleach\n- Air dry in the shade\n\nWhich of the following statements is TRUE about this backpack?",
+    "choices": [
+      "It is completely waterproof.",
+      "It is designed for professional mountain climbing.",
+      "It can only be used for outdoor activities.",
+      "It is suitable for both travelling and everyday use."
+    ],
+    "answer": 3,
+    "explanation": "ในหัวข้อ \"IDEAL FOR\" ระบุว่ากระเป๋าเหมาะสำหรับ Day trips (เที่ยวไปเช้าเย็นกลับ), City travel (เดินทางท่องเที่ยวในเมือง), Hiking (เดินป่า) และ Everyday use (ใช้ในชีวิตประจำวัน) ซึ่งสอดคล้องกับข้อ D (เหมาะสำหรับทั้งการเดินทางและการใช้งานในชีวิตประจำวัน) ส่วนข้อ A ผิดเพราะเป็น Water-resistant (กันน้ำได้ระดับหนึ่ง) ไม่ใช่ completely waterproof (กันน้ำได้สมบูรณ์), ข้อ B ผิดเพราะไม่ได้ระบุว่าออกแบบมาเพื่อการปีนเขาระดับมืออาชีพ และข้อ C ผิดเพราะใช้ได้ทั้งในเมืองและในชีวิตประจำวัน ไม่ได้จำกัดเฉพาะกิจกรรมกลางแจ้ง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-047",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Octopuses are among the smartest creatures in the ocean. They have eight arms, three hearts, and blue blood! Unlike most animals, octopuses can change their skin color to hide from enemies. They are also excellent problem-solvers. Some have learned to open jars to get food, while others use coconut shells as shelters. Surprisingly, octopuses are playful too. Scientists have observed them playing with objects, even when no food is involved. However, their lives are quite short. Most species live only one or two years. Despite this, these fascinating animals continue to amaze scientists with their intelligence and unusual behaviors.\n\nWhat is the main idea of the passage?",
+    "choices": [
+      "Why octopuses are dangerous to humans",
+      "How octopuses communicate with other fish",
+      "The unusual abilities and behaviors of octopuses",
+      "The reasons octopuses live longer than other animals"
+    ],
+    "answer": 2,
+    "explanation": "บทความกล่าวถึงลักษณะเด่น ความฉลาด การเปลี่ยนสีผิว การแก้ปัญหา การใช้วัตถุเป็นที่หลบภัย และความขี้เล่นของหมึกสาย และสรุปท้ายเรื่องว่าสัตว์เหล่านี้น่าทึ่งด้วยสติปัญญาและพฤติกรรมที่ไม่ธรรมดา (intelligence and unusual behaviors) ดังนั้นใจความสำคัญ (main idea) จึงตรงกับข้อ C คือความสามารถและพฤติกรรมที่ไม่ธรรมดาของหมึกสาย",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-048",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Octopuses are among the smartest creatures in the ocean. They have eight arms, three hearts, and blue blood! Unlike most animals, octopuses can change their skin color to hide from enemies. They are also excellent problem-solvers. Some have learned to open jars to get food, while others use coconut shells as shelters. Surprisingly, octopuses are playful too. Scientists have observed them playing with objects, even when no food is involved. However, their lives are quite short. Most species live only one or two years. Despite this, these fascinating animals continue to amaze scientists with their intelligence and unusual behaviors.\n\nWhy do octopuses change their skin color?",
+    "choices": [
+      "To attract scientists",
+      "To protect themselves from danger",
+      "To communicate with humans",
+      "To keep their bodies warm"
+    ],
+    "answer": 1,
+    "explanation": "ในบทความระบุว่า \"octopuses can change their skin color to hide from enemies\" (หมึกสายสามารถเปลี่ยนสีผิวเพื่อซ่อนตัวจากศัตรู) ซึ่งตรงกับความหมายในข้อ B คือเพื่อปกป้องตัวเองจากอันตราย (protect themselves from danger) โดย \"hide from enemies\" แปลว่า ซ่อนตัวจากศัตรู",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-049",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Octopuses are among the smartest creatures in the ocean. They have eight arms, three hearts, and blue blood! Unlike most animals, octopuses can change their skin color to hide from enemies. They are also excellent problem-solvers. Some have learned to open jars to get food, while others use coconut shells as shelters. Surprisingly, octopuses are playful too. Scientists have observed them playing with objects, even when no food is involved. However, their lives are quite short. Most species live only one or two years. Despite this, these fascinating animals continue to amaze scientists with their intelligence and unusual behaviors.\n\nWhich of the following is NOT mentioned in the passage?",
+    "choices": [
+      "Octopuses can solve problems.",
+      "Octopuses have three hearts.",
+      "Octopuses can recognize human faces.",
+      "Octopuses sometimes use objects as shelters."
+    ],
+    "answer": 2,
+    "explanation": "บทความกล่าวถึงการแก้ปัญหา (excellent problem-solvers) การมีหัวใจ 3 ดวง (three hearts) และการใช้เปลือกมะพร้าวเป็นที่หลบภัย (use coconut shells as shelters) แต่ไม่ได้กล่าวถึงการจดจำใบหน้ามนุษย์ (recognize human faces) จึงตอบข้อ C",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  },
+  {
+    "id": "ka-english-spec2026-s2-050",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)",
+    "question": "Octopuses are among the smartest creatures in the ocean. They have eight arms, three hearts, and blue blood! Unlike most animals, octopuses can change their skin color to hide from enemies. They are also excellent problem-solvers. Some have learned to open jars to get food, while others use coconut shells as shelters. Surprisingly, octopuses are playful too. Scientists have observed them playing with objects, even when no food is involved. However, their lives are quite short. Most species live only one or two years. Despite this, these fascinating animals continue to amaze scientists with their intelligence and unusual behaviors.\n\nThe word \"fascinating\" in the passage is closest in meaning to ___________?",
+    "choices": [
+      "Dangerous",
+      "Interesting",
+      "Mysterious",
+      "Intelligent"
+    ],
+    "answer": 1,
+    "explanation": "คำว่า \"fascinating\" แปลว่า น่าหลงใหล น่าสนใจอย่างยิ่ง (extremely interesting) จึงมีความหมายใกล้เคียงที่สุดกับ \"Interesting\" (น่าสนใจ) ส่วน Dangerous แปลว่า อันตราย, Mysterious แปลว่า ลึกลับ และ Intelligent แปลว่า ฉลาด",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2"
+  }
+]

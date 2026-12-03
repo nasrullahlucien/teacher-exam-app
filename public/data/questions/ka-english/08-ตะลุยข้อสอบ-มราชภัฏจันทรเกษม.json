@@ -1,0 +1,782 @@
+[
+  {
+    "id": "ka-english-tutor69-ck-001",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "There are 1 _________ and 2 _________ in the car.",
+    "choices": [
+      "man, child",
+      "man, children",
+      "men, child",
+      "men, children"
+    ],
+    "answer": 1,
+    "explanation": "หลังตัวเลข 1 (เอกพจน์) ต้องใช้คำนามเอกพจน์คือ man (ผู้ชาย 1 คน) และหลังตัวเลข 2 (พหูพจน์) ต้องใช้คำนามพหูพจน์คือ children (เด็ก 2 คน) ซึ่งเป็นรูปพหูพจน์เปลี่ยนรูปของ child (ส่วนคำว่า There are ในโจทย์ใช้ตามจำนวนรวมที่เป็นพหูพจน์)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-002",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Seksan _______ a famous singer.",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "do"
+    ],
+    "answer": 0,
+    "explanation": "ประธาน Seksan เป็นคำนามเอกพจน์บุรุษที่ 3 (เทียบเท่า he) และตามด้วยส่วนเติมเต็ม a famous singer (นักร้องชื่อดัง) จึงต้องใช้กริยา Verb to be รูปเอกพจน์คือ is",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-003",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Seksan and Pongsit _________ famous singers.",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "do"
+    ],
+    "answer": 2,
+    "explanation": "ประธาน Seksan and Pongsit เชื่อมด้วย and ทำให้เป็นประธานพหูพจน์ (เทียบเท่า they) และตามด้วยคำนามพหูพจน์ famous singers (นักร้องชื่อดัง) จึงต้องใช้กริยา Verb to be รูปพหูพจน์คือ are",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-004",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Seksan _________ beer every night.",
+    "choices": [
+      "drink",
+      "drinks",
+      "drinking",
+      "drunk"
+    ],
+    "answer": 1,
+    "explanation": "มีคำบอกความถี่ every night (ทุกคืน) ซึ่งเป็นกิจวัตรใน Present Simple Tense และประธาน Seksan เป็นเอกพจน์บุรุษที่ 3 กริยาจึงต้องเติม -s เป็น drinks (ดื่ม)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-005",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Seksan and Pongsit _________ beer every night.",
+    "choices": [
+      "drink",
+      "drinks",
+      "drinking",
+      "drunk"
+    ],
+    "answer": 0,
+    "explanation": "มีคำว่า every night (ทุกคืน) แสดงกิจวัตรใน Present Simple Tense และประธาน Seksan and Pongsit เป็นพหูพจน์ กริยาจึงใช้รูปพื้นฐานไม่เติม -s คือ drink (ดื่ม)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-006",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "My phone __________ good quality.",
+    "choices": [
+      "has",
+      "have",
+      "had",
+      "having"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคบอกข้อเท็จจริงทั่วไปในปัจจุบัน (Present Simple) โดยประธาน My phone (โทรศัพท์ของฉัน) เป็นเอกพจน์ จึงใช้กริยา has (มี) ส่วน good quality แปลว่า คุณภาพดี",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-007",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "These phones __________ poor quality.",
+    "choices": [
+      "has",
+      "have",
+      "had",
+      "having"
+    ],
+    "answer": 1,
+    "explanation": "ประธาน These phones (โทรศัพท์เหล่านี้) เป็นพหูพจน์ ในประโยค Present Simple จึงใช้กริยาพหูพจน์คือ have (มี) ส่วน poor quality แปลว่า คุณภาพไม่ดี/คุณภาพต่ำ",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-008",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "__________________ you turn off the light, please?",
+    "choices": [
+      "Can",
+      "Must",
+      "Might",
+      "Should"
+    ],
+    "answer": 0,
+    "explanation": "ใช้ Can you ..., please? ในการขอร้องอย่างสุภาพให้ผู้อื่นช่วยทำสิ่งใดสิ่งหนึ่ง (\"คุณช่วยปิดไฟให้หน่อยได้ไหมครับ/คะ\") โดย turn off แปลว่า ปิด (เครื่องใช้ไฟฟ้า/ไฟ)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-009",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "You __________________ wear a helmet to protect your head.",
+    "choices": [
+      "can",
+      "must",
+      "might",
+      "should"
+    ],
+    "answer": 3,
+    "explanation": "should แปลว่า \"ควรจะ\" ใช้เพื่อให้คำแนะนำเรื่องความปลอดภัย (\"คุณควรสวมหมวกกันน็อกเพื่อป้องกันศีรษะของคุณ\") โดย helmet แปลว่า หมวกกันน็อก และ protect แปลว่า ป้องกัน",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-010",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "If you look in the top drawer, you ____________ the key.",
+    "choices": [
+      "find",
+      "will find",
+      "would find",
+      "would have found"
+    ],
+    "answer": 1,
+    "explanation": "เป็นประโยคเงื่อนไข If-Clause Type 1 (เหตุการณ์ที่เป็นไปได้จริง) ซึ่งอนุประโยค If ใช้ Present Simple (look) ดังนั้นประโยคหลักต้องใช้ will + V.inf คือ will find (จะพบ) โดย top drawer แปลว่า ลิ้นชักบนสุด",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-011",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "If the weather is nice, we _________ go outside. (2568)",
+    "choices": [
+      "could",
+      "will",
+      "would",
+      "would have"
+    ],
+    "answer": 1,
+    "explanation": "เป็นประโยคเงื่อนไข If-Clause Type 1 เพราะอนุประโยค If ใช้ Present Simple (is) ประโยคหลักจึงใช้ will + V.inf (ในโจทย์มี go อยู่แล้วจึงเติม will) แปลว่า \"ถ้าอากาศดี พวกเราจะออกไปข้างนอก\"",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-012",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The books on the shelf __________ old. (2568)",
+    "choices": [
+      "is",
+      "are",
+      "have",
+      "be"
+    ],
+    "answer": 1,
+    "explanation": "ประธานหลักของประโยคคือ The books (หนังสือหลายเล่ม) ซึ่งเป็นพหูพจน์ (on the shelf เป็นเพียงส่วนขยาย) และตามด้วยคำคุณศัพท์ old (เก่า) จึงต้องใช้ Verb to be รูปพหูพจน์คือ are",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-013",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Each of the students _________ a book. (2568)",
+    "choices": [
+      "has",
+      "have",
+      "is",
+      "are"
+    ],
+    "answer": 0,
+    "explanation": "โครงสร้าง Each of + คำนามพหูพจน์ (นักเรียนแต่ละคน) ถือเป็นประธานเอกพจน์เสมอ และความหมายคือ \"มีหนังสือ\" (ไม่ใช่ \"เป็นหนังสือ\") จึงต้องใช้กริยาเอกพจน์ has",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-014",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "They __________ tennis every weekend. (2567)",
+    "choices": [
+      "plays",
+      "play",
+      "played",
+      "are playing"
+    ],
+    "answer": 1,
+    "explanation": "มีคำว่า every weekend (ทุกสุดสัปดาห์) แสดงกิจวัตรใน Present Simple Tense และประธาน They (พวกเขา) เป็นพหูพจน์ กริยาจึงใช้รูปไม่เติม -s คือ play (เล่น)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-015",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "They __________ their exams right now. (2567)",
+    "choices": [
+      "have",
+      "are having",
+      "had",
+      "will have"
+    ],
+    "answer": 1,
+    "explanation": "มีคำว่า right now (ตอนนี้/ในขณะนี้) แสดงเหตุการณ์ที่กำลังเกิดขึ้นอยู่ใน Present Continuous Tense (is/am/are + V-ing) ประธาน They จึงใช้ are having (กำลังสอบ)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-016",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "She __________ at the party last night. (2567)",
+    "choices": [
+      "is",
+      "were",
+      "was",
+      "will be"
+    ],
+    "answer": 2,
+    "explanation": "มีคำว่า last night (เมื่อคืนนี้) แสดงเหตุการณ์ในอดีต (Past Simple Tense) และประธาน She เป็นเอกพจน์ จึงใช้กริยาช่อง 2 ของ Verb to be คือ was",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-017",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "He __________ receive the message. (2568)",
+    "choices": [
+      "don't",
+      "isn't",
+      "didn't",
+      "hasn't"
+    ],
+    "answer": 2,
+    "explanation": "กริยาหลัก receive (ได้รับ) เป็นกริยาช่อง 1 ไม่ผัน และประธานคือ He จึงต้องใช้กริยาช่วยปฏิเสธในอดีต didn't (ส่วน don't ใช้กับ He ไม่ได้ และ isn't/hasn't ใช้ตามด้วย V.inf ไม่ได้) แปลว่า \"เขาไม่ได้รับข้อความ\"",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-018",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "By this time next year, I ____________ in university. (2567)",
+    "choices": [
+      "graduate",
+      "will graduate",
+      "graduated",
+      "will have graduated"
+    ],
+    "answer": 3,
+    "explanation": "วลี By this time next year (ภายในเวลานี้ของปีหน้า) เป็นตัวชี้บอก Future Perfect Tense (will have + V3) เพื่อบอกเหตุการณ์ที่จะสำเร็จเสร็จสิ้นก่อนจุดเวลาในอนาคต จึงตอบ will have graduated (จะเรียนจบแล้ว)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-019",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "If it __________ sunny, we will go to the beach. (2567)",
+    "choices": [
+      "is",
+      "was",
+      "would be",
+      "will be"
+    ],
+    "answer": 0,
+    "explanation": "เป็นประโยคเงื่อนไข If-Clause Type 1 โดยประโยคหลักใช้ will go (will + V.inf) ดังนั้นในอนุประโยค If ต้องใช้ Present Simple ซึ่งประธาน it ใช้กับ is (ส่วน sunny แปลว่า แดดออก/อากาศแจ่มใส)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-020",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The new intern, ___________ name I always forget, is very punctual. (2568)",
+    "choices": [
+      "who",
+      "whose",
+      "where",
+      "when"
+    ],
+    "answer": 1,
+    "explanation": "หน้าคำนาม name (ชื่อ) ต้องใช้สรรพนามเชื่อมความแสดงความเป็นเจ้าของคือ whose (\"นักศึกษาฝึกงานคนใหม่ ซึ่งฉันมักจะลืมชื่อของเขา\") โดย intern แปลว่า นักศึกษาฝึกงาน และ punctual แปลว่า ตรงต่อเวลา",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-021",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "You _________ be quiet during the exam. (2568)",
+    "choices": [
+      "should",
+      "can",
+      "might",
+      "will"
+    ],
+    "answer": 0,
+    "explanation": "should แปลว่า \"ควรจะ\" ใช้แนะนำข้อปฏิบัติที่เหมาะสมในสถานการณ์นั้น (\"คุณควรจะเงียบระหว่างการสอบ\") โดย quiet แปลว่า เงียบ และ during the exam แปลว่า ระหว่างการสอบ",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-022",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "He enjoys __________ to music in his free time. (2568)",
+    "choices": [
+      "listen",
+      "listens",
+      "listening",
+      "to listen"
+    ],
+    "answer": 2,
+    "explanation": "คำกริยา enjoy (ชอบ/เพลิดเพลิน) ต้องตามด้วยคำกริยาเติม -ing (Gerund) เสมอ จึงใช้ listening (enjoy listening to music = ชอบฟังเพลง) โดย free time แปลว่า เวลาว่าง",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-023",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The employee was given a ________ for his outstanding performance. (2567)",
+    "choices": [
+      "salary",
+      "award",
+      "warning",
+      "certificate"
+    ],
+    "answer": 3,
+    "explanation": "คำว่า certificate แปลว่า ใบรับรองหรือเกียรติบัตร ซึ่งใช้คู่กับคำนำหน้านาม a ได้ถูกต้องตามหลักไวยากรณ์ (ต่างจาก award ที่ขึ้นต้นด้วยเสียงสระ ต้องใช้ an) และเข้ากับบริบทการมอบเกียรติบัตรสำหรับผลงานที่โดดเด่น (outstanding performance)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-024",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The CEO will __________ a new policy next week. (2567)",
+    "choices": [
+      "announce",
+      "discuss",
+      "explain",
+      "delay"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า announce แปลว่า ประกาศ เมื่อใช้กับ a new policy (นโยบายใหม่) จะได้ความหมายเหมาะสมที่สุดว่า ซีอีโอจะประกาศนโยบายใหม่ในสัปดาห์หน้า ส่วน discuss (อภิปราย), explain (อธิบาย) และ delay (เลื่อน) ไม่ตรงบริบทเท่า",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-025",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The project was delayed due to unforeseen __________. (2567)",
+    "choices": [
+      "events",
+      "decisions",
+      "instructions",
+      "appointments"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า unforeseen แปลว่า ที่ไม่ได้คาดคิดมาก่อน จึงเข้าคู่กับ events (เหตุการณ์) ได้เหมาะสมที่สุด แปลว่า โครงการล่าช้าเนื่องจาก (due to) เหตุการณ์ที่ไม่ได้คาดคิดมาก่อน",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-026",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The manager needs to __________ the report by tomorrow. (2567)",
+    "choices": [
+      "read",
+      "discuss",
+      "complete",
+      "collect"
+    ],
+    "answer": 2,
+    "explanation": "คำว่า complete แปลว่า ทำให้เสร็จสมบูรณ์ ซึ่งสอดคล้องกับคำบอกกำหนดเวลา by tomorrow (ภายในวันพรุ่งนี้) ที่บ่งบอกเดดไลน์ของการส่งรายงานได้ดีที่สุด",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-027",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The manager was known for her ________ attitude toward employees' suggestions. (2568)",
+    "choices": [
+      "controlling",
+      "dismissive",
+      "reluctant",
+      "open-minded"
+    ],
+    "answer": 3,
+    "explanation": "คำว่า open-minded แปลว่า เปิดใจกว้าง (รับฟังความคิดเห็น) ซึ่งเข้ากับบริบท attitude toward employees' suggestions (ทัศนคติต่อข้อเสนอแนะของพนักงาน) ขณะที่ controlling (ชอบควบคุม), dismissive (เพิกเฉย/ปัดตก) และ reluctant (ลังเล) เป็นความหมายเชิงลบทั้งหมด",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-028",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "I suggest that he __________ a break before continuing his work. (2568)",
+    "choices": [
+      "take",
+      "takes",
+      "taking",
+      "to take"
+    ],
+    "answer": 0,
+    "explanation": "โครงสร้าง Subjunctive หลังกริยา suggest that + ประธาน ต้องตามด้วยกริยาช่องที่ 1 รูปเดิม (bare infinitive) โดยไม่ผันเติม -s/-es แม้ประธานจะเป็นเอกพจน์ (he) คำว่า take a break แปลว่า พักผ่อน",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-029",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "His explanation was so ________ that nobody had any further questions. (2568)",
+    "choices": [
+      "clear",
+      "vague",
+      "confusing",
+      "temporary"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า clear แปลว่า ชัดเจน ทำให้ประโยคสอดคล้องกันว่า คำอธิบายของเขาชัดเจนมากจนไม่มีใครมีคำถามเพิ่มเติม ส่วน vague (คลุมเครือ), confusing (น่าสับสน) และ temporary (ชั่วคราว) ไม่เข้ากับผลลัพธ์ดังกล่าว",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-030",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The government launched a campaign to ________ awareness about mental health. (2568)",
+    "choices": [
+      "raise",
+      "increase",
+      "grow",
+      "lift"
+    ],
+    "answer": 0,
+    "explanation": "สำนวนที่นิยมใช้คู่กัน (collocation) คือ raise awareness (about/of) แปลว่า สร้างความตระหนักรู้หรือปลุกจิตสำนึก ประโยคนี้จึงหมายถึง รัฐบาลจัดทำโครงการรณรงค์เพื่อสร้างความตระหนักรู้เกี่ยวกับสุขภาพจิต",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-031",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Many businesses failed during the economic _______. (2568)",
+    "choices": [
+      "procession",
+      "reflection",
+      "recession",
+      "succession"
+    ],
+    "answer": 2,
+    "explanation": "คำว่า economic recession แปลว่า ภาวะเศรษฐกิจถดถอย ซึ่งสอดคล้องกับการที่ธุรกิจจำนวนมากล้มเหลวหรือปิดตัวลง (failed) ส่วน procession (ขบวนแห่), reflection (การสะท้อน) และ succession (การสืบทอด) ไม่เข้ากับบริบท",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-032",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "She handled the stressful situation with great _______. (2568)",
+    "choices": [
+      "panic",
+      "anxiety",
+      "composure",
+      "confusion"
+    ],
+    "answer": 2,
+    "explanation": "คำว่า composure แปลว่า ความสุขุมเยือกเย็นหรือการตั้งสติได้ จึงเข้ากับกริยา handled (รับมือ) ในสถานการณ์ตึงเครียด (stressful situation) ส่วน panic (ความตื่นตระหนก), anxiety (ความวิตกกังวล) และ confusion (ความสับสน) เป็นอาการเชิงลบทั้งหมด",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-033",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "The committee agreed to _________ the old policy after reviewing public feedback. (2568)",
+    "choices": [
+      "revise",
+      "ignore",
+      "postpone",
+      "implement"
+    ],
+    "answer": 0,
+    "explanation": "คำว่า revise แปลว่า ทบทวนหรือปรับปรุงแก้ไข ซึ่งเหมาะสมกับ the old policy (นโยบายเดิม) หลังจากพิจารณาความคิดเห็นสาธารณะ (public feedback) ส่วน ignore (เพิกเฉย), postpone (เลื่อน) และ implement (นำไปปฏิบัติ) ไม่สอดคล้องกับนโยบายเดิม",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-034",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "At a meeting (2567)\nA: Could you give us an update on the project status?\nB: _________________.",
+    "choices": [
+      "We discussed it last week.",
+      "The team worked very hard on it.",
+      "Yes, the project was very interesting.",
+      "Sure, it's on track and we expect to meet the deadline."
+    ],
+    "answer": 3,
+    "explanation": "A ขอให้รายงานความคืบหน้าของโครงการ (give us an update on the project status) คำตอบที่ตรงประเด็นที่สุดคือตัวเลือกที่ 4 ซึ่งตอบรับและแจ้งว่าโครงการเป็นไปตามแผน (on track) และคาดว่าจะเสร็จทันกำหนด (meet the deadline)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-035",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "At a restaurant (2567)\nA: Can I check in, please? I have a reservation under the name of Smith.\nB: _________________.",
+    "choices": [
+      "I'm sorry, check-out time is at noon.",
+      "Let me find your reservation, Mr. Smith.",
+      "You can leave your luggage at the front desk.",
+      "Certainly, your room is on the third floor near the elevator."
+    ],
+    "answer": 1,
+    "explanation": "A แจ้งความประสงค์ขอเช็กอิน (check in) และบอกชื่อที่ใช้จองไว้ (under the name of Smith) คำตอบที่เป็นธรรมชาติและตรงลำดับขั้นตอนที่สุดคือ \"ขออนุญาตค้นหาข้อมูลการจองของคุณสมิธสักครู่\" (Let me find your reservation, Mr. Smith.) ก่อนที่จะแจ้งรายละเอียดห้องพักต่อไป",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-036",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "At the library (2567)\nA: How can I help you today?\nB: ____________________.",
+    "choices": [
+      "Thank you for all your help.",
+      "I returned my books last week.",
+      "I'm looking for a quiet place.",
+      "I am looking for a book on modern art."
+    ],
+    "answer": 3,
+    "explanation": "เมื่อบรรณารักษ์ถามว่ามีอะไรให้ช่วยไหม (How can I help you today?) คำตอบที่ตรงกับวัตถุประสงค์การใช้ห้องสมุดมากที่สุดคือแจ้งสิ่งที่ต้องการค้นหา ได้แก่ หนังสือเกี่ยวกับศิลปะสมัยใหม่ (a book on modern art)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-037",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "At a hotel (2567)\nA: Do you have a reservation?\nB: ______________________.",
+    "choices": [
+      "Is breakfast included?",
+      "I'd like a room with a sea view.",
+      "I arrived earlier than expected.",
+      "Yes, it's under the name of Johnson."
+    ],
+    "answer": 3,
+    "explanation": "A ถามแบบ Yes/No question ว่าได้จองห้องพักไว้หรือไม่ (Do you have a reservation?) คำตอบที่ตรงคำถามที่สุดคือตอบรับว่า Yes พร้อมแจ้งชื่อผู้จอง (under the name of Johnson)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-038",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "At the hospital (2567)\nA: What seems to be your problem today?\nB: ______________________________.",
+    "choices": [
+      "My insurance card is in my bag.",
+      "The nurse told me to wait in this room",
+      "I was here for a check-up last month.",
+      "I have been having severe headache from the past week."
+    ],
+    "answer": 3,
+    "explanation": "คำถาม What seems to be your problem today? ใช้ถามอาการเจ็บป่วยของคนไข้ (วันนี้มีอาการอะไรมา) จึงควรตอบบรรยายอาการป่วยคือ มีอาการปวดศีรษะอย่างรุนแรง (severe headache) มาตั้งแต่สัปดาห์ที่ผ่านมา",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-039",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "At the airport (2567)\nA: May I see your ticket and passport, please?\nB: ____________________.",
+    "choices": [
+      "Here they are.",
+      "My flight leaves at 9:30 a.m.",
+      "I checked in online this morning.",
+      "I'd like to have a window seat, please."
+    ],
+    "answer": 0,
+    "explanation": "A ขอดูตั๋วเครื่องบินและหนังสือเดินทาง (ticket and passport ซึ่งมี 2 อย่างเป็นพหูพจน์) การยื่นเอกสารให้พร้อมพูดว่า Here they are. (นี่ครับ/ค่ะ) จึงถูกต้องทั้งบริบทและไวยากรณ์ (ใช้ they แทนสิ่งของพหูพจน์)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-040",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "At a job interview (2567)\nA: Why do you want to work with us?\nB: _____________________.",
+    "choices": [
+      "I want the money.",
+      "It is near my house.",
+      "I saw the job advertisement online last week.",
+      "I believe my skills and experience are a good match for your needs."
+    ],
+    "answer": 3,
+    "explanation": "ในการสัมภาษณ์งาน เมื่อถูกถามเหตุผลที่อยากร่วมงานกับองค์กร (Why do you want to work with us?) คำตอบที่เป็นมืออาชีพและเหมาะสมที่สุดคือการเชื่อมโยงทักษะและประสบการณ์ของตนให้เข้ากับความต้องการขององค์กร (a good match for your needs)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-041",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "A: I just got my driver's license last week!\nB: __________________.",
+    "choices": [
+      "What a pity!",
+      "Congratulations!",
+      "Have a nice day!",
+      "Have fun!"
+    ],
+    "answer": 1,
+    "explanation": "A เล่าข่าวดีว่าเพิ่งได้รับใบอนุญาตขับขี่ (driver's license) เมื่อสัปดาห์ที่แล้ว จึงควรแสดงความยินดีด้วยคำว่า Congratulations! (ขอแสดงความยินดีด้วย) ส่วน What a pity! แปลว่า น่าเสียดายจัง",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-042",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "A: What is your brother like?\nB: ________________.",
+    "choices": [
+      "Chocolate cake.",
+      "24 years old.",
+      "He is an office worker.",
+      "Tall, dark, and handsome."
+    ],
+    "answer": 3,
+    "explanation": "คำถาม What is ... like? ใช้ถามถึงลักษณะของบุคคล จึงตอบด้วยคำคุณศัพท์บรรยายลักษณะ (Tall, dark, and handsome. = สูง ผิวเข้ม และหล่อ) ส่วนตัวเลือกอื่นใช้ตอบสิ่งที่ชอบ (Chocolate cake), อายุ (24 years old) และอาชีพ (office worker)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-043",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "A: What do you think of the exam?\nB: ________________.",
+    "choices": [
+      "It's a piece of cake.",
+      "It costs an arm and a leg.",
+      "It's raining cats and dogs.",
+      "When in Rome do as the Romans do."
+    ],
+    "answer": 0,
+    "explanation": "A ถามความเห็นเกี่ยวกับข้อสอบ (What do you think of the exam?) คำตอบที่ตรงบริบทคือสำนวน It's a piece of cake. แปลว่า ง่ายมาก ส่วน B แปลว่า แพงมาก, C แปลว่า ฝนตกหนักมาก และ D แปลว่า เข้าเมืองตาหลิ่วต้องหลิ่วตาตาม",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-044",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Which document must you bring? (2565)",
+    "choices": [
+      "The counter",
+      "A passport",
+      "A consent form",
+      "A vaccination"
+    ],
+    "answer": 1,
+    "explanation": "โจทย์ถามว่าต้องนำเอกสาร (document) ใดมาด้วย ซึ่งในขั้นตอนการฉีดวัคซีน (vaccination) มักกำหนดให้นำบัตรประชาชนหรือหนังสือเดินทาง (passport) มาแสดงตนที่เคาน์เตอร์ (counter) ก่อนกรอกใบยินยอม (consent form) (หมายเหตุ: ข้อนี้เป็นการอนุมานเนื่องจากข้อความในภาพประกอบของหน้านี้ไม่ได้ถูกดึงมาทั้งหมด)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-045",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "How long do you have to wait after getting vaccinated? (2565)",
+    "choices": [
+      "19 minutes",
+      "30 seconds",
+      "Half an hour",
+      "2 hours"
+    ],
+    "answer": 2,
+    "explanation": "จากข้อมูลที่ปรากฏบนหน้านี้ระบุว่า \"30 mins\" (30 นาที) ซึ่งมีความหมายตรงกับ \"Half an hour\" (ครึ่งชั่วโมง) ส่วน \"getting vaccinated\" แปลว่า การได้รับวัคซีน",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-046",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Anna goes to her favorite coffee shop every morning. She orders a large latte and a blueberry muffin. She likes to sit by the window and read a book before starting her day. The staff know her by name and always greet her with a smile.\n\nWhen does Anna go to the coffee shop? (2567)",
+    "choices": [
+      "Every day",
+      "Every morning",
+      "Every weekend",
+      "Every month"
+    ],
+    "answer": 1,
+    "explanation": "จากประโยคแรกของบทความ \"Anna goes to her favorite coffee shop every morning.\" (แอนนาไปร้านกาแฟร้านโปรดของเธอทุกเช้า) ดังนั้นคำตอบที่ถูกต้องคือ Every morning (ทุกเช้า)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-047",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Anna goes to her favorite coffee shop every morning. She orders a large latte and a blueberry muffin. She likes to sit by the window and read a book before starting her day. The staff know her by name and always greet her with a smile.\n\nWhat does Anna order? (2567)",
+    "choices": [
+      "A book",
+      "A large latte",
+      "A blueberry muffin",
+      "A large latte and a blueberry muffin."
+    ],
+    "answer": 3,
+    "explanation": "จากบทความระบุว่า \"She orders a large latte and a blueberry muffin.\" (เธอสั่งลาเต้แก้วใหญ่และมัฟฟินบลูเบอร์รีหนึ่งชิ้น) จึงต้องเลือกตัวเลือกที่ระบุครบทั้งสองอย่าง คือ A large latte and a blueberry muffin.",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-048",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Anna goes to her favorite coffee shop every morning. She orders a large latte and a blueberry muffin. She likes to sit by the window and read a book before starting her day. The staff know her by name and always greet her with a smile.\n\nWhere does Anna like to sit? (2567)",
+    "choices": [
+      "In her favorite coffee shop",
+      "By the window",
+      "Read a book",
+      "With a smile"
+    ],
+    "answer": 1,
+    "explanation": "จากบทความกล่าวว่า \"She likes to sit by the window\" (เธอชอบนั่งริมหน้าต่าง) โดยคำว่า \"by the window\" แปลว่า ริมหน้าต่างหรือข้างหน้าต่าง ซึ่งตอบคำถาม Where (ที่ไหน) ได้ตรงที่สุด",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-049",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Anna goes to her favorite coffee shop every morning. She orders a large latte and a blueberry muffin. She likes to sit by the window and read a book before starting her day. The staff know her by name and always greet her with a smile.\n\nWhat does Anna do here? (2567)",
+    "choices": [
+      "Reads a book",
+      "Orders breakfast",
+      "Greets the staff",
+      "Smile at the staff"
+    ],
+    "answer": 0,
+    "explanation": "จากบทความระบุว่าเธอนั่งริมหน้าต่างและอ่านหนังสือ (\"sit by the window and read a book\") ซึ่งตรงกับ Reads a book (อ่านหนังสือ) ส่วนคนที่ทักทาย (greet) และยิ้มให้คือพนักงาน (The staff) ไม่ใช่ตัวแอนนา",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-050",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "Anna goes to her favorite coffee shop every morning. She orders a large latte and a blueberry muffin. She likes to sit by the window and read a book before starting her day. The staff know her by name and always greet her with a smile.\n\nHow do the staff greet Anna? (2567)",
+    "choices": [
+      "Start her day",
+      "Know her by name",
+      "Orders a drink and dessert",
+      "Smile at her"
+    ],
+    "answer": 3,
+    "explanation": "จากประโยคสุดท้ายของบทความ \"The staff know her by name and always greet her with a smile.\" (พนักงานรู้จักชื่อเธอและทักทายเธอด้วยรอยยิ้มเสมอ) ดังนั้นวิธีที่พนักงานทักทาย (greet) แอนนาคือ Smile at her (ยิ้มให้เธอ)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-051",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "IS LEARNING ONLINE AS EFFECTIVE?\nFor those who do have access to the right technology, there is evidence that learning online can be more effective in a number of ways. Some research shows that on average, students retain 25-60% more material when learning online compared to only 8-10% in a classroom. This is mostly due to the students being able to learn faster online; e-learning requires 40-60% less time to learn than in a traditional classroom setting because students can learn at their own pace, going back and re-reading, skipping, or accelerating through concepts as they choose.\n\nWhy is learning online more effective? (2565)",
+    "choices": [
+      "Because teachers give easier exams online.",
+      "Because online classes have fewer students.",
+      "Because homes are more comfortable than classrooms.",
+      "Because students can learn at their own pace and review content as needed."
+    ],
+    "answer": 3,
+    "explanation": "บทความระบุว่าเหตุผลที่การเรียนออนไลน์มีประสิทธิภาพมากกว่าคือผู้เรียนสามารถเรียนตามจังหวะของตนเอง (\"learn at their own pace\") และย้อนกลับไปอ่านทบทวนเนื้อหา (\"going back and re-reading\") ได้ตามต้องการ ซึ่งตรงกับตัวเลือก D",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  },
+  {
+    "id": "ka-english-tutor69-ck-052",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (ม.ราชภัฏจันทรเกษม)",
+    "question": "IS LEARNING ONLINE AS EFFECTIVE?\nFor those who do have access to the right technology, there is evidence that learning online can be more effective in a number of ways. Some research shows that on average, students retain 25-60% more material when learning online compared to only 8-10% in a classroom. This is mostly due to the students being able to learn faster online; e-learning requires 40-60% less time to learn than in a traditional classroom setting because students can learn at their own pace, going back and re-reading, skipping, or accelerating through concepts as they choose.\n\nHow much less time does online learning require compared to classroom learning? (2565)",
+    "choices": [
+      "8-10%",
+      "25-60%",
+      "40-60%",
+      "60%"
+    ],
+    "answer": 2,
+    "explanation": "จากบทความระบุชัดเจนว่า \"e-learning requires 40-60% less time to learn than in a traditional classroom setting\" (การเรียนออนไลน์ใช้เวลาน้อยกว่าการเรียนในห้องเรียนแบบเดิม 40-60%) ส่วน 25-60% คือสัดส่วนเนื้อหาที่ผู้เรียนจดจำได้ (retain)",
+    "source": "ติวสอบครูผู้ช่วย ภาษาอังกฤษ ม.ราชภัฏจันทรเกษม (ครูทิพย์)"
+  }
+]

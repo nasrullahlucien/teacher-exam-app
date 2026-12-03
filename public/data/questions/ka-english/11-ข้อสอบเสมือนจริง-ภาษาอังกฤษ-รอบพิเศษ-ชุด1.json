@@ -1,0 +1,751 @@
+[
+  {
+    "id": "ka-english-spec2026-s1-001",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "She is ______ honest person who always tells the truth.",
+    "choices": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. an เพราะคำว่า honest ออกเสียงขึ้นต้นด้วยเสียงสระ (/ˈɒnɪst/ ไม่ออกเสียงตัว h) และคำว่า person (บุคคล/คน) เป็นคำนามนับได้เอกพจน์ที่ไม่ชี้เฉพาะ จึงใช้ article \"an\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-002",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "I ______ in this company since I graduated from university.",
+    "choices": [
+      "work",
+      "am working",
+      "have worked",
+      "had worked"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. have worked เพราะมีคำว่า since (ตั้งแต่) เชื่อมกับเหตุการณ์ในอดีต (graduated = จบการศึกษา) แสดงถึงการกระทำที่เริ่มในอดีตและต่อเนื่องมาจนถึงปัจจุบัน จึงใช้โครงสร้าง Present Perfect (have/has + V.3)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-003",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Look at those dark clouds! It ______ soon.",
+    "choices": [
+      "will have rained",
+      "is going to rain",
+      "has rained",
+      "rains"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. is going to rain เพราะเป็นการคาดการณ์สิ่งที่จะเกิดขึ้นในอนาคตโดยมีหลักฐานปรากฏชัดเจนในปัจจุบัน (Look at those dark clouds! = ดูเมฆดำพวกนั้นสิ) จึงใช้โครงสร้าง \"be going to + V.1\"",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-004",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "While Sarah ______ dinner, someone knocked on the door.",
+    "choices": [
+      "cooked",
+      "has cooked",
+      "was cooking",
+      "had cooked"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. was cooking เพราะใช้เล่าเหตุการณ์ที่กำลังดำเนินอยู่ในอดีต (Past Continuous: was/were + V.ing) หลังคำว่า while (ขณะที่) แล้วมีอีกเหตุการณ์หนึ่งเข้ามาแทรกในอดีต (knocked = เคาะประตู ใช้ Past Simple)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-005",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "By the time we arrived at the cinema, the film ______.",
+    "choices": [
+      "has already started",
+      "had already started",
+      "already starts",
+      "was already starting"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. had already started เพราะโครงสร้าง \"By the time + Past Simple (arrived), Past Perfect (had + V.3)\" ใช้บอกเหตุการณ์ที่เกิดขึ้นและจบลงก่อนอีกเหตุการณ์หนึ่งในอดีต (ภาพยนตร์เริ่มฉายไปแล้วก่อนที่เราจะไปถึงโรงภาพยนตร์)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-006",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "You ______ bring your own laptop. The school will provide one.",
+    "choices": [
+      "mustn't",
+      "shouldn't",
+      "don't have to",
+      "can't"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. don't have to (ไม่จำเป็นต้อง) เพราะประโยคหลังระบุว่า \"The school will provide one\" (ทางโรงเรียนจะจัดเตรียมไว้ให้) จึงหมายถึงไม่จำเป็นต้องนำแล็ปท็อปมาเอง ส่วน mustn't แปลว่าห้ามทำ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-007",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "If I ______ more free time, I would learn another language.",
+    "choices": [
+      "have",
+      "will have",
+      "had",
+      "had had"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. had เพราะเป็นประโยคเงื่อนไขแบบที่ 2 (Second Conditional) ที่สมมติเรื่องไม่จริงในปัจจุบัน โดยมีโครงสร้างคือ If + S. + V.2 (had), S. + would + V.1 (would learn)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-008",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "He ______ be at home because all the lights are off and his car is gone.",
+    "choices": [
+      "must",
+      "can't",
+      "should",
+      "has to"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. can't (เป็นไปไม่ได้ที่จะ...) ใช้แสดงการคาดเดาอย่างมั่นใจว่าเรื่องนั้นไม่เป็นความจริงในปัจจุบัน จากหลักฐานที่ว่าไฟปิดหมดทุกดวง (all the lights are off) และรถก็ไม่อยู่แล้ว (his car is gone)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-009",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Unless you ______ harder, you won't pass the examination.",
+    "choices": [
+      "study",
+      "will study",
+      "studied",
+      "would study"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A. study เพราะคำว่า Unless (= If ... not ถ้าไม่...) ในประโยคเงื่อนไขแบบที่ 1 (First Conditional) ต้องตามด้วย Present Simple (V.1) เพื่อคู่กับประโยคหลักที่ใช้ Future Simple (won't pass)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-010",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "This bridge ______ more than a hundred years ago.",
+    "choices": [
+      "has built",
+      "was built",
+      "is built",
+      "built"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. was built เพราะมีคำบอกเวลาในอดีต \"more than a hundred years ago\" (มากกว่าหนึ่งร้อยปีที่แล้ว) และประธานคือ This bridge (สะพาน) เป็นผู้ถูกสร้างขึ้น จึงต้องใช้รูป Passive Voice ในอดีต (was/were + V.3)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-011",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "All applications must ______ before Friday.",
+    "choices": [
+      "submit",
+      "be submitted",
+      "have submitted",
+      "be submitting"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. be submitted เพราะประธานคือ All applications (ใบสมัครทั้งหมด) เป็นผู้ถูกกระทำ (ถูกส่ง) หลัง modal verb \"must\" จึงต้องใช้โครงสร้าง Passive Voice คือ must + be + V.3 (submit = ยื่น/ส่ง)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-012",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "There is very ______ information available about this topic.",
+    "choices": [
+      "few",
+      "many",
+      "a few",
+      "little"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D. little เพราะ information (ข้อมูล) เป็นคำนามนับไม่ได้ (ใช้กับกริยาเอกพจน์ is) จึงใช้ little (น้อยมาก/แทบจะไม่มี) ส่วน few, a few และ many ใช้กับคำนามนับได้พหูพจน์เท่านั้น",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-013",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The woman ______ son won the competition is my neighbor.",
+    "choices": [
+      "who",
+      "which",
+      "whose",
+      "when"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. whose ใช้เป็นคำสรรพนามเชื่อมความแสดงความเป็นเจ้าของ (ของใคร) โดยตามด้วยคำนามคือ son (ผู้หญิงที่ลูกชายของเธอชนะการแข่งขันคือเพื่อนบ้านของฉัน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-014",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "This exercise is ______ difficult for beginners to complete without help.",
+    "choices": [
+      "enough",
+      "such",
+      "too",
+      "so"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. too เพราะใช้โครงสร้าง \"too + adjective + (for someone) + to V.1\" หมายถึง \"...เกินกว่าที่จะ...\" (แบบฝึกหัดนี้ยากเกินไปสำหรับผู้เริ่มต้นที่จะทำเสร็จได้โดยไม่มีคนช่วย)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-015",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The coffee was ______ hot that it burned my tongue.",
+    "choices": [
+      "enough",
+      "such",
+      "too",
+      "so"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D. so เพราะใช้โครงสร้าง \"so + adjective + that + clause\" หมายถึง \"...มากเสียจนกระทั่ง...\" (กาแฟร้อนมากจนลวกลิ้นของฉัน) ส่วน such ต้องตามด้วยคำนาม (such + a/an + adj + noun + that)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-016",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The driver had to pay a ______ for parking his car in a restricted area.",
+    "choices": [
+      "income",
+      "fine",
+      "license",
+      "policy"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. fine (ค่าปรับ) เพราะประโยคหมายถึงคนขับรถต้องจ่ายค่าปรับเนื่องจากจอดรถในเขตหวงห้าม (restricted area) ส่วน income = รายได้, license = ใบอนุญาต, policy = นโยบาย",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-017",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "You must have a driving ______ before you can legally drive a car.",
+    "choices": [
+      "certificate",
+      "contract",
+      "regulation",
+      "license"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D. license เพราะคำว่า driving license หมายถึง ใบอนุญาตขับขี่ (ใบขับขี่) ซึ่งเป็นสิ่งที่ต้องมีก่อนจึงจะขับรถได้อย่างถูกกฎหมาย ส่วน certificate = ใบรับรอง, contract = สัญญา, regulation = กฎระเบียบ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-018",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The school has a new ______ that does not allow students to use phones in class.",
+    "choices": [
+      "policy",
+      "position",
+      "project",
+      "resource"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A. policy (นโยบาย) เพราะหมายถึงโรงเรียนมีนโยบายใหม่ที่ไม่อนุญาตให้นักเรียนใช้โทรศัพท์ในชั้นเรียน ส่วน position = ตำแหน่ง, project = โครงการ, resource = ทรัพยากร",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-019",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "She applied for the ______ of English teacher at a local school.",
+    "choices": [
+      "condition",
+      "standard",
+      "position",
+      "supervision"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. position (ตำแหน่งงาน) เพราะสำนวน apply for the position of ... หมายถึง สมัครงานในตำแหน่ง... ส่วน condition = เงื่อนไข/สภาพ, standard = มาตรฐาน, supervision = การนิเทศ/ควบคุมดูแล",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-020",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Students must ______ online before they can attend the training course.",
+    "choices": [
+      "measure",
+      "register",
+      "record",
+      "report"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. register (ลงทะเบียน) เพราะนักเรียนต้องลงทะเบียนออนไลน์ก่อนจึงจะสามารถเข้าร่วมหลักสูตรฝึกอบรม (training course) ได้ ส่วน measure = วัด, record = บันทึก, report = รายงาน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-021",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The principal made an ______ to tell students that school would be closed tomorrow.",
+    "choices": [
+      "announcement",
+      "analysis",
+      "objective",
+      "requirement"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A. announcement (ประกาศ) เพราะสำนวน make an announcement หมายถึง ออกประกาศ (ผู้อำนวยการได้ออกประกาศแจ้งนักเรียนว่าพรุ่งนี้โรงเรียนจะหยุด) ส่วน analysis = การวิเคราะห์, objective = วัตถุประสงค์, requirement = ข้อกำหนด",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-022",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "After completing the training course, each participant will receive a ______.",
+    "choices": [
+      "transcript",
+      "curriculum",
+      "regulation",
+      "certificate"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D. certificate (ใบรับรอง/เกียรติบัตร) เพราะหลังเรียนจบหลักสูตรฝึกอบรม ผู้เข้าร่วมแต่ละคนจะได้รับใบรับรอง ส่วน transcript = ใบแสดงผลการเรียน, curriculum = หลักสูตร, regulation = กฎระเบียบ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-023",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The school has changed its ______ to include more English and computer classes.",
+    "choices": [
+      "examination",
+      "education",
+      "curriculum",
+      "knowledge"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. curriculum (หลักสูตร) เพราะหมายถึงโรงเรียนได้ปรับเปลี่ยนหลักสูตรเพื่อเพิ่มวิชาภาษาอังกฤษและคอมพิวเตอร์ให้มากขึ้น ส่วน examination = การสอบ, education = การศึกษา, knowledge = ความรู้",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-024",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The scientist collected ______ from 500 participants to study their sleeping habits.",
+    "choices": [
+      "data",
+      "evidence",
+      "resources",
+      "records"
+    ],
+    "answer": 0,
+    "explanation": "ตอบ A. data (ข้อมูล) เพราะนักวิทยาศาสตร์เก็บรวบรวมข้อมูล (collect data) จากผู้เข้าร่วมทดลอง 500 คนเพื่อศึกษาพฤติกรรมการนอน ส่วน evidence = หลักฐาน, resources = ทรัพยากร, records = บันทึก/ประวัติ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-025",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The teacher used a bar ______ to show the number of boys and girls in each class.",
+    "choices": [
+      "method",
+      "percentage",
+      "result",
+      "chart"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D. chart เพราะคำว่า bar chart หมายถึง แผนภูมิแท่ง ซึ่งครูใช้แสดงจำนวนนักเรียนชายและหญิงในแต่ละห้องเรียน ส่วน method = วิธีการ, percentage = ร้อยละ, result = ผลลัพธ์",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-026",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The police found ______, including photos and videos, to help solve the crime.",
+    "choices": [
+      "analysis",
+      "evidence",
+      "knowledge",
+      "learning"
+    ],
+    "answer": 1,
+    "explanation": "ตอบ B. evidence (หลักฐาน) เพราะตำรวจพบหลักฐานรวมถึงภาพถ่ายและวิดีโอเพื่อช่วยคลี่คลายคดีอาชญากรรม (solve the crime) ส่วน analysis = การวิเคราะห์, knowledge = ความรู้, learning = การเรียนรู้",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-027",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "The teacher uses a fun ______ to help students remember new English words.",
+    "choices": [
+      "measure",
+      "record",
+      "method",
+      "standard"
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. method (วิธีการ) เพราะครูใช้วิธีการที่สนุกสนานเพื่อช่วยให้นักเรียนจำคำศัพท์ภาษาอังกฤษใหม่ ๆ ได้ ส่วน measure = มาตรการ/การวัด, record = บันทึก, standard = มาตรฐาน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-028",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "At the Pharmacy\nA: Excuse me, do you have anything for a sore throat?\nB: ______.",
+    "choices": [
+      "The nearest hospital is 2 kilometers.",
+      "I'm afraid we don't accept credit cards.",
+      "Yes, these lozenges might help relieve the pain.",
+      "You should make an appointment with the dentist."
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. \"ครับ/ค่ะ ยาอมแก้เจ็บคอเหล่านี้อาจช่วยบรรเทาอาการปวดได้\" (lozenges = ยาอมแก้เจ็บคอ, relieve the pain = บรรเทาอาการปวด) ซึ่งตอบรับคำถามที่ลูกค้าถามหายาแก้เจ็บคอ (sore throat) ในร้านขายยาได้ตรงประเด็นที่สุด",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-029",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Making Plans with a Friend\nA: How about going to the cinema this Saturday?\nB: ______.",
+    "choices": [
+      "I haven't been to the cinema since last year.",
+      "The cinema is located on the second floor.",
+      "I think the tickets are quite expensive.",
+      "That sounds great! What time should we meet?"
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D. \"ฟังดูดีเลย! เราควรนัดเจอกันกี่โมงดี\" เป็นการตอบรับคำชวน \"How about going to the cinema this Saturday?\" (เสาร์นี้ไปดูหนังกันไหม) อย่างเหมาะสมที่สุดในการนัดหมายกับเพื่อน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-030",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Asking for Directions\nA: Excuse me, could you tell me how to get to the nearest post office?\nB: ______.",
+    "choices": [
+      "The post office closes at five o'clock.",
+      "I usually send my letters by express mail.",
+      "You need to bring your identification card.",
+      "Go straight ahead and turn left at the traffic lights."
+    ],
+    "answer": 3,
+    "explanation": "ตอบ D. \"เดินตรงไปข้างหน้าแล้วเลี้ยวซ้ายตรงสัญญาณไฟจราจร\" เป็นการบอกเส้นทาง (Asking for Directions) ที่ตอบคำถาม \"how to get to the nearest post office?\" (จะไปที่ทำการไปรษณีย์ที่ใกล้ที่สุดได้อย่างไร) ได้ถูกต้อง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-031",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "At a Clothing Store\nA: Excuse me, can I try this shirt on?\nB: ______.",
+    "choices": [
+      "I'm sorry, we don't offer home delivery.",
+      "The shirt is made of 100% cotton.",
+      "Of course. The fitting rooms are over there.",
+      "We have a special discount on shirts today."
+    ],
+    "answer": 2,
+    "explanation": "ตอบ C. \"ได้เลยครับ/ค่ะ ห้องลองเสื้ออยู่ทางโน้น\" (fitting rooms = ห้องลองเสื้อ) เป็นคำตอบที่สอดคล้องกับคำขออนุญาตลองเสื้อ \"can I try this shirt on?\" (try on = ลองสวมใส่)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-032",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "At a Restaurant\nA: Excuse me, I'm allergic to shrimp. Does this dish contain any?\nB: ______________.",
+    "choices": [
+      "We have a table available near the window.",
+      "Let me check with the chef to make sure.",
+      "The restaurant has been open for ten years.",
+      "Would you like to pay by cash or credit card?"
+    ],
+    "answer": 1,
+    "explanation": "ผู้ถามแจ้งว่าแพ้กุ้ง (allergic to shrimp) และถามว่าอาหารจานนี้มีกุ้งเป็นส่วนผสมหรือไม่ (Does this dish contain any?) พนักงานจึงควรตอบรับอย่างเหมาะสมว่าจะไปตรวจสอบกับเชฟให้แน่ใจ (Let me check with the chef to make sure.) ส่วนตัวเลือกอื่นไม่ตรงกับคำถาม เช่น เรื่องโต๊ะว่าง อายุร้าน หรือวิธีชำระเงิน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-033",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Situation: Your classmate invites you to a birthday party, but you have already made other plans. You say, \"____________.\"",
+    "choices": [
+      "I don't like going to parties with you.",
+      "I'm sorry, but I won't be able to make it.",
+      "You should have invited me earlier.",
+      "I don't think the party will be interesting."
+    ],
+    "answer": 1,
+    "explanation": "เมื่อเพื่อนชวนไปงานวันเกิดแต่เรามีนัดอื่นแล้ว ควรปฏิเสธอย่างสุภาพด้วยสำนวน \"I'm sorry, but I won't be able to make it.\" (ขอโทษนะ ฉันคงไปไม่ได้ / make it = ไปร่วมงานได้) ส่วนตัวเลือกอื่นไม่สุภาพหรือเป็นการตำหนิเพื่อน",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-034",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Situation: You are at a restaurant, and the waiter brings you the wrong dish. You say, \"____________.\"",
+    "choices": [
+      "I didn't know your restaurant had this dish.",
+      "Why do you always serve the wrong food?",
+      "Could you tell me what time the restaurant closes?",
+      "Excuse me, I think there has been a mistake with my order."
+    ],
+    "answer": 3,
+    "explanation": "เมื่อพนักงานเสิร์ฟอาหารผิดจาน ควรแจ้งอย่างสุภาพว่า \"Excuse me, I think there has been a mistake with my order.\" (ขอโทษนะครับ/คะ คิดว่าน่าจะมีความผิดพลาดเกี่ยวกับรายการอาหารที่สั่ง) ส่วน A และ C ไม่แก้ปัญหา และ B ฟังดูตำหนิรุนแรงเกินไป",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-035",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Situation: Your friend has just received a scholarship to study abroad. You say, \"____________.\"",
+    "choices": [
+      "I hope you can apply for a scholarship next year.",
+      "You should have studied harder.",
+      "I'm sorry to hear about your situation.",
+      "Congratulations! You really deserve it."
+    ],
+    "answer": 3,
+    "explanation": "เมื่อเพื่อนเพิ่งได้รับทุนการศึกษาไปเรียนต่อต่างประเทศ (received a scholarship to study abroad) ควรแสดงความยินดีด้วยประโยค \"Congratulations! You really deserve it.\" (ยินดีด้วยนะ เธอคู่ควรกับมันจริงๆ) ส่วนตัวเลือกอื่นเป็นการแสดงความเสียใจหรือตำหนิซึ่งไม่เหมาะกับสถานการณ์",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-036",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Situation: You are in a meeting, but you don't understand what your colleague has just explained. You say, \"____________.\"",
+    "choices": [
+      "I don't agree with your explanation.",
+      "You shouldn't explain things so quickly.",
+      "Could you go over that part one more time?",
+      "I think we should cancel this meeting."
+    ],
+    "answer": 2,
+    "explanation": "เมื่อไม่เข้าใจสิ่งที่เพื่อนร่วมงานเพิ่งอธิบายในการประชุม ควรขอให้อธิบายซ้ำอย่างสุภาพว่า \"Could you go over that part one more time?\" (ช่วยทวน/อธิบายส่วนนั้นอีกครั้งได้ไหม; go over = ทบทวน/อธิบายซ้ำ) ส่วนตัวเลือกอื่นไม่สุภาพหรือไม่ตรงจุดประสงค์",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-037",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Situation: You are shopping for a jacket, but the one you like is too small. You ask the shop assistant, \"____________.\"",
+    "choices": [
+      "Do you have this in a larger size?",
+      "Can you make this jacket shorter?",
+      "How long have you worked here?",
+      "Why is this jacket so expensive?"
+    ],
+    "answer": 0,
+    "explanation": "เสื้อแจ็กเก็ตที่ชอบมีขนาดเล็กเกินไป (too small) จึงควรถามพนักงานว่ามีไซซ์ที่ใหญ่กว่านี้หรือไม่ด้วยประโยค \"Do you have this in a larger size?\" (มีตัวนี้ไซซ์ใหญ่กว่านี้ไหม) ส่วนตัวเลือกอื่นถามเรื่องความยาว อายุงาน และราคาซึ่งไม่ตรงกับปัญหา",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-038",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "What does this sign warn you about?",
+    "choices": [
+      "Hot surface",
+      "Slippery floor",
+      "High voltage electricity",
+      "Falling objects"
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ไม่ปรากฏภาพป้ายสัญลักษณ์ในข้อความต้นฉบับ จึงไม่สามารถยืนยันคำตอบที่แท้จริงจากภาพได้) คำศัพท์ในตัวเลือก ได้แก่ Hot surface (พื้นผิวร้อน), Slippery floor (พื้นลื่น), High voltage electricity (ไฟฟ้าแรงสูง) และ Falling objects (ระวังสิ่งของตกหล่น)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-039",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "What does this sign tell you to do?",
+    "choices": [
+      "Keep the area clean.",
+      "Do not touch.",
+      "Put your phone away.",
+      "Take out the trash."
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ไม่ปรากฏภาพป้ายสัญลักษณ์ในข้อความต้นฉบับ จึงไม่สามารถยืนยันคำตอบที่แท้จริงจากภาพได้) คำสั่งในตัวเลือก ได้แก่ Keep the area clean. (รักษาความสะอาดบริเวณนี้), Do not touch. (ห้ามสัมผัส), Put your phone away. (เก็บโทรศัพท์) และ Take out the trash. (นำขยะไปทิ้ง)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-040",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "What does this sign warn drivers about?",
+    "choices": [
+      "Workers are repairing the road ahead.",
+      "People are not allowed to walk here.",
+      "Drivers must stop their vehicles.",
+      "The road is closed to all vehicles."
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ไม่ปรากฏภาพป้ายสัญลักษณ์ในข้อความต้นฉบับ จึงไม่สามารถยืนยันคำตอบที่แท้จริงจากภาพได้) ความหมายของตัวเลือก ได้แก่ Workers are repairing the road ahead. (มีคนงานซ่อมถนนข้างหน้า), People are not allowed to walk here. (ห้ามคนเดินผ่าน), Drivers must stop their vehicles. (ผู้ขับขี่ต้องหยุดรถ) และ The road is closed to all vehicles. (ปิดถนนห้ามรถทุกชนิดผ่าน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-041",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Look at the pie chart below and answer Questions 41-44\n\nWhat is the most popular free-time activity among the students?",
+    "choices": [
+      "Reading books",
+      "Playing sports",
+      "Watching videos",
+      "Playing video games"
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ไม่ปรากฏภาพแผนภูมิวงกลมในข้อความต้นฉบับ จึงไม่สามารถยืนยันคำตอบที่แท้จริงจากแผนภูมิได้) คำถามถามว่ากิจกรรมยามว่างใดได้รับความนิยมมากที่สุด (most popular free-time activity) ในกลุ่มนักเรียน โดยมีตัวเลือกคือ อ่านหนังสือ เล่นกีฬา ดูวิดีโอ และเล่นวิดีโอเกม",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-042",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Look at the pie chart below and answer Questions 41-44\n\nWhat percentage of students prefer either playing sports or playing video games?",
+    "choices": [
+      "35%",
+      "45%",
+      "50%",
+      "55%"
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ไม่ปรากฏภาพแผนภูมิวงกลมในข้อความต้นฉบับ จึงไม่สามารถคำนวณสัดส่วนจริงได้) คำถามถามหาผลรวมร้อยละของนักเรียนที่ชอบเล่นกีฬาหรือเล่นวิดีโอเกม (either playing sports or playing video games)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-043",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Look at the pie chart below and answer Questions 41-44\n\nWhich statement is TRUE according to the chart?",
+    "choices": [
+      "Playing sports is more popular than watching videos.",
+      "Reading books is the least popular activity on its own.",
+      "Half of the students prefer playing video games.",
+      "Reading books and other activities are equally popular."
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ไม่ปรากฏภาพแผนภูมิวงกลมในข้อความต้นฉบับ จึงไม่สามารถตรวจสอบข้อเท็จจริงจากแผนภูมิได้) คำถามให้เลือกข้อที่เป็นจริง (TRUE) โดยศัพท์สำคัญคือ the least popular (ได้รับความนิยมน้อยที่สุด), half (ครึ่งหนึ่ง = 50%) และ equally popular (ได้รับความนิยมเท่ากัน)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-044",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "Look at the pie chart below and answer Questions 41-44\n\nWhich statement can be concluded from the pie chart?",
+    "choices": [
+      "Most students prefer physical activities.",
+      "Reading books is more popular than playing sports.",
+      "More than half of the students prefer watching videos or playing video games.",
+      "Playing sports is twice as popular as reading books."
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ไม่ปรากฏภาพแผนภูมิวงกลมในข้อความต้นฉบับ จึงไม่สามารถตรวจสอบข้อสรุปจากแผนภูมิได้) ศัพท์สำคัญในตัวเลือก ได้แก่ physical activities (กิจกรรมทางกาย), more than half (มากกว่าครึ่ง) และ twice as popular as (ได้รับความนิยมเป็นสองเท่าของ)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-045",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "In the 1990s, children often spent long car rides looking out of windows because there were no smartphones or tablets. Sometimes, they felt bored, but this quiet time helped them think, use their imagination, and find ways to entertain themselves.\n\nWhy Boredom Is Good for the Brain\nResearch suggests that boredom can help children's brains grow. When children are not busy with games or videos, they have time to:\n• Be creative: Think of new ideas.\n• Understand themselves: Think about their feelings and experiences.\n• Remember: Remember things they have learned.\n• Plan: Think about what they want to do in the future.\n\nThe Problem with Too Much Screen Time\nToday, many children spend their free time watching videos, playing games, or using social media. Smartphones and tablets offer entertainment all the time, so children rarely feel bored. However, spending too much time on screens may make it harder for children to use their imagination, think for themselves, and stay focused.\n\nWhy Quiet Time Is Important\nChildren need time away from screens to think and relax. Simple activities, such as riding in a car without a phone or eating without watching videos, can help them become more creative and independent. Sometimes, doing nothing and simply looking out of a window can actually help children's brains grow.\n\nSources:\nThe New York Times\nPsychology Today\nChild Mind Institute\n\nWhat did children often do during long car rides in the 1990s?",
+    "choices": [
+      "Play games on their phones",
+      "Watch videos on tablets",
+      "Look out of car windows",
+      "Read stories on social media"
+    ],
+    "answer": 2,
+    "explanation": "จากย่อหน้าแรกของบทความระบุว่า ในยุค 1990 เด็กๆ มักใช้เวลาระหว่างนั่งรถทางไกลมองออกไปนอกหน้าต่าง (\"spent long car rides looking out of windows\") เพราะยังไม่มีสมาร์ทโฟนหรือแท็บเล็ต จึงตอบ C (Look out of car windows)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-046",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "In the 1990s, children often spent long car rides looking out of windows because there were no smartphones or tablets. Sometimes, they felt bored, but this quiet time helped them think, use their imagination, and find ways to entertain themselves.\n\nWhy Boredom Is Good for the Brain\nResearch suggests that boredom can help children's brains grow. When children are not busy with games or videos, they have time to:\n• Be creative: Think of new ideas.\n• Understand themselves: Think about their feelings and experiences.\n• Remember: Remember things they have learned.\n• Plan: Think about what they want to do in the future.\n\nThe Problem with Too Much Screen Time\nToday, many children spend their free time watching videos, playing games, or using social media. Smartphones and tablets offer entertainment all the time, so children rarely feel bored. However, spending too much time on screens may make it harder for children to use their imagination, think for themselves, and stay focused.\n\nWhy Quiet Time Is Important\nChildren need time away from screens to think and relax. Simple activities, such as riding in a car without a phone or eating without watching videos, can help them become more creative and independent. Sometimes, doing nothing and simply looking out of a window can actually help children's brains grow.\n\nSources:\nThe New York Times\nPsychology Today\nChild Mind Institute\n\nWhich of the following is NOT mentioned as a benefit of boredom?",
+    "choices": [
+      "Improving physical strength",
+      "Understanding personal feelings",
+      "Remembering learned information",
+      "Thinking about future plans"
+    ],
+    "answer": 0,
+    "explanation": "ในหัวข้อ \"Why Boredom Is Good for the Brain\" ระบุประโยชน์ของความเบื่อไว้ 4 ข้อ คือ ความคิดสร้างสรรค์ การเข้าใจความรู้สึกและประสบการณ์ของตนเอง (B) การจดจำสิ่งที่เรียนรู้มา (C) และการวางแผนอนาคต (D) แต่ไม่ได้กล่าวถึงการเพิ่มความแข็งแรงทางร่างกาย (Improving physical strength) จึงตอบ A",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-047",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "In the 1990s, children often spent long car rides looking out of windows because there were no smartphones or tablets. Sometimes, they felt bored, but this quiet time helped them think, use their imagination, and find ways to entertain themselves.\n\nWhy Boredom Is Good for the Brain\nResearch suggests that boredom can help children's brains grow. When children are not busy with games or videos, they have time to:\n• Be creative: Think of new ideas.\n• Understand themselves: Think about their feelings and experiences.\n• Remember: Remember things they have learned.\n• Plan: Think about what they want to do in the future.\n\nThe Problem with Too Much Screen Time\nToday, many children spend their free time watching videos, playing games, or using social media. Smartphones and tablets offer entertainment all the time, so children rarely feel bored. However, spending too much time on screens may make it harder for children to use their imagination, think for themselves, and stay focused.\n\nWhy Quiet Time Is Important\nChildren need time away from screens to think and relax. Simple activities, such as riding in a car without a phone or eating without watching videos, can help them become more creative and independent. Sometimes, doing nothing and simply looking out of a window can actually help children's brains grow.\n\nSources:\nThe New York Times\nPsychology Today\nChild Mind Institute\n\nWhat can be true about a child who spends some time without a phone?",
+    "choices": [
+      "The child will become bored all the time.",
+      "The child may learn to enjoy their own thoughts.",
+      "The child will stop enjoying digital games.",
+      "The child may find it harder to make plans."
+    ],
+    "answer": 1,
+    "explanation": "บทความระบุว่าเวลาเงียบๆ ที่ห่างจากหน้าจอช่วยให้เด็กได้คิด ใช้จินตนาการ และหาวิธีสร้างความบันเทิงให้ตัวเอง รวมถึงช่วยพัฒนาความคิดสร้างสรรค์และความเป็นตัวของตัวเอง ดังนั้น B (เด็กอาจเรียนรู้ที่จะเพลิดเพลินกับความคิดของตนเอง) จึงเป็นจริงได้ ส่วน A, C และ D กล่าวเกินจริงหรือขัดแย้งกับเนื้อเรื่อง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-048",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "In the 1990s, children often spent long car rides looking out of windows because there were no smartphones or tablets. Sometimes, they felt bored, but this quiet time helped them think, use their imagination, and find ways to entertain themselves.\n\nWhy Boredom Is Good for the Brain\nResearch suggests that boredom can help children's brains grow. When children are not busy with games or videos, they have time to:\n• Be creative: Think of new ideas.\n• Understand themselves: Think about their feelings and experiences.\n• Remember: Remember things they have learned.\n• Plan: Think about what they want to do in the future.\n\nThe Problem with Too Much Screen Time\nToday, many children spend their free time watching videos, playing games, or using social media. Smartphones and tablets offer entertainment all the time, so children rarely feel bored. However, spending too much time on screens may make it harder for children to use their imagination, think for themselves, and stay focused.\n\nWhy Quiet Time Is Important\nChildren need time away from screens to think and relax. Simple activities, such as riding in a car without a phone or eating without watching videos, can help them become more creative and independent. Sometimes, doing nothing and simply looking out of a window can actually help children's brains grow.\n\nSources:\nThe New York Times\nPsychology Today\nChild Mind Institute\n\nWhich word is closest in meaning to \"independent\" in the passage?",
+    "choices": [
+      "Confident",
+      "Free",
+      "Intelligent",
+      "Responsible"
+    ],
+    "answer": 1,
+    "explanation": "คำว่า \"independent\" แปลว่า เป็นอิสระ พึ่งพาตนเองได้ ไม่ต้องขึ้นอยู่กับสิ่งอื่น (ในบริบทนี้คือไม่พึ่งพาหน้าจอตลอดเวลา) ซึ่งใกล้เคียงความหมายกับคำว่า \"Free\" (อิสระ) มากที่สุด ส่วน Confident = มั่นใจ, Intelligent = ฉลาด และ Responsible = มีความรับผิดชอบ",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-049",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "In the 1990s, children often spent long car rides looking out of windows because there were no smartphones or tablets. Sometimes, they felt bored, but this quiet time helped them think, use their imagination, and find ways to entertain themselves.\n\nWhy Boredom Is Good for the Brain\nResearch suggests that boredom can help children's brains grow. When children are not busy with games or videos, they have time to:\n• Be creative: Think of new ideas.\n• Understand themselves: Think about their feelings and experiences.\n• Remember: Remember things they have learned.\n• Plan: Think about what they want to do in the future.\n\nThe Problem with Too Much Screen Time\nToday, many children spend their free time watching videos, playing games, or using social media. Smartphones and tablets offer entertainment all the time, so children rarely feel bored. However, spending too much time on screens may make it harder for children to use their imagination, think for themselves, and stay focused.\n\nWhy Quiet Time Is Important\nChildren need time away from screens to think and relax. Simple activities, such as riding in a car without a phone or eating without watching videos, can help them become more creative and independent. Sometimes, doing nothing and simply looking out of a window can actually help children's brains grow.\n\nSources:\nThe New York Times\nPsychology Today\nChild Mind Institute\n\nIn the sentence “Sometimes, they felt bored, but this quiet time helped them think,” what does “they” refer to?",
+    "choices": [
+      "Parents",
+      "Drivers",
+      "Researchers"
+    ],
+    "answer": 0,
+    "explanation": "(หมายเหตุ: ตัวเลือกต้นฉบับขาดข้อ D ไป มีเพียง A, B, C) ในประโยคก่อนหน้ากล่าวถึง \"In the 1990s, children often spent long car rides...\" ดังนั้นสรรพนาม \"they\" ในประโยค \"Sometimes, they felt bored...\" จึงหมายถึง children (เด็กๆ) ไม่ใช่ Parents (พ่อแม่), Drivers (คนขับรถ) หรือ Researchers (นักวิจัย)",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  },
+  {
+    "id": "ka-english-spec2026-s1-050",
+    "subject": "ka-english",
+    "topic": "ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)",
+    "question": "In the 1990s, children often spent long car rides looking out of windows because there were no smartphones or tablets. Sometimes, they felt bored, but this quiet time helped them think, use their imagination, and find ways to entertain themselves.\n\nWhy Boredom Is Good for the Brain\nResearch suggests that boredom can help children's brains grow. When children are not busy with games or videos, they have time to:\n• Be creative: Think of new ideas.\n• Understand themselves: Think about their feelings and experiences.\n• Remember: Remember things they have learned.\n• Plan: Think about what they want to do in the future.\n\nThe Problem with Too Much Screen Time\nToday, many children spend their free time watching videos, playing games, or using social media. Smartphones and tablets offer entertainment all the time, so children rarely feel bored. However, spending too much time on screens may make it harder for children to use their imagination, think for themselves, and stay focused.\n\nWhy Quiet Time Is Important\nChildren need time away from screens to think and relax. Simple activities, such as riding in a car without a phone or eating without watching videos, can help them become more creative and independent. Sometimes, doing nothing and simply looking out of a window can actually help children's brains grow.\n\nSources:\nThe New York Times\nPsychology Today\nChild Mind Institute\n\nWhat is the main message of the passage?",
+    "choices": [
+      "Children should stop using all digital devices.",
+      "Long car rides are better than other activities.",
+      "Modern technology makes children less intelligent.",
+      "Quiet time and boredom can help children develop."
+    ],
+    "answer": 3,
+    "explanation": "สาระสำคัญของบทความคือการชี้ให้เห็นว่าความเบื่อ (boredom) และช่วงเวลาที่เงียบสงบห่างจากหน้าจอ (quiet time) ช่วยกระตุ้นพัฒนาการทางสมอง ความคิดสร้างสรรค์ และการคิดด้วยตนเองของเด็กๆ ได้ จึงตรงกับข้อ D ส่วนตัวเลือก A, B และ C กล่าวเกินจริงหรือไม่ตรงกับเนื้อเรื่อง",
+    "source": "แนวข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1"
+  }
+]

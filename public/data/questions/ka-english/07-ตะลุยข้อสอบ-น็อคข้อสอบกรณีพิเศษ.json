@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "ka-english-tutor69-knock-001",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "These oranges ________ really sweet.",
+    "choices": [
+      "is",
+      "am",
+      "are",
+      "will"
+    ],
+    "answer": 2,
+    "explanation": "ประธานคือ These oranges (ส้มเหล่านี้) เป็นคำนามพหูพจน์ จึงใช้กริยา are ให้สอดคล้องกับประธาน โดย really sweet แปลว่า หวานมาก (ส่วน will เป็นกริยาช่วย ต้องตามด้วยกริยาแท้ เช่น will be)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-002",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Sally and Paul has 3 cats. _______ cats are cute.",
+    "choices": [
+      "Her",
+      "His",
+      "Our",
+      "Their"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคแรกกล่าวถึงบุคคล 2 คนคือ Sally and Paul ซึ่งเป็นพหูพจน์ (they) ดังนั้นคำคุณศัพท์แสดงความเป็นเจ้าของ (possessive adjective) ที่ใช้นำหน้าคำนาม cats คือ Their (ของพวกเขา)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-003",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The manager wants the files. Can you give ______ to her?",
+    "choices": [
+      "it",
+      "him",
+      "her",
+      "them"
+    ],
+    "answer": 3,
+    "explanation": "คำนามที่กล่าวถึงก่อนหน้าคือ the files (แฟ้มเอกสารหลายแฟ้ม) ซึ่งเป็นพหูพจน์ จึงต้องใช้สรรพนามรูปกรรมพหูพจน์ them แทนคำนามดังกล่าวหลังคำว่า give (ให้)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-004",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Water _________ at 100 degrees Celsius.",
+    "choices": [
+      "boil",
+      "boils",
+      "boiling",
+      "boiled"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคกล่าวถึงข้อเท็จจริงทางวิทยาศาสตร์ (น้ำเดือดที่ 100 องศาเซลเซียส) จึงใช้ Present Simple Tense และประธาน Water เป็นคำนามนับไม่ได้ (เอกพจน์) กริยาจึงต้องเติม -s เป็น boils (เดือด)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-005",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Can you turn off the TV? ____________.",
+    "choices": [
+      "I study.",
+      "I studied.",
+      "I am studying.",
+      "I have studied."
+    ],
+    "answer": 2,
+    "explanation": "คำถามขอให้ปิดทีวีในขณะนี้ (turn off the TV = ปิดทีวี) เหตุผลที่สอดคล้องที่สุดคือการกำลังอ่านหนังสือหรือเรียนอยู่ในปัจจุบัน จึงใช้ Present Continuous Tense คือ I am studying. (ฉันกำลังเรียน/อ่านหนังสืออยู่)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-006",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Chris is hungry. He ______ breakfast yet.",
+    "choices": [
+      "doesn't eat",
+      "isn't eating",
+      "hasn't eaten",
+      "didn't eat"
+    ],
+    "answer": 2,
+    "explanation": "มีคำบอกเวลา yet (ยัง...เลย) ในประโยคปฏิเสธที่เชื่อมโยงกับผลในปัจจุบัน (Chris is hungry = คริสหิว) จึงใช้ Present Perfect Tense รูปปฏิเสธกับประธานเอกพจน์ He คือ hasn't eaten (ยังไม่ได้กินข้าวเช้า)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-007",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Last year, we _______ the Eiffel Tower in Paris.",
+    "choices": [
+      "visit",
+      "visited",
+      "are visiting",
+      "will visit"
+    ],
+    "answer": 1,
+    "explanation": "มีคำบอกเวลาในอดีตชัดเจนคือ Last year (ปีที่แล้ว) จึงต้องใช้ Past Simple Tense (กริยาช่อง 2) คือ visited (ได้ไปเยี่ยมชม)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-008",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "________ you _________ the new teacher yesterday?",
+    "choices": [
+      "Do, meet",
+      "Do, met",
+      "Did, meet",
+      "Did, met"
+    ],
+    "answer": 2,
+    "explanation": "มีคำบอกเวลาในอดีตคือ yesterday (เมื่อวานนี้) ประโยคคำถามใน Past Simple Tense จึงต้องใช้กริยาช่วย Did ขึ้นต้น และตามด้วยกริยาแท้รูปเดิม (V.1) คือ meet (พบ)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-009",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "By the end of this month, we _______ the project.",
+    "choices": [
+      "finish",
+      "are finishing",
+      "will be finishing",
+      "will have finished"
+    ],
+    "answer": 3,
+    "explanation": "โครงสร้าง By + เวลาในอนาคต (By the end of this month = ภายในสิ้นเดือนนี้) ใช้กับ Future Perfect Tense (will have + V.3) เพื่อแสดงว่าเหตุการณ์จะเสร็จสมบูรณ์ก่อนถึงเวลาดังกล่าว จึงตอบ will have finished",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-010",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The boxes on the shelf ______ empty.",
+    "choices": [
+      "is",
+      "are",
+      "have",
+      "has"
+    ],
+    "answer": 1,
+    "explanation": "ประธานหลักของประโยคคือ The boxes (กล่องหลายใบ) ซึ่งเป็นพหูพจน์ (ส่วน on the shelf เป็นส่วนขยาย) และตามด้วยคำคุณศัพท์ empty (ว่างเปล่า) จึงต้องใช้กริยา are",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-011",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Your ________ will be paid on the third week of each month.",
+    "choices": [
+      "salary",
+      "contract",
+      "business",
+      "occupation"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคกล่าวถึงสิ่งที่จะถูกจ่ายให้ในสัปดาห์ที่สามของทุกเดือน (be paid = ได้รับการจ่ายเงิน) คำที่เหมาะสมที่สุดคือ salary (เงินเดือน) ส่วน contract (สัญญา), business (ธุรกิจ) และ occupation (อาชีพ) ไม่ตรงความหมาย",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-012",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "They are interviewing three _________ for the position of sales manager.",
+    "choices": [
+      "employees",
+      "employers",
+      "colleagues",
+      "candidates"
+    ],
+    "answer": 3,
+    "explanation": "บริบทกล่าวถึงการสัมภาษณ์คน 3 คนสำหรับตำแหน่งผู้จัดการฝ่ายขาย (for the position of sales manager) จึงหมายถึง candidates (ผู้สมัคร/ผู้เข้าคัดเลือก) ส่วน employees (ลูกจ้าง), employers (นายจ้าง) และ colleagues (เพื่อนร่วมงาน) ไม่สอดคล้อง",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-013",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "We are working with a team of ________ on the plans for the new building.",
+    "choices": [
+      "architects",
+      "journalists",
+      "firefighters",
+      "secretaries"
+    ],
+    "answer": 0,
+    "explanation": "การทำงานร่วมกับทีมเพื่อทำแบบแปลนอาคารใหม่ (plans for the new building) เป็นหน้าที่ของ architects (สถาปนิก) ส่วน journalists (นักข่าว), firefighters (นักดับเพลิง) และ secretaries (เลขานุการ) ไม่ตรงกับบริบท",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-014",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Thailand is a favorite ___________ for many tourists.",
+    "choices": [
+      "vehicle",
+      "journey",
+      "immigration",
+      "destination"
+    ],
+    "answer": 3,
+    "explanation": "ประเทศไทยเป็นจุดหมายปลายทางยอดนิยมของนักท่องเที่ยวจำนวนมาก (destination = จุดหมายปลายทาง) ส่วน vehicle (ยานพาหนะ), journey (การเดินทาง) และ immigration (การตรวจคนเข้าเมือง) ไม่เหมาะสมกับบริบท",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-015",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The _______ rises during the day and falls during the night.",
+    "choices": [
+      "season",
+      "disaster",
+      "environment",
+      "temperature"
+    ],
+    "answer": 3,
+    "explanation": "สิ่งที่สูงขึ้นในตอนกลางวันและลดลงในตอนกลางคืน (rises ... and falls) คือ temperature (อุณหภูมิ) ส่วน season (ฤดูกาล), disaster (ภัยพิบัติ) และ environment (สิ่งแวดล้อม) ไม่สอดคล้องกับความหมาย",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-016",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: Where do you live?\nNorah: _____________.",
+    "choices": [
+      "In Phuket.",
+      "I have a house in Phuket.",
+      "I was born in Phuket.",
+      "I was raised in Phuket."
+    ],
+    "answer": 0,
+    "explanation": "คำถาม Where do you live? ถามว่าคุณอาศัยอยู่ที่ไหน คำตอบที่ตรงประเด็นและเป็นธรรมชาติที่สุดคือ In Phuket. (ที่ภูเก็ต) ส่วนตัวเลือกอื่นบอกเพียงว่ามีบ้าน เกิด หรือถูกเลี้ยงดูมาที่ภูเก็ต",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-017",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: How deep is the pool?\nNorah: _____________.",
+    "choices": [
+      "5 meters",
+      "5 minutes",
+      "5 hours",
+      "5 blocks"
+    ],
+    "answer": 0,
+    "explanation": "คำถาม How deep...? ถามถึงความลึกของสระว่ายน้ำ จึงต้องตอบเป็นหน่วยวัดความยาวหรือความลึก คือ 5 meters (5 เมตร) ส่วน minutes/hours เป็นหน่วยเวลา และ blocks ใช้บอกช่วงตึก/ระยะทางบนถนน",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-018",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: How tall are you?\nNorah: _____________.",
+    "choices": [
+      "24 years old",
+      "160 cm",
+      "55 kg",
+      "August 8"
+    ],
+    "answer": 1,
+    "explanation": "คำถาม How tall are you? ถามถึงส่วนสูง (tall = สูง) จึงต้องตอบเป็นหน่วยความสูงคือ 160 cm (160 เซนติเมตร)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-019",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: What do you do?\nNorah: _____________.",
+    "choices": [
+      "I am a doctor.",
+      "I am doing well, thanks.",
+      "I am doing my homework.",
+      "I do my best."
+    ],
+    "answer": 0,
+    "explanation": "สำนวน What do you do? ใช้ถามถึงอาชีพการงาน (ไม่ใช่ถามว่ากำลังทำอะไรอยู่) ดังนั้นคำตอบที่ถูกต้องคือ I am a doctor. (ฉันเป็นหมอ)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-020",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: How much does your rent cost?\nNorah: _____________.",
+    "choices": [
+      "2500 baht",
+      "2500 kilometers",
+      "2500 pieces",
+      "2500 times"
+    ],
+    "answer": 0,
+    "explanation": "คำถาม How much does your rent cost? ถามถึงราคาค่าเช่า (rent = ค่าเช่า) จึงต้องตอบเป็นหน่วยเงิน คือ 2500 baht (2,500 บาท)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-021",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: How often do you exercise?\nNorah: _____________.",
+    "choices": [
+      "2 times",
+      "Twice a week",
+      "I go running.",
+      "In the park."
+    ],
+    "answer": 1,
+    "explanation": "คำถาม How often...? ถามถึงความถี่ในการทำกิจกรรม คำตอบที่ถูกต้องตามหลักภาษาคือ Twice a week (สัปดาห์ละ 2 ครั้ง) ซึ่งระบุทั้งจำนวนครั้งและช่วงเวลาอย่างชัดเจน",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-022",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: How are you doing?\nNorah: _____________.",
+    "choices": [
+      "I am working now.",
+      "I am doing great.",
+      "I am a police officer.",
+      "By car."
+    ],
+    "answer": 1,
+    "explanation": "สำนวน How are you doing? ใช้ทักทายถามสารทุกข์สุกดิบว่า \"เป็นอย่างไรบ้าง\" คำตอบที่เหมาะสมคือ I am doing great. (ฉันสบายดีมาก)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-023",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: What is your father like?\nNorah: _____________.",
+    "choices": [
+      "Funny and smart",
+      "Isaan food",
+      "Riding a bicycle",
+      "An apple doesn't fall far from a tree"
+    ],
+    "answer": 0,
+    "explanation": "โครงสร้าง What is ... like? ใช้ถามถึงลักษณะนิสัยหรือบุคลิกภาพ จึงตอบว่า Funny and smart (ตลกและฉลาด) ส่วนสำนวน An apple doesn't fall far from a tree แปลว่า ลูกไม้หล่นไม่ไกลต้น",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-024",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: What does your father look like?\nNorah: _____________.",
+    "choices": [
+      "He is forty-five years old",
+      "He is friendly and hardworking.",
+      "He likes looking at the stars at night.",
+      "He is tall and has short black hair."
+    ],
+    "answer": 3,
+    "explanation": "คำถาม What does ... look like? ใช้ถามถึงรูปร่างหน้าตาภายนอก จึงตอบว่า He is tall and has short black hair. (เขาตัวสูงและมีผมสั้นสีดำ) ส่วน friendly and hardworking เป็นการบอกนิสัยใจคอ",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-025",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: What does your father like?\nNorah: _____________.",
+    "choices": [
+      "He enjoys cooking Thai food.",
+      "He usually wakes up at six o'clock.",
+      "He likes playing football on weekends.",
+      "He teaches mathematics at a high school."
+    ],
+    "answer": 2,
+    "explanation": "คำถาม What does your father like? ถามถึงสิ่งที่พ่อชอบ (like = ชอบ) ตัวเลือก He likes playing football on weekends. (เขาชอบเล่นฟุตบอลในวันสุดสัปดาห์) ตอบตรงโครงสร้างคำถามที่สุด (หมายเหตุ: ในภาษาอังกฤษทั่วไปตัวเลือก A. He enjoys cooking Thai food. ก็สื่อความหมายถึงสิ่งที่ชอบได้เช่นกัน)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-026",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "What does this sign mean?",
+    "choices": [
+      "You must not litter.",
+      "You must not take a photo.",
+      "You must not feed animals.",
+      "You must not walk on the grass."
+    ],
+    "answer": 0,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพป้ายประกอบ จึงไม่สามารถยืนยันภาพจริงได้ แต่คำศัพท์สำคัญของแต่ละตัวเลือกคือ litter (ทิ้งขยะ), take a photo (ถ่ายรูป), feed animals (ให้อาหารสัตว์) และ walk on the grass (เดินบนสนามหญ้า) โดย must not แปลว่า ห้าม/ต้องไม่ทำ",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-027",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "What does this sign mean?",
+    "choices": [
+      "There is a school nearby.",
+      "There is a village ahead.",
+      "You must lower your speed.",
+      "You must increase your speed."
+    ],
+    "answer": 2,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพป้ายประกอบ จึงไม่สามารถยืนยันภาพจริงได้ คำศัพท์สำคัญคือ school nearby (มีโรงเรียนอยู่ใกล้ๆ), village ahead (มีหมู่บ้านอยู่ข้างหน้า), lower your speed (ลดความเร็วลง) และ increase your speed (เพิ่มความเร็ว)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-028",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "What does this sign mean?",
+    "choices": [
+      "Do not feed the koalas.",
+      "You will see the koalas ahead.",
+      "The koalas can be dangerous.",
+      "Please help preserve koalas."
+    ],
+    "answer": 1,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพป้ายประกอบ จึงไม่สามารถยืนยันภาพจริงได้ แต่ป้ายจราจรรูปโคอาล่าที่พบได้บ่อยมักเตือนว่ามีสัตว์ข้างหน้า (You will see the koalas ahead.) คำศัพท์อื่นได้แก่ feed (ให้อาหาร), dangerous (อันตราย) และ preserve (อนุรักษ์)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-029",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "What does this sign mean?",
+    "choices": [
+      "Do not drink this.",
+      "The area is dangerous.",
+      "You can buy poison here.",
+      "You must not enter the area."
+    ],
+    "answer": 1,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพป้ายประกอบ จึงไม่สามารถยืนยันภาพจริงได้ คำศัพท์สำคัญคือ dangerous (อันตราย), poison (ยาพิษ) และ must not enter (ห้ามเข้า) ซึ่งมักใช้กับป้ายเตือนเขตอันตรายหรือสารพิษ",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-030",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Where can you see this sign?",
+    "choices": [
+      "At school",
+      "At the library",
+      "At the hospital",
+      "At the museum"
+    ],
+    "answer": 1,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพป้ายประกอบ จึงไม่สามารถยืนยันภาพจริงได้ โดยสถานที่ในตัวเลือกคือ school (โรงเรียน), library (ห้องสมุด), hospital (โรงพยาบาล) และ museum (พิพิธภัณฑ์) ซึ่งป้ายงดใช้เสียงมักพบที่ห้องสมุดหรือโรงพยาบาล",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-031",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The supermarket near Jenny's house is open every day from 7 a.m. to 10 p.m. It has many different sections, such as fruits and vegetables, meat, dairy, and household goods. Jenny usually shops there on Saturday mornings. She uses a list so she doesn't forget anything. The store is busy at the weekend, and she sometimes waits in line at the cashier. There are also self-checkout machines for people who want to pay quickly. Jenny brings her own shopping bags to help the environment. The staff are polite and always ready to help customers.\n\nHow many hours does the supermarket open for?",
+    "choices": [
+      "7 hours",
+      "10 hours",
+      "15 hours",
+      "17 hours"
+    ],
+    "answer": 2,
+    "explanation": "บทความระบุว่าซูเปอร์มาร์เก็ตเปิดตั้งแต่ 7.00 น. ถึง 22.00 น. (from 7 a.m. to 10 p.m.) เมื่อคำนวณเวลาเปิดทำการทั้งหมดจะได้ 22 - 7 = 15 ชั่วโมง (15 hours)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-032",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The supermarket near Jenny's house is open every day from 7 a.m. to 10 p.m. It has many different sections, such as fruits and vegetables, meat, dairy, and household goods. Jenny usually shops there on Saturday mornings. She uses a list so she doesn't forget anything. The store is busy at the weekend, and she sometimes waits in line at the cashier. There are also self-checkout machines for people who want to pay quickly. Jenny brings her own shopping bags to help the environment. The staff are polite and always ready to help customers.\n\nWhen does Jenny usually do her shopping?",
+    "choices": [
+      "Sunday afternoon",
+      "Saturday morning",
+      "Friday evening",
+      "Monday night"
+    ],
+    "answer": 1,
+    "explanation": "ในบทความระบุชัดเจนว่า Jenny usually shops there on Saturday mornings. (เจนนี่มักไปซื้อของที่นั่นในเช้าวันเสาร์) จึงตอบ Saturday morning",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-033",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The supermarket near Jenny's house is open every day from 7 a.m. to 10 p.m. It has many different sections, such as fruits and vegetables, meat, dairy, and household goods. Jenny usually shops there on Saturday mornings. She uses a list so she doesn't forget anything. The store is busy at the weekend, and she sometimes waits in line at the cashier. There are also self-checkout machines for people who want to pay quickly. Jenny brings her own shopping bags to help the environment. The staff are polite and always ready to help customers.\n\nWhy does Jenny use a shopping list?",
+    "choices": [
+      "To save money",
+      "To compare prices",
+      "So she doesn't forget anything",
+      "To shop faster"
+    ],
+    "answer": 2,
+    "explanation": "บทความกล่าวว่า She uses a list so she doesn't forget anything. (เธอใช้รายการซื้อของเพื่อที่จะได้ไม่ลืมสิ่งใด) จึงตรงกับตัวเลือก So she doesn't forget anything",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-034",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The supermarket near Jenny's house is open every day from 7 a.m. to 10 p.m. It has many different sections, such as fruits and vegetables, meat, dairy, and household goods. Jenny usually shops there on Saturday mornings. She uses a list so she doesn't forget anything. The store is busy at the weekend, and she sometimes waits in line at the cashier. There are also self-checkout machines for people who want to pay quickly. Jenny brings her own shopping bags to help the environment. The staff are polite and always ready to help customers.\n\nWhat is one way Jenny helps the environment?",
+    "choices": [
+      "She walks to the store",
+      "She shops online",
+      "She brings her own shopping bags",
+      "She only buys organic food"
+    ],
+    "answer": 2,
+    "explanation": "บทความระบุว่า Jenny brings her own shopping bags to help the environment. (เจนนี่นำถุงใส่ของมาเองเพื่อช่วยสิ่งแวดล้อม) จึงตอบ She brings her own shopping bags",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-035",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The supermarket near Jenny's house is open every day from 7 a.m. to 10 p.m. It has many different sections, such as fruits and vegetables, meat, dairy, and household goods. Jenny usually shops there on Saturday mornings. She uses a list so she doesn't forget anything. The store is busy at the weekend, and she sometimes waits in line at the cashier. There are also self-checkout machines for people who want to pay quickly. Jenny brings her own shopping bags to help the environment. The staff are polite and always ready to help customers.\n\nWhat can people use if they want to pay quickly?",
+    "choices": [
+      "Gift cards",
+      "Express cashier lanes",
+      "Mobile apps",
+      "Self-checkout machines"
+    ],
+    "answer": 3,
+    "explanation": "บทความระบุว่า There are also self-checkout machines for people who want to pay quickly. (ยังมีเครื่องชำระเงินด้วยตนเองสำหรับคนที่ต้องการจ่ายเงินอย่างรวดเร็ว) จึงตอบ Self-checkout machines",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-036",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "My brother usually ________ up at 7 o'clock.",
+    "choices": [
+      "wake",
+      "wakes",
+      "waking",
+      "will wake"
+    ],
+    "answer": 1,
+    "explanation": "คำว่า \"usually\" (โดยปกติ/เป็นประจำ) แสดงว่าเป็น Present Simple Tense ที่กล่าวถึงกิจวัตร ประธาน \"My brother\" เป็นเอกพจน์บุรุษที่ 3 กริยาจึงต้องเติม -s เป็น wakes (ตื่นนอน)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-037",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Everybody ________ to pass the exam.",
+    "choices": [
+      "hope",
+      "hopes",
+      "hoping",
+      "will hope"
+    ],
+    "answer": 1,
+    "explanation": "สรรพนามไม่ชี้เฉพาะ \"Everybody\" (ทุกคน) ใช้กับกริยาเอกพจน์เสมอ ดังนั้นในประโยค Present Simple กริยาจึงต้องเติม -s เป็น hopes (หวังว่า)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-038",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The museum is free. You ________ pay to get in.",
+    "choices": [
+      "can't pay",
+      "mustn't pay",
+      "shouldn't pay",
+      "don't have to pay"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคหน้าบอกว่า \"The museum is free.\" (พิพิธภัณฑ์เข้าฟรี) จึงสอดคล้องกับ don't have to pay (ไม่จำเป็นต้องจ่ายเงิน) เพื่อเข้าชม ส่วน mustn't แปลว่า ห้าม และ shouldn't แปลว่า ไม่ควร",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-039",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "We won't go camping ______ there is a heavy storm.",
+    "choices": [
+      "and",
+      "so",
+      "although",
+      "because"
+    ],
+    "answer": 3,
+    "explanation": "ประโยคหลังเป็นเหตุผลของประโยคหน้า (\"เราจะไม่ไปตั้งแคมป์ เพราะว่ามีพายุหนัก\") จึงใช้คำเชื่อมบอกเหตุผลว่า because (เพราะว่า)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-040",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "There __________ a storm yesterday.",
+    "choices": [
+      "is",
+      "are",
+      "was",
+      "were"
+    ],
+    "answer": 2,
+    "explanation": "มีคำบอกเวลาในอดีต \"yesterday\" (เมื่อวานนี้) จึงต้องใช้ Past Simple Tense และคำนาม \"a storm\" (พายุ 1 ลูก) เป็นเอกพจน์ จึงใช้ was",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-041",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Paper _________ from wood.",
+    "choices": [
+      "makes",
+      "made",
+      "is making",
+      "is made"
+    ],
+    "answer": 3,
+    "explanation": "\"Paper\" (กระดาษ) เป็นประธานที่ไม่สามารถทำตัวเองได้ ต้องใช้รูปประโยคถูกกระทำ (Passive Voice: be + V3) ในรูป Present Simple สำหรับข้อเท็จจริงทั่วไป คือ is made (ถูกทำมาจากไม้)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-042",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "English ________ around the world.",
+    "choices": [
+      "speaks",
+      "is speaking",
+      "is spoken",
+      "has spoken"
+    ],
+    "answer": 2,
+    "explanation": "\"English\" (ภาษาอังกฤษ) เป็นภาษาที่ถูกพูดโดยผู้คน ไม่สามารถพูดเองได้ จึงต้องใช้ Passive Voice (is + V3) เป็น is spoken (ถูกใช้พูดกันทั่วโลก)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-043",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Today is ____________ than yesterday.",
+    "choices": [
+      "hot",
+      "hotter",
+      "more hot",
+      "the hottest"
+    ],
+    "answer": 1,
+    "explanation": "มีคำว่า \"than\" แสดงการเปรียบเทียบขั้นกว่า (Comparative) คำคุณศัพท์พยางค์เดียว \"hot\" ที่มีสระ 1 ตัว + ตัวสะกด 1 ตัว ให้เบิ้ลตัวสะกดแล้วเติม -er เป็น hotter (ร้อนกว่า)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-044",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Can we meet _______ July 25?",
+    "choices": [
+      "in",
+      "on",
+      "at",
+      "during"
+    ],
+    "answer": 1,
+    "explanation": "การบอกวันที่แบบระบุวันและเดือนชัดเจน (July 25 = วันที่ 25 กรกฎาคม) ต้องใช้คำบุพบท on เสมอ",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-045",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "If I were you, I _______ exercise more.",
+    "choices": [
+      "will",
+      "would",
+      "could",
+      "should"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคเงื่อนไขแบบที่ 2 (Second Conditional: If + S + V2/were, S + would + V1) ใช้สมมติสิ่งที่ไม่เป็นจริงในปัจจุบัน (\"ถ้าฉันเป็นคุณ ฉันจะออกกำลังกายให้มากขึ้น\") จึงใช้ would",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-046",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "You can see many camels when you drive across the ___________.",
+    "choices": [
+      "lake",
+      "desert",
+      "ocean",
+      "island"
+    ],
+    "answer": 1,
+    "explanation": "ประโยคกล่าวถึง \"camels\" (อูฐ) ซึ่งอาศัยอยู่ในทะเลทราย ดังนั้นเมื่อขับรถข้าม desert (ทะเลทราย) จึงเห็นอูฐจำนวนมาก (lake = ทะเลสาบ, ocean = มหาสมุทร, island = เกาะ)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-047",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "It's very difficult to drive on the road because of the _________.",
+    "choices": [
+      "flood",
+      "cloud",
+      "heat",
+      "global warming"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคกล่าวว่า \"การขับรถบนถนนเป็นเรื่องยากมากเพราะ...\" คำที่เหมาะสมที่สุดคือ flood (น้ำท่วม) ส่วน cloud = เมฆ, heat = ความร้อน, global warming = ภาวะโลกร้อน",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-048",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "After several months, Liam fully ___________ from his heart attack.",
+    "choices": [
+      "hurt",
+      "rested",
+      "coughed",
+      "recovered"
+    ],
+    "answer": 3,
+    "explanation": "สำนวน recover from แปลว่า ฟื้นตัวจาก (อาการเจ็บป่วย) ประโยคจึงหมายความว่า \"หลังจากผ่านไปหลายเดือน เลียมก็ฟื้นตัวจากอาการหัวใจวายอย่างเต็มที่\" (hurt = เจ็บ, rested = พักผ่อน, coughed = ไอ)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-049",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Adding chilies to the soup makes it more ___________.",
+    "choices": [
+      "sour",
+      "spicy",
+      "bitter",
+      "bland"
+    ],
+    "answer": 1,
+    "explanation": "\"Adding chilies\" (การเติมพริก) ลงในซุปจะทำให้ซุปมีรสชาติ spicy (เผ็ด) ส่วน sour = เปรี้ยว, bitter = ขม, bland = จืดชืด",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-050",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "I wasn't quite ___________. That's why I lost my money.",
+    "choices": [
+      "careful",
+      "worried",
+      "satisfied",
+      "hardworking"
+    ],
+    "answer": 0,
+    "explanation": "ประโยคหลังระบุว่า \"That's why I lost my money.\" (นั่นคือเหตุผลที่ฉันทำเงินหาย) จึงต้องตอบ careful (ระมัดระวัง) รวมความหมายได้ว่า \"ฉันไม่ค่อยระมัดระวังเท่าไร\" (worried = กังวล, satisfied = พึงพอใจ, hardworking = ขยัน)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-051",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: How do you feel about him?\nNorah: _____________.",
+    "choices": [
+      "I feel tired.",
+      "He is very friendly.",
+      "My brother is 24 years old.",
+      "I am feeling better now."
+    ],
+    "answer": 1,
+    "explanation": "คำถาม \"How do you feel about him?\" ถามความคิดเห็นหรือความรู้สึกที่มีต่อเขา (\"คุณรู้สึกอย่างไรเกี่ยวกับเขา\") คำตอบที่สอดคล้องที่สุดคือ He is very friendly. (เขาเป็นกันเองมาก)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-052",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: Whose wallet is this?\nNorah: _____________.",
+    "choices": [
+      "It's Noah's.",
+      "I bought it last year.",
+      "It's black and made of leather.",
+      "It costs about twenty dollars."
+    ],
+    "answer": 0,
+    "explanation": "คำถาม \"Whose wallet is this?\" (กระเป๋าสตางค์ใบนี้เป็นของใคร) ใช้ถามความเป็นเจ้าของ คำตอบที่ถูกต้องจึงเป็น It's Noah's. (มันเป็นของโนอาห์)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-053",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: How long have you lived in this town?\nNorah: _____________.",
+    "choices": [
+      "For 6 years.",
+      "I moved to this town because of my job.",
+      "This town is very quiet and friendly.",
+      "I enjoy living in this town."
+    ],
+    "answer": 0,
+    "explanation": "คำถาม \"How long have you lived in this town?\" ถามระยะเวลา (\"คุณอาศัยอยู่ในเมืองนี้นานเท่าไรแล้ว\") จึงต้องตอบเป็นระยะเวลาคือ For 6 years. (เป็นเวลา 6 ปี)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-054",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: Who are they looking for?\nNorah: _____________.",
+    "choices": [
+      "A new apartment",
+      "Their friends",
+      "At the sky",
+      "They lost their phones."
+    ],
+    "answer": 1,
+    "explanation": "คำถาม \"Who are they looking for?\" ถามถึงบุคคล (\"พวกเขากำลังมองหาใคร\"; look for = มองหา) คำตอบที่เป็นบุคคลจึงคือ Their friends (เพื่อนๆ ของพวกเขา)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-055",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: What time is it?\nNorah: _____________.",
+    "choices": [
+      "25 minutes.",
+      "It's a half past ten.",
+      "Just a few hours.",
+      "It's winter time."
+    ],
+    "answer": 1,
+    "explanation": "คำถาม \"What time is it?\" ใช้ถามเวลา (\"กี่โมงแล้ว\") คำตอบที่บอกเวลาตามนาฬิกาคือ It's a half past ten. (สิบโมงครึ่ง; half past ten = 10:30) ส่วนตัวเลือกอื่นบอกระยะเวลาหรือฤดูกาล",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-056",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: Why is he very successful?\nNorah: _____________.",
+    "choices": [
+      "He lives in a big house.",
+      "He owns a large company.",
+      "He is successful at a very young age.",
+      "He is very diligent and never gives up."
+    ],
+    "answer": 3,
+    "explanation": "คำถาม \"Why is he very successful?\" ถามหาเหตุผล (\"ทำไมเขาจึงประสบความสำเร็จมาก\") คำตอบที่อธิบายสาเหตุจึงคือ He is very diligent and never gives up. (เขาขยันหมั่นเพียรมากและไม่เคยยอมแพ้; diligent = ขยันหมั่นเพียร, give up = ยอมแพ้)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-057",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: Which car is yours?\nNorah: _____________.",
+    "choices": [
+      "The blue car over there.",
+      "I bought my car last year.",
+      "I usually drive to work every day.",
+      "My car is parked near the entrance."
+    ],
+    "answer": 0,
+    "explanation": "คำถาม \"Which car is yours?\" ใช้ถามเจาะจงว่าคันไหนเป็นรถของคุณ คำตอบที่ชี้เฉพาะเจาะจงว่าคันใดคือ The blue car over there. (รถสีน้ำเงินคันที่อยู่ตรงนั้น)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-058",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: When will you go to the beach?\nNorah: _____________.",
+    "choices": [
+      "Last weekend.",
+      "Next Saturday.",
+      "With my friends.",
+      "I love swimming and sunbathing at the beach."
+    ],
+    "answer": 1,
+    "explanation": "คำถาม \"When will you go to the beach?\" ใช้ \"will\" ถามถึงเวลาในอนาคต (\"คุณจะไปชายหาดเมื่อไร\") จึงต้องตอบเป็นเวลาในอนาคตคือ Next Saturday. (วันเสาร์หน้า) ส่วน Last weekend เป็นอดีต",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-059",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: Would you like something to drink?\nNorah: _____________.",
+    "choices": [
+      "A glass of water, please.",
+      "I drank some water an hour ago.",
+      "I am feeling thirsty right now.",
+      "There is a bottle of water on the table."
+    ],
+    "answer": 0,
+    "explanation": "คำถาม \"Would you like something to drink?\" เป็นการเสนอเครื่องดื่ม (\"รับเครื่องดื่มอะไรไหม\") คำตอบรับอย่างสุภาพและระบุสิ่งที่ต้องการคือ A glass of water, please. (ขอน้ำเปล่าหนึ่งแก้วครับ/ค่ะ)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-060",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Nick: Do you mind if I smoke?\nNorah: _____________.",
+    "choices": [
+      "No, go ahead.",
+      "Yes, I do.",
+      "I quit smoking last year.",
+      "Smoking is bad for your health."
+    ],
+    "answer": 0,
+    "explanation": "คำถาม \"Do you mind if I smoke?\" แปลว่า \"คุณจะรังเกียจไหมถ้าฉันสูบบุหรี่\" หากอนุญาตให้ทำได้ต้องตอบเชิงปฏิเสธว่าไม่รังเกียจ คือ No, go ahead. (ไม่เลย เชิญตามสบาย)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-061",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Where can you see this sign?",
+    "choices": [
+      "At the park",
+      "At a cafeteria",
+      "At the library",
+      "At the restaurant"
+    ],
+    "answer": 2,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพป้ายประกอบ จึงไม่สามารถยืนยันคำตอบจากภาพได้โดยตรง โดยทั่วไปโจทย์ลักษณะนี้มักเป็นป้ายขอความร่วมมืองดใช้เสียงหรือเงียบ (Silence / Be quiet) ซึ่งพบได้ที่ห้องสมุด (At the library)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-062",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "What does this sign mean?",
+    "choices": [
+      "Turn left and right.",
+      "Go straight.",
+      "Don't drink and drive.",
+      "The road is slippery."
+    ],
+    "answer": 3,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพป้ายประกอบ จึงไม่สามารถยืนยันคำตอบจากภาพได้โดยตรง โดยทั่วไปข้อสอบจราจรที่มีตัวเลือกหลอกอย่าง Turn left and right มักคู่กับภาพเตือนถนนลื่น (The road is slippery = ถนนลื่น) หรือหากเป็นภาพแก้ว/ขวดเหล้ากับรถจะหมายถึง Don't drink and drive (เมาไม่ขับ)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-063",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Which sentence best describe the picture?",
+    "choices": [
+      "The weather is very hot.",
+      "Horses are crossing the field.",
+      "The animals are drinking water.",
+      "Some cows are standing in the field."
+    ],
+    "answer": 3,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพประกอบ จึงไม่สามารถยืนยันคำตอบจากภาพได้โดยตรง จากตัวเลือกทั้งหมด ประโยคบรรยายภาพที่มีรายละเอียดเฉพาะเจาะจงมักเป็นคำตอบของข้อสอบลักษณะนี้ เช่น Some cows are standing in the field. (มีวัวบางตัวยืนอยู่ในทุ่งหญ้า)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-064",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "How many tablets are there in the bottle?",
+    "choices": [
+      "0.6",
+      "1",
+      "21",
+      "90"
+    ],
+    "answer": 3,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพฉลากยาประกอบ จึงไม่สามารถยืนยันตัวเลขจากฉลากได้โดยตรง โดยทั่วไปจำนวนเม็ดยา (tablets) ในขวดมักเป็นจำนวนเต็มมาตรฐานอย่าง 90 เม็ด (90 tablets) ส่วน 0.6 มักเป็นปริมาณความเข้มข้นตัวยา และ 1 มักเป็นขนาดรับประทานต่อครั้ง",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-065",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "According to the label, what is CORRECT?",
+    "choices": [
+      "This medicine should be taken twice a day.",
+      "This medicine is the most effective before meal.",
+      "You should discontinue using if you are vomiting.",
+      "You might have diarrhea while taking this medicine."
+    ],
+    "answer": 3,
+    "explanation": "หมายเหตุ: ข้อความต้นฉบับไม่มีภาพฉลากยาประกอบ จึงไม่สามารถตรวจสอบข้อเท็จจริงจากฉลากได้โดยตรง ทั้งนี้คำศัพท์สำคัญในตัวเลือก ได้แก่ discontinue = หยุดใช้, vomiting = อาเจียน, diarrhea = ท้องเสีย",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-066",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Read the passage and answer the question:\n\nThe beach near Sarah's town is a popular place to relax and enjoy the outdoors. It is open to visitors every day and is especially busy on weekends. Sarah often goes there with her family during the summer. They enjoy swimming, building sandcastles, and walking along the shore. There are several food stalls that sell snacks and cold drinks. Lifeguards watch the beach to help keep visitors safe. Sarah always wears sunscreen to protect her skin from the sun. She likes the beach because it is clean, peaceful, and beautiful.\n\nWhy does Sarah often go to the beach?",
+    "choices": [
+      "To study with her friends",
+      "To buy clothes",
+      "To play basketball",
+      "To relax and enjoy outdoor activities with her family"
+    ],
+    "answer": 3,
+    "explanation": "เนื้อเรื่องระบุว่าชายหาดเป็นสถานที่ยอดนิยมในการพักผ่อนและเพลิดเพลินกับกิจกรรมกลางแจ้ง (\"a popular place to relax and enjoy the outdoors\") และซาร่าห์มักไปที่นั่นกับครอบครัวในฤดูร้อน จึงตรงกับ To relax and enjoy outdoor activities with her family (เพื่อพักผ่อนและสนุกกับกิจกรรมกลางแจ้งกับครอบครัว)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-067",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Read the passage and answer the question:\n\nThe beach near Sarah's town is a popular place to relax and enjoy the outdoors. It is open to visitors every day and is especially busy on weekends. Sarah often goes there with her family during the summer. They enjoy swimming, building sandcastles, and walking along the shore. There are several food stalls that sell snacks and cold drinks. Lifeguards watch the beach to help keep visitors safe. Sarah always wears sunscreen to protect her skin from the sun. She likes the beach because it is clean, peaceful, and beautiful.\n\nWhen is the beach especially busy?",
+    "choices": [
+      "On weekdays",
+      "In the morning only",
+      "On weekends",
+      "At night"
+    ],
+    "answer": 2,
+    "explanation": "เนื้อเรื่องประโยคที่ 2 ระบุชัดเจนว่า \"...and is especially busy on weekends.\" (และจะคึกคัก/คนเยอะเป็นพิเศษในวันสุดสัปดาห์) จึงตอบ On weekends (ในวันสุดสัปดาห์)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-068",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Read the passage and answer the question:\n\nThe beach near Sarah's town is a popular place to relax and enjoy the outdoors. It is open to visitors every day and is especially busy on weekends. Sarah often goes there with her family during the summer. They enjoy swimming, building sandcastles, and walking along the shore. There are several food stalls that sell snacks and cold drinks. Lifeguards watch the beach to help keep visitors safe. Sarah always wears sunscreen to protect her skin from the sun. She likes the beach because it is clean, peaceful, and beautiful.\n\nWhat do Sarah and her family enjoy doing at the beach?",
+    "choices": [
+      "Reading books and doing homework",
+      "Playing video games",
+      "Shopping for souvenirs",
+      "Swimming, building sandcastles, and walking along the shore"
+    ],
+    "answer": 3,
+    "explanation": "เนื้อเรื่องระบุว่า \"They enjoy swimming, building sandcastles, and walking along the shore.\" (พวกเขาสนุกกับการว่ายน้ำ ก่อปราสาททราย และเดินเลียบชายฝั่ง) ซึ่งตรงกับตัวเลือก D ทุกประการ",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-069",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "Read the passage and answer the question:\n\nThe beach near Sarah's town is a popular place to relax and enjoy the outdoors. It is open to visitors every day and is especially busy on weekends. Sarah often goes there with her family during the summer. They enjoy swimming, building sandcastles, and walking along the shore. There are several food stalls that sell snacks and cold drinks. Lifeguards watch the beach to help keep visitors safe. Sarah always wears sunscreen to protect her skin from the sun. She likes the beach because it is clean, peaceful, and beautiful.\n\nWhy does Sarah wear sunscreen?",
+    "choices": [
+      "To stay warm",
+      "To protect her skin from the sun",
+      "To swim faster",
+      "To keep insects away"
+    ],
+    "answer": 1,
+    "explanation": "เนื้อเรื่องระบุว่า \"Sarah always wears sunscreen to protect her skin from the sun.\" (ซาร่าห์ทาครีมกันแดดเสมอเพื่อปกป้องผิวของเธอจากแสงแดด; sunscreen = ครีมกันแดด) จึงตรงกับ To protect her skin from the sun",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  },
+  {
+    "id": "ka-english-tutor69-knock-070",
+    "subject": "ka-english",
+    "topic": "ตะลุยข้อสอบ ภาษาอังกฤษ (น็อคกรณีพิเศษ ชุด 1-2)",
+    "question": "The beach near Sarah's town is a popular place to relax and enjoy the outdoors. It is open to visitors every day and is especially busy on weekends. Sarah often goes there with her family during the summer. They enjoy swimming, building sandcastles, and walking along the shore. There are several food stalls that sell snacks and cold drinks. Lifeguards watch the beach to help keep visitors safe. Sarah always wears sunscreen to protect her skin from the sun. She likes the beach because it is clean, peaceful, and beautiful.\n\nHow does Sarah describe the beach?",
+    "choices": [
+      "Crowded, noisy, and dirty",
+      "Small, old, and expensive",
+      "Clean, peaceful, and beautiful",
+      "Cold, windy, and dangerous"
+    ],
+    "answer": 2,
+    "explanation": "ประโยคสุดท้ายของบทความระบุว่า \"She likes the beach because it is clean, peaceful, and beautiful.\" (เธอชอบชายหาดนี้เพราะมันสะอาด สงบ และสวยงาม) ดังนั้นตัวเลือก C จึงถูกต้องที่สุด (clean = สะอาด, peaceful = สงบ, beautiful = สวยงาม)",
+    "source": "น็อคข้อสอบกรณีพิเศษ ภาษาอังกฤษ ครูทิพย์ ชุด 1&2"
+  }
+]

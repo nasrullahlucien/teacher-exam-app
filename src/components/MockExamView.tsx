@@ -15,9 +15,119 @@ import { MockExamSession } from './MockExamSession'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../db'
 
-const READY_SUBJECTS = new Set(['kb-major', 'ka-civil', 'kb-teaching', 'kb-law'])
+const READY_SUBJECTS = new Set(['kb-major', 'ka-analysis', 'ka-english', 'ka-civil', 'kb-teaching', 'kb-law'])
 
 const MOCK_EXAM_SETS_2569 = [
+  {
+    id: 'g1-th1',
+    subjectId: 'ka-analysis',
+    topic: 'ข้อสอบเสมือนจริง ก1 ภาษาไทย ชุดที่ 1 (50 ข้อ)',
+    title: 'ก1 ภาษาไทย ชุดที่ 1 (รอบทั่วไป)',
+    badge: 'ภาค ก1',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'violet'
+  },
+  {
+    id: 'g1-th2',
+    subjectId: 'ka-analysis',
+    topic: 'ข้อสอบเสมือนจริง ก1 ภาษาไทย ชุดที่ 2 (50 ข้อ)',
+    title: 'ก1 ภาษาไทย ชุดที่ 2 (รอบทั่วไป)',
+    badge: 'ภาค ก1',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'violet'
+  },
+  {
+    id: 'g1-m1',
+    subjectId: 'ka-analysis',
+    topic: 'ข้อสอบเสมือนจริง คณิต-เหตุผล ชุดที่ 1',
+    title: 'ก1.2-1.3 คณิต-เหตุผล ชุดที่ 1',
+    badge: 'คณิต ก1',
+    questionsCount: 38,
+    timeMinutes: 60,
+    accent: 'sky'
+  },
+  {
+    id: 'g1-m2',
+    subjectId: 'ka-analysis',
+    topic: 'ข้อสอบเสมือนจริง คณิต-เหตุผล ชุดที่ 2',
+    title: 'ก1.2-1.3 คณิต-เหตุผล ชุดที่ 2',
+    badge: 'คณิต ก1',
+    questionsCount: 34,
+    timeMinutes: 50,
+    accent: 'sky'
+  },
+  {
+    id: 'g1-m3',
+    subjectId: 'ka-analysis',
+    topic: 'ข้อสอบเสมือนจริง คณิต-เหตุผล ชุดที่ 3',
+    title: 'ก1.2-1.3 คณิต-เหตุผล ชุดที่ 3',
+    badge: 'คณิต ก1',
+    questionsCount: 25,
+    timeMinutes: 40,
+    accent: 'sky'
+  },
+  {
+    id: 'g1-m4',
+    subjectId: 'ka-analysis',
+    topic: 'ข้อสอบเสมือนจริง คณิต-เหตุผล ชุดที่ 4',
+    title: 'ก1.2-1.3 คณิต-เหตุผล ชุดที่ 4',
+    badge: 'คณิต ก1',
+    questionsCount: 24,
+    timeMinutes: 40,
+    accent: 'sky'
+  },
+  {
+    id: 'g1-m5',
+    subjectId: 'ka-analysis',
+    topic: 'ข้อสอบเสมือนจริง คณิต-เหตุผล ชุดที่ 5 (FINAL)',
+    title: 'ก1.2-1.3 คณิต-เหตุผล ชุดที่ 5 (FINAL)',
+    badge: 'คณิต ก1',
+    questionsCount: 35,
+    timeMinutes: 50,
+    accent: 'sky'
+  },
+  {
+    id: 'g2-en1',
+    subjectId: 'ka-english',
+    topic: 'ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 1 (50 ข้อ)',
+    title: 'ก2 ภาษาอังกฤษ 2026 ชุดที่ 1',
+    badge: 'ภาค ก2',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'rose'
+  },
+  {
+    id: 'g2-en2',
+    subjectId: 'ka-english',
+    topic: 'ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ 2026 ชุดที่ 2 (50 ข้อ)',
+    title: 'ก2 ภาษาอังกฤษ 2026 ชุดที่ 2',
+    badge: 'ภาค ก2',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'rose'
+  },
+  {
+    id: 'g2-sp1',
+    subjectId: 'ka-english',
+    topic: 'ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1 (50 ข้อ)',
+    title: 'ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 1',
+    badge: 'ภาค ก2',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'amber'
+  },
+  {
+    id: 'g2-sp2',
+    subjectId: 'ka-english',
+    topic: 'ข้อสอบเสมือนจริง ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2 (50 ข้อ)',
+    title: 'ก2 ภาษาอังกฤษ รอบพิเศษ ชุดที่ 2',
+    badge: 'ภาค ก2',
+    questionsCount: 50,
+    timeMinutes: 60,
+    accent: 'amber'
+  },
   {
     id: 'g3-s1',
     subjectId: 'ka-civil',
@@ -42,7 +152,7 @@ const MOCK_EXAM_SETS_2569 = [
     id: 'g3-s3',
     subjectId: 'ka-civil',
     topic: 'ข้อสอบเสมือนจริง ก3 ชุด 3 (เรียงความ)',
-    title: 'ก3 ชุด 3: เรียงความ (6 ตัวเลือก)',
+    title: 'ก3 ชุด 3: เรียงความ (6–8 ตัวเลือก)',
     badge: 'ภาค ก3',
     questionsCount: 20,
     timeMinutes: 60,
@@ -72,7 +182,7 @@ const MOCK_EXAM_SETS_2569 = [
     id: 'k3-s3',
     subjectId: 'kb-law',
     topic: 'ข้อสอบเสมือนจริง ข3 ชุด 3 (เรียงความสั้น)',
-    title: 'ข3 ชุด 3: เรียงความสั้น (6 ตัวเลือก)',
+    title: 'ข3 ชุด 3: เรียงความสั้น (6–9 ตัวเลือก)',
     badge: 'ภาค ข3',
     questionsCount: 10,
     timeMinutes: 30,
@@ -165,14 +275,15 @@ export const MockExamView: React.FC = () => {
       if (selectedSubjectId !== 'all' && !READY_SUBJECTS.has(selectedSubjectId)) {
         const subj = subjects.find((s) => s.id === selectedSubjectId)
         alert(
-          `🔒 หมวดวิชา "${subj?.name || ''}" ยังไม่พร้อมสำหรับการจำลองสอบจริงครับ (ปัจจุบันมีเพียงตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือก "ข้าราชการที่ดี (666 ข้อ)", "กฎหมายการศึกษาฯ (70 ข้อ)" หรือ "วิชาเอก วิทยาศาสตร์ (1,742 ข้อ)" ครับ!`
+          `🔒 หมวดวิชา "${subj?.name || ''}" ยังไม่พร้อมสำหรับการจำลองสอบจริงครับ (ปัจจุบันมีเพียงตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึกจาก 6 หมวดที่พร้อมแล้ว ได้แก่ ภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน", "กฎหมายการศึกษาฯ" หรือ "วิชาเอก (วิทยาศาสตร์)" ครับ!`
         )
         setIsLoading(false)
         return
       }
 
       if (selectedSubjectId === 'all') {
-        pool = await fetchAllQuestions()
+        const allQs = await fetchAllQuestions()
+        pool = allQs.filter((q) => READY_SUBJECTS.has(q.subject))
       } else {
         const subj = subjects.find((s) => s.id === selectedSubjectId)
         title = `จำลองสอบ: ${subj?.name || 'รายวิชา'}`
@@ -237,14 +348,14 @@ export const MockExamView: React.FC = () => {
           <div>
             <h3 className="text-sm font-bold text-slate-800 flex items-center gap-1.5">
               <span>📋</span>
-              <span>ข้อสอบเสมือนจริง ปี 2569 (6 ชุด)</span>
+              <span>ข้อสอบเสมือนจริง ปี 2569 ({MOCK_EXAM_SETS_2569.length} ชุด)</span>
             </h3>
             <p className="text-[11px] text-slate-500 mt-0.5">
               ทำครบชุดตามลำดับจริง พร้อมจับเวลาตามเกณฑ์สอบ สพฐ.
             </p>
           </div>
           <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 border border-indigo-200 shrink-0">
-            180 ข้อ
+            {MOCK_EXAM_SETS_2569.reduce((sum, s) => sum + s.questionsCount, 0)} ข้อ
           </span>
         </div>
 
@@ -261,7 +372,13 @@ export const MockExamView: React.FC = () => {
                 <div className="flex items-center gap-1.5 mb-0.5">
                   <span
                     className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                      setItem.subjectId === 'ka-civil'
+                      setItem.subjectId === 'ka-analysis'
+                        ? setItem.badge.includes('คณิต')
+                          ? 'bg-sky-100 text-sky-700'
+                          : 'bg-violet-100 text-violet-700'
+                        : setItem.subjectId === 'ka-english'
+                        ? 'bg-rose-100 text-rose-700'
+                        : setItem.subjectId === 'ka-civil'
                         ? 'bg-blue-100 text-blue-700'
                         : 'bg-emerald-100 text-emerald-700'
                     }`}
