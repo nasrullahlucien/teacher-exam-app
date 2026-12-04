@@ -2,6 +2,7 @@ export interface Subject {
   id: string
   part: 'ก' | 'ข'
   name: string
+  maxScore?: number
 }
 
 export interface Question {

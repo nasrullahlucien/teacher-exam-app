@@ -418,14 +418,12 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
   // Icons and visual badges for subjects
   const subjectMeta: Record<string, { icon: string; desc: string }> = {
-    'ka-analysis': { icon: '🧮', desc: 'คณิตศาสตร์ ตรรกะ บทความ' },
-    'ka-english': { icon: '🇬🇧', desc: 'Grammar Vocab Reading' },
-    'ka-civil': { icon: '🏛️', desc: 'ระเบียบข้าราชการ จริยธรรม' },
-    'kb-teaching': { icon: '🧑‍🏫', desc: 'หลักสูตร จิตวิทยา การประเมิน' },
-    'kb-law': { icon: '⚖️', desc: 'พ.ร.บ.การศึกษา คุรุสภา' },
-    'kb-reform': { icon: '🚀', desc: 'ยุทธศาสตร์ชาติ จุดเน้น ศธ.' },
-    'kb-general': { icon: '🌐', desc: 'เหตุการณ์ปัจจุบัน เศรษฐกิจ' },
+    'ka-analysis': { icon: '🧮', desc: 'ภาษาไทย คณิตศาสตร์ เหตุผล' },
+    'ka-english': { icon: '🇬🇧', desc: 'Grammar Vocab Conversation Reading' },
+    'ka-civil': { icon: '🏛️', desc: 'ระเบียบข้าราชการ จริยธรรม กม.ปกครอง' },
     'kb-major': { icon: '🔬', desc: 'ฟิสิกส์ เคมี ชีวะ โลกดาราศาสตร์' },
+    'kb-teaching': { icon: '🧑‍🏫', desc: 'หลักสูตร จิตวิทยา การวัดประเมินผล' },
+    'kb-law': { icon: '⚖️', desc: 'พ.ร.บ.การศึกษา คุรุสภา ปฏิรูปการศึกษา' }
   }
 
   // 4 Major Science Disciplines
@@ -489,17 +487,13 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
         </div>
 
         {/* Readiness Info Banner */}
-        <div className="p-3.5 rounded-2xl bg-amber-50/90 border border-amber-200/80 text-amber-900 flex items-start gap-2.5 text-xs shadow-xs">
-          <span className="text-base shrink-0">💡</span>
+        <div className="p-3.5 rounded-2xl bg-emerald-50/90 border border-emerald-200/80 text-emerald-900 flex items-start gap-2.5 text-xs shadow-xs">
+          <span className="text-base shrink-0">✅</span>
           <div className="leading-relaxed">
-            <span className="font-bold">สถานะความพร้อม:</span> เปิดให้ฝึกทำจริงแล้ว 6 หมวด (ภาค ก ครบทั้ง 3 วิชา + ภาค ข 3 วิชา) ได้แก่{' '}
-            <span className="font-bold text-indigo-800">ภาค ก1 การคิดวิเคราะห์ (ไทย + คณิต)</span>,{' '}
-            <span className="font-bold text-rose-800">ภาค ก2 ภาษาอังกฤษ</span>,{' '}
-            <span className="font-bold text-blue-800">ภาค ก3 ข้าราชการที่ดี</span>,{' '}
-            <span className="font-bold text-teal-800">ภาค ข1 การจัดการเรียนการสอน</span>,{' '}
-            <span className="font-bold text-emerald-800">ภาค ข3 กฎหมายการศึกษาฯ</span> และ{' '}
-            <span className="font-bold text-purple-800">วิชาเอก วิทยาศาสตร์</span>{' '}
-            ส่วนอีก 2 หมวดอยู่ระหว่างจัดทำ (<span className="font-semibold text-amber-700">เร็วๆ นี้</span>)
+            <span className="font-bold">ครบโครงสร้างสอบจริง สพฐ. ทั้ง 6 วิชา:</span>{' '}
+            <span className="font-bold text-blue-800">ภาค ก (200 คะแนน)</span> คิดวิเคราะห์ 100 • อังกฤษ 50 • ข้าราชการที่ดี 50{' '}
+            และ{' '}
+            <span className="font-bold text-emerald-800">ภาค ข (200 คะแนน)</span> วิชาเอก 100 • การสอน 75 • กฎหมายฯ และปฏิรูปการศึกษา 25
           </div>
         </div>
 
@@ -546,7 +540,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 : 'text-slate-500 hover:text-slate-700'
             }`}
           >
-            ทั้งหมด (8 วิชา)
+            ทั้งหมด (6 วิชา)
           </button>
           <button
             type="button"
@@ -568,38 +562,38 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                 : 'text-slate-500 hover:text-slate-700'
             }`}
           >
-            ภาค ข (5 วิชา)
+            ภาค ข (3 วิชา)
           </button>
         </div>
 
-        {/* All Subjects Quick Option (Locked) */}
+        {/* All Subjects Quick Option (Unlocked!) */}
         {subjectFilterTab === 'all' && (
           <button
             type="button"
             onClick={() => {
-              alert(
-                '🔒 ขณะนี้ยังมีอีก 2 หมวดวิชา (แนวการปฏิรูปการศึกษา, ความรอบรู้ทั่วไป) ที่อยู่ระหว่างจัดทำข้อสอบฉบับเต็ม\n\n✨ แนะนำให้เลือกฝึกจาก 6 หมวดที่พร้อมใช้งานแล้ว ได้แก่ ภาค ก ครบทั้ง 3 วิชา (การคิดวิเคราะห์, ภาษาอังกฤษ, ข้าราชการที่ดี) รวมถึง การจัดการเรียนการสอน, กฎหมายการศึกษาฯ และวิชาเอก (วิทยาศาสตร์) ครับ'
-              )
+              setSelectedSubjectId('all')
+              setSelectedDiscipline('all')
+              setSelectedTopic('all')
+              setQuestionCount(20)
+              setIsShuffle(true)
+              setCurrentStep('configure')
             }}
-            className="w-full p-4 rounded-3xl bg-slate-100 border border-slate-200/80 text-slate-600 shadow-xs flex items-center justify-between opacity-80 hover:opacity-100 transition-all active:scale-[0.98]"
+            className="w-full p-4 rounded-3xl bg-gradient-to-r from-indigo-600 via-blue-600 to-emerald-600 text-white shadow-md shadow-indigo-500/20 flex items-center justify-between active:scale-[0.98] transition-all"
           >
             <div className="flex items-center gap-3">
-              <span className="text-3xl grayscale opacity-75">📚</span>
+              <span className="text-3xl">📚</span>
               <div className="text-left">
                 <div className="flex items-center gap-2">
-                  <span className="text-sm font-bold block leading-tight text-slate-700">
+                  <span className="text-sm font-bold block leading-tight">
                     รวมทุกหมวดวิชา (ภาค ก + ภาค ข)
                   </span>
-                  <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 text-slate-600 flex items-center gap-1">
-                    <Lock className="w-2.5 h-2.5" /> เร็วๆ นี้
-                  </span>
                 </div>
-                <span className="text-[11px] text-slate-400 block mt-0.5">
-                  จะเปิดให้ฝึกรวมเมื่อข้อสอบทุกหมวดพร้อมใช้งาน
+                <span className="text-[11px] text-blue-100 block mt-0.5">
+                  สุ่มฝึกครบทั้ง 6 วิชา ({Object.values(subjectQuestionCounts).reduce((a, b) => a + b, 0).toLocaleString()} ข้อ)
                 </span>
               </div>
             </div>
-            <Lock className="w-5 h-5 text-slate-400" />
+            <ChevronRight className="w-5 h-5 text-white/80" />
           </button>
         )}
 
@@ -651,7 +645,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     {isReady ? (
                       <>
                         <Sparkles className="w-2.5 h-2.5 text-purple-600" />
-                        <span>พร้อมฝึกจริง</span>
+                        <span>{s.maxScore ? `${s.maxScore} คะแนน` : 'พร้อมฝึกจริง'}</span>
                       </>
                     ) : (
                       <>

@@ -21,11 +21,9 @@ SUBJECT_IDS = [
     "ka-analysis",
     "ka-english",
     "ka-civil",
+    "kb-major",
     "kb-teaching",
-    "kb-law",
-    "kb-reform",
-    "kb-general",
-    "kb-major"
+    "kb-law"
 ]
 
 def sync_all():

@@ -231,7 +231,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
                 ภาค ก: ความรู้ความสามารถทั่วไป
               </h2>
             </div>
-            <span className="text-[11px] text-slate-400 font-medium">3 หมวดวิชา</span>
+            <span className="text-[11px] text-blue-600 font-semibold">3 วิชา • 200 คะแนน</span>
           </div>
 
           <div className="flex flex-col gap-2.5">
@@ -261,7 +261,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
                 ภาค ข: มาตรฐานความรู้และประสบการณ์วิชาชีพ
               </h2>
             </div>
-            <span className="text-[11px] text-slate-400 font-medium">5 หมวดวิชา</span>
+            <span className="text-[11px] text-emerald-600 font-semibold">3 วิชา • 200 คะแนน</span>
           </div>
 
           <div className="flex flex-col gap-2.5">
@@ -280,6 +280,20 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
                 )
               })}
           </div>
+        </div>
+
+        {/* Part ค Info Note */}
+        <div className="rounded-2xl p-3.5 bg-slate-50 border border-slate-200/80 flex items-center justify-between text-xs text-slate-600">
+          <div className="flex items-center gap-2">
+            <span className="w-2 h-4 bg-amber-500 rounded-full shrink-0" />
+            <div>
+              <span className="font-bold text-slate-700 block">ภาค ค: ความเหมาะสมกับตำแหน่ง วิชาชีพฯ</span>
+              <span className="text-[10px] text-slate-400">สอบสัมภาษณ์ แฟ้มสะสมงาน และการสาธิตการสอน</span>
+            </div>
+          </div>
+          <span className="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full shrink-0">
+            100 คะแนน
+          </span>
         </div>
       </div>
     </div>
@@ -351,24 +365,20 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
       }`}
     >
       <div className="flex items-start justify-between gap-2">
-        <div>
-          <div className="flex items-center gap-1.5">
-            <h3 className={`text-xs font-bold ${isReady ? 'text-slate-800' : 'text-slate-700'}`}>
+        <div className="min-w-0">
+          <div className="flex items-center gap-1.5 flex-wrap">
+            <h3 className={`text-xs font-bold leading-snug ${isReady ? 'text-slate-800' : 'text-slate-700'}`}>
               {subject.name}
             </h3>
-            {isReady ? (
-              <span className="text-[9px] font-extrabold px-1.5 py-0.5 rounded-full bg-purple-100 text-purple-800 border border-purple-200 flex items-center gap-0.5">
-                <Sparkles className="w-2.5 h-2.5 text-purple-600" /> พร้อมใช้งาน
-              </span>
-            ) : (
-              <span className="text-[9px] font-semibold px-1.5 py-0.5 rounded-full bg-slate-100 text-slate-500 border border-slate-200 flex items-center gap-0.5">
-                <Lock className="w-2.5 h-2.5 text-slate-400" /> เร็วๆ นี้
+            {subject.maxScore && (
+              <span className="text-[9px] font-extrabold px-1.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200 shrink-0">
+                เต็ม {subject.maxScore} คะแนน
               </span>
             )}
           </div>
           <span className="text-[10px] text-slate-400 block mt-0.5">
             {isReady
-              ? `คลังข้อสอบ: ${stats.totalQuestions} ข้อ | ทำแล้ว ${stats.totalAttempted} ครั้ง`
+              ? `คลังข้อสอบ: ${stats.totalQuestions.toLocaleString()} ข้อ | ทำแล้ว ${stats.totalAttempted} ครั้ง`
               : `ยังไม่มีข้อสอบ • อยู่ระหว่างจัดทำ`}
           </span>
         </div>

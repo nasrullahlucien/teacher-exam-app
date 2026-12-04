@@ -17,6 +17,35 @@ import { db } from '../db'
 
 const READY_SUBJECTS = new Set(['kb-major', 'ka-analysis', 'ka-english', 'ka-civil', 'kb-teaching', 'kb-law'])
 
+const OFFICIAL_BLUEPRINT_EXAMS = [
+  {
+    id: 'official-part-a',
+    title: 'จำลองสอบ ภาค ก เต็มรูปแบบ',
+    subtitle: 'คิดวิเคราะห์ 100 • อังกฤษ 50 • ข้าราชการที่ดี 50',
+    badge: 'ภาค ก เต็ม 200 คะแนน',
+    timeMinutes: 180,
+    color: 'blue',
+    sections: [
+      { subjectId: 'ka-analysis', count: 100 },
+      { subjectId: 'ka-english', count: 50 },
+      { subjectId: 'ka-civil', count: 50 }
+    ]
+  },
+  {
+    id: 'official-part-b',
+    title: 'จำลองสอบ ภาค ข เต็มรูปแบบ',
+    subtitle: 'วิชาเอก 100 • การจัดการเรียนการสอน 75 • กม.และปฏิรูปฯ 25',
+    badge: 'ภาค ข เต็ม 200 คะแนน',
+    timeMinutes: 180,
+    color: 'emerald',
+    sections: [
+      { subjectId: 'kb-major', count: 100 },
+      { subjectId: 'kb-teaching', count: 75 },
+      { subjectId: 'kb-law', count: 25 }
+    ]
+  }
+] as const
+
 const MOCK_EXAM_SETS_2569 = [
   {
     id: 'g1-th1',
@@ -230,6 +259,39 @@ export const MockExamView: React.FC = () => {
     })
   }, [])
 
+  const handleStartBlueprintExam = async (blueprint: (typeof OFFICIAL_BLUEPRINT_EXAMS)[number]) => {
+    setIsLoading(true)
+    try {
+      const assembled: Question[] = []
+      for (const sec of blueprint.sections) {
+        const pool = await fetchQuestionsBySubject(sec.subjectId)
+        const shuffled = [...pool]
+        for (let i = shuffled.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1))
+          const tmp = shuffled[i]
+          shuffled[i] = shuffled[j]
+          shuffled[j] = tmp
+        }
+        assembled.push(...shuffled.slice(0, sec.count))
+      }
+      if (assembled.length === 0) {
+        alert('ไม่พบข้อสอบสำหรับชุดจำลองสอบนี้')
+        setIsLoading(false)
+        return
+      }
+      setActiveSession({
+        title: `${blueprint.title} (${assembled.length} ข้อ)`,
+        questions: assembled,
+        timeMinutes: blueprint.timeMinutes
+      })
+    } catch (err) {
+      console.error(err)
+      alert('เกิดข้อผิดพลาดในการสร้างชุดข้อสอบ')
+    } finally {
+      setIsLoading(false)
+    }
+  }
+
   const handleStartMockSet2569 = async (setInfo: (typeof MOCK_EXAM_SETS_2569)[number]) => {
     setIsLoading(true)
     try {
@@ -342,7 +404,69 @@ export const MockExamView: React.FC = () => {
         </p>
       </div>
 
-      {/* Dedicated 2569 Mock Exam Sets (6 Sets) */}
+      {/* Official OBEC Blueprint Full-Exam Modes (Part ก 200 & Part ข 200) */}
+      <div className="bg-white rounded-3xl p-4 border border-blue-200/90 shadow-sm flex flex-col gap-3">
+        <div className="flex items-center justify-between">
+          <div>
+            <h3 className="text-sm font-bold text-slate-800 flex items-center gap-1.5">
+              <span>🏆</span>
+              <span>จำลองสอบเต็มชุดตามเกณฑ์ สพฐ.</span>
+            </h3>
+            <p className="text-[11px] text-slate-500 mt-0.5">
+              สุ่มข้อสอบตามสัดส่วนคะแนนจริง (ผ่านเกณฑ์ 60% ทุกภาค)
+            </p>
+          </div>
+          <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-blue-100 text-blue-700 border border-blue-200 shrink-0">
+            200 ข้อ/ภาค
+          </span>
+        </div>
+
+        <div className="flex flex-col gap-2">
+          {OFFICIAL_BLUEPRINT_EXAMS.map((bp) => (
+            <button
+              key={bp.id}
+              type="button"
+              disabled={isLoading}
+              onClick={() => handleStartBlueprintExam(bp)}
+              className={`w-full p-3.5 rounded-2xl border text-left flex items-center justify-between gap-2 transition-all active:scale-[0.99] ${
+                bp.color === 'blue'
+                  ? 'border-blue-200 bg-gradient-to-r from-blue-50/80 to-indigo-50/40 hover:border-blue-400'
+                  : 'border-emerald-200 bg-gradient-to-r from-emerald-50/80 to-teal-50/40 hover:border-emerald-400'
+              }`}
+            >
+              <div className="min-w-0">
+                <div className="flex items-center gap-1.5 mb-0.5">
+                  <span
+                    className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                      bp.color === 'blue'
+                        ? 'bg-blue-600 text-white'
+                        : 'bg-emerald-600 text-white'
+                    }`}
+                  >
+                    {bp.badge}
+                  </span>
+                  <span className="text-[10px] text-slate-500 font-medium">
+                    200 ข้อ • {bp.timeMinutes} นาที
+                  </span>
+                </div>
+                <span className="text-xs font-bold text-slate-800 block">{bp.title}</span>
+                <span className="text-[10px] text-slate-500 block mt-0.5">{bp.subtitle}</span>
+              </div>
+
+              <div
+                className={`shrink-0 flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-white text-[11px] font-bold shadow-xs ${
+                  bp.color === 'blue' ? 'bg-blue-600' : 'bg-emerald-600'
+                }`}
+              >
+                <Play className="w-3 h-3 fill-current" />
+                <span>สอบจริง</span>
+              </div>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Dedicated 2569 Mock Exam Sets */}
       <div className="bg-white rounded-3xl p-4 border border-indigo-200/80 shadow-sm flex flex-col gap-3">
         <div className="flex items-center justify-between">
           <div>
