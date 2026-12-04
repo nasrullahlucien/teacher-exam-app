@@ -36,7 +36,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
           const qList = await fetchQuestionsBySubject(s.id)
           counts[s.id] = qList.length
         } catch {
-          counts[s.id] = 10
+          counts[s.id] = 0
         }
       }
       setSubjectQuestionCounts(counts)
@@ -52,11 +52,12 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
     const totalScore = relevantExams.reduce((sum, h) => sum + h.score, 0)
     const avgScore = totalAttempted > 0 ? Math.round((totalScore / totalAttempted) * 100) : 0
 
-    const totalQuestions = subjectQuestionCounts[subjectId] || 10
+    const totalQuestions = subjectQuestionCounts[subjectId] ?? 0
     const subjectMistakes = (mistakes || []).filter((m) => m.subjectId === subjectId).length
 
     // Approximate coverage %
-    const coveragePercent = Math.min(100, Math.round((totalAttempted / totalQuestions) * 100))
+    const coveragePercent =
+      totalQuestions > 0 ? Math.min(100, Math.round((totalAttempted / totalQuestions) * 100)) : 0
 
     return {
       totalQuestions,
@@ -68,7 +69,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate }) => {
   }
 
   // Global calculations
-  const totalQuestionsInSystem = Object.values(subjectQuestionCounts).reduce((a, b) => a + b, 0) || 80
+  const totalQuestionsInSystem = Object.values(subjectQuestionCounts).reduce((a, b) => a + b, 0)
   const totalAttemptedAll = (examHistory || []).reduce((sum, h) => sum + h.totalQuestions, 0)
   const totalScoreAll = (examHistory || []).reduce((sum, h) => sum + h.score, 0)
   const overallAverageScore =
@@ -368,7 +369,7 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
           <span className="text-[10px] text-slate-400 block mt-0.5">
             {isReady
               ? `คลังข้อสอบ: ${stats.totalQuestions} ข้อ | ทำแล้ว ${stats.totalAttempted} ครั้ง`
-              : `ตัวอย่างข้อสอบ ${stats.totalQuestions} ข้อ • อยู่ระหว่างจัดทำ`}
+              : `ยังไม่มีข้อสอบ • อยู่ระหว่างจัดทำ`}
           </span>
         </div>
 
@@ -384,7 +385,7 @@ const SubjectCard: React.FC<SubjectCardProps> = ({ subject, stats, onPractice, o
           <button
             onClick={() => {
               alert(
-                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึกจาก 6 หมวดที่พร้อมใช้งานแล้ว ได้แก่ ภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน", "กฎหมายการศึกษาฯ" และ "วิชาเอก (วิทยาศาสตร์)" ครับ!`
+                `🔒 หมวดวิชา "${subject.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (อยู่ระหว่างจัดทำคลังข้อสอบ)\n\n✨ แนะนำให้เลือกฝึกจาก 6 หมวดที่พร้อมใช้งานแล้ว ได้แก่ ภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน", "กฎหมายการศึกษาฯ" และ "วิชาเอก (วิทยาศาสตร์)" ครับ!`
               )
             }}
             className="shrink-0 flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 text-slate-400 text-xs font-semibold active:scale-95 transition-all"

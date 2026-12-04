@@ -148,7 +148,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             setMajorQuestions(qList)
           }
         } catch {
-          counts[s.id] = s.id === 'kb-major' ? 1742 : 10
+          counts[s.id] = 0
           qMap[s.id] = []
         }
       }
@@ -183,10 +183,10 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             setCurrentStep('select_subject_topic')
           }
         } else {
-          // Locked subjects (only sample questions)
+          // Locked subjects (under preparation)
           const targetName = subjList.find((s) => s.id === initialSubjectId)?.name || 'นี้'
           alert(
-            `🔒 หมวดวิชา "${targetName}" ยังไม่พร้อมใช้งานสำหรับการฝึกจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ ระบบได้เปิด "วิชาเอก (วิทยาศาสตร์)" ให้แทน หรือเลือกฝึกภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน" และ "กฎหมายการศึกษาฯ" ได้เลยครับ`
+            `🔒 หมวดวิชา "${targetName}" ยังไม่พร้อมใช้งานสำหรับการฝึกจริงครับ (อยู่ระหว่างจัดทำคลังข้อสอบ)\n\n✨ ระบบได้เปิด "วิชาเอก (วิทยาศาสตร์)" ให้แทน หรือเลือกฝึกภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน" และ "กฎหมายการศึกษาฯ" ได้เลยครับ`
           )
           setSelectedSubjectId('kb-major')
           setCurrentStep('select_major_discipline')
@@ -198,7 +198,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   }, [initialSubjectId, initialTopic, onClearInitialSubject])
 
   const getSubjectProgress = (subjectId: string) => {
-    const totalQuestions = subjectQuestionCounts[subjectId] || (subjectId === 'kb-major' ? 1742 : 10)
+    const totalQuestions = subjectQuestionCounts[subjectId] ?? 0
     let totalAttempted = 0
     let totalCorrect = 0
 
@@ -216,7 +216,8 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
       }
     })
 
-    const coveragePercent = Math.min(100, Math.round((totalAttempted / totalQuestions) * 100))
+    const coveragePercent =
+      totalQuestions > 0 ? Math.min(100, Math.round((totalAttempted / totalQuestions) * 100)) : 0
     const avgScore = totalAttempted > 0 ? Math.round((totalCorrect / totalAttempted) * 100) : 0
 
     return { totalQuestions, totalAttempted, coveragePercent, avgScore }
@@ -626,7 +627,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                     setCurrentStep('select_subject_topic')
                   } else {
                     alert(
-                      `🔒 หมวดวิชา "${s.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (ปัจจุบันมีเพียงข้อสอบตัวอย่าง 10 ข้อ)\n\n✨ แนะนำให้เลือกฝึกภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน", "กฎหมายการศึกษาฯ" หรือ "วิชาเอก (วิทยาศาสตร์)" ที่พร้อมฝึกจริงแล้วครับ!`
+                      `🔒 หมวดวิชา "${s.name}" ยังไม่พร้อมใช้งานสำหรับการฝึกทำจริงครับ (อยู่ระหว่างจัดทำคลังข้อสอบ)\n\n✨ แนะนำให้เลือกฝึกภาค ก ครบทั้ง 3 วิชา ("การคิดวิเคราะห์", "ภาษาอังกฤษ", "ข้าราชการที่ดี") รวมถึง "การจัดการเรียนการสอน", "กฎหมายการศึกษาฯ" หรือ "วิชาเอก (วิทยาศาสตร์)" ที่พร้อมฝึกจริงแล้วครับ!`
                     )
                   }
                 }}
@@ -681,7 +682,7 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                           isReady ? 'text-purple-700 font-bold' : 'text-slate-400 font-medium'
                         }
                       >
-                        {isReady ? `${prog.totalQuestions} ข้อ` : 'ตัวอย่าง 10 ข้อ'}
+                        {isReady ? `${prog.totalQuestions} ข้อ` : '0 ข้อ'}
                       </span>
                       {isReady ? (
                         <span

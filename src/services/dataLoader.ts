@@ -49,7 +49,11 @@ export async function fetchQuestionsBySubject(subjectId: string): Promise<Questi
     const manifest = await fetchManifest()
     const fileList = manifest[subjectId]
 
-    if (fileList && Array.isArray(fileList) && fileList.length > 0) {
+    if (fileList && Array.isArray(fileList)) {
+      if (fileList.length === 0) {
+        questionsCache[subjectId] = []
+        return []
+      }
       const filePromises = fileList.map(async (filePath) => {
         try {
           const res = await fetch(`${BASE}data/questions/${filePath}`)
